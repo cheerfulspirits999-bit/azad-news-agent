@@ -1,40 +1,62 @@
 {
- "cycle": "20261129-1644",
- "at": "2026-11-29T16:44:53.445799+05:30",
+ "cycle": "20261129-1654",
+ "at": "2026-11-29T16:57:23.904466+05:30",
  "candidates": 170,
  "published_this_cycle": 0,
- "digest": "gate closed: ncards 16/24, gap 44 min, retry_pending=0",
- "ru": {},
+ "digest": "PUBLISHED auto-digest-2026-11-29-s1656",
+ "ru": {
+  "pre_ru_picks": 5,
+  "to_translate": 4,
+  "kills": {
+   "digits": [
+    2
+   ]
+  },
+  "engine": {
+   "ok": true,
+   "lines_in": 4,
+   "lines_want": 4,
+   "method": "llm",
+   "problems": "[]"
+  },
+  "accepted": 4,
+  "salvaged": [
+   2
+  ],
+  "via": {
+   "2": "primary"
+  }
+ },
  "tail": [
-  "[29 Nov 16:44:53] queued for editorial pass (no safe auto frame): Police Attacked, Injured for Objecting Moral Policing in Thrissur",
-  "[29 Nov 16:44:53] stale or low-score, skipped: Four Killed, Two Severely Injured In Fire At Delhi E-Ricksha",
-  "[29 Nov 16:44:53] stale or low-score, skipped: HMWS&SB plans 10-km pipeline network to boost city’s water s",
-  "[29 Nov 16:44:53] stale or low-score, skipped: Three Little Girls Lose Lives In Tragic Incident At Keshampe",
-  "[29 Nov 16:44:53] stale or low-score, skipped: Gangasagar to get rail link, railways approves survey for 34",
-  "[29 Nov 16:44:53] stale or low-score, skipped: ISL: Chennaiyin FC puts it across Mumbai City FC, climbs to ",
-  "[29 Nov 16:44:53] stale or low-score, skipped: Governor calls upon youth to play active role in curbing dru",
-  "[29 Nov 16:44:53] stale or low-score, skipped: ISL: Bagan, East Bengal set to renew rivalry",
-  "[29 Nov 16:44:53] stale or low-score, skipped: Hyderabad plans 21 MGD more drinking water from Osman Sagar;",
-  "[29 Nov 16:44:53] stale or low-score, skipped: Residents Alarmed Over Reports of Contaminated Manjira Water",
-  "[29 Nov 16:44:53] stale or low-score, skipped: 'Drug Addiction A Challenge To Youth Aspirations': PM Modi I",
-  "[29 Nov 16:44:53] stale or low-score, skipped: Somali American Uber driver attacked in Minneapolis dies fro",
-  "[29 Nov 16:44:53] stale or low-score, skipped: On prayer trip after woman gets job, 13 of family killed in ",
-  "[29 Nov 16:44:53] stale or low-score, skipped: Anantapur: Six Injured in Clash Between TDP and YSRCP Leader",
-  "[29 Nov 16:44:53] stale or low-score, skipped: PM Modi Announces Rs 2 Lakh Ex Gratia for Jharkhand Accident",
-  "[29 Nov 16:44:53] stale or low-score, skipped: East Godavari: TDP Leader's Son Dies After Drowning at Water",
-  "[29 Nov 16:44:53] stale or low-score, skipped: Naidu Condoles Death of Four in Prakasam Road Accident",
-  "[29 Nov 16:44:53] stale or low-score, skipped: Attacked by Indian-origin passenger over Mohamed name, Uber ",
-  "[29 Nov 16:44:53] stale or low-score, skipped: GB's Smith ends captaincy 'I could only dream of' - and Trot",
-  "[29 Nov 16:44:53] stale or low-score, skipped: Prasidh comes in as concussion sub for Akash Deep in Christc",
-  "[29 Nov 16:44:53] stale or low-score, skipped: Puducherry: Mahbubnagar Student Goes Missing in Sea, Six Res",
-  "[29 Nov 16:44:53] stale or low-score, skipped: Six Telangana students rescued after being swept away by wav",
-  "[29 Nov 16:44:53] stale or low-score, skipped: Derby day arrives as Liverpool find belief again with Iraola",
-  "[29 Nov 16:44:53] stale or low-score, skipped: Hamilton and Redmayne give Heat hope of finals",
-  "[29 Nov 16:44:53] stale or low-score, skipped: Petrol Bunk Worker Critically Injured After Car Drags Him Al",
-  "[29 Nov 16:44:53] stale or low-score, skipped: School Bus Overturns on Kailasagiri Ghat Road in Vizag, Five",
-  "[29 Nov 16:44:53] stale or low-score, skipped: School bus overturns at Kailasagiri in Visakhapatnam; severa",
-  "[29 Nov 16:44:53] queued for editorial pass (no safe auto frame): Terrorists Will Be Hunted Down Even If They Hide In ‘Pataal’: Manoj Si",
-  "[29 Nov 16:44:53] stale or low-score, skipped: Ram Gopal Varma announces Police Company release date",
-  "[29 Nov 16:44:53] stale or low-score, skipped: Mann Ki Baat episode 140: From cyber fraud to AI, what PM Mo"
+  "[29 Nov 16:57:23] queued for editorial pass (no safe auto frame): Police Attacked, Injured for Objecting Moral Policing in Thrissur",
+  "[29 Nov 16:57:23] stale or low-score, skipped: HMWS&SB plans 10-km pipeline network to boost city’s water s",
+  "[29 Nov 16:57:23] stale or low-score, skipped: Three Little Girls Lose Lives In Tragic Incident At Keshampe",
+  "[29 Nov 16:57:23] stale or low-score, skipped: Gangasagar to get rail link, railways approves survey for 34",
+  "[29 Nov 16:57:23] stale or low-score, skipped: ISL: Chennaiyin FC puts it across Mumbai City FC, climbs to ",
+  "[29 Nov 16:57:23] stale or low-score, skipped: Governor calls upon youth to play active role in curbing dru",
+  "[29 Nov 16:57:23] stale or low-score, skipped: ISL: Bagan, East Bengal set to renew rivalry",
+  "[29 Nov 16:57:23] stale or low-score, skipped: Hyderabad plans 21 MGD more drinking water from Osman Sagar;",
+  "[29 Nov 16:57:23] stale or low-score, skipped: Residents Alarmed Over Reports of Contaminated Manjira Water",
+  "[29 Nov 16:57:23] stale or low-score, skipped: 'Drug Addiction A Challenge To Youth Aspirations': PM Modi I",
+  "[29 Nov 16:57:23] stale or low-score, skipped: Somali American Uber driver attacked in Minneapolis dies fro",
+  "[29 Nov 16:57:23] stale or low-score, skipped: Four Killed, Two Severely Injured In Fire At Delhi E-Ricksha",
+  "[29 Nov 16:57:23] stale or low-score, skipped: On prayer trip after woman gets job, 13 of family killed in ",
+  "[29 Nov 16:57:23] stale or low-score, skipped: Anantapur: Six Injured in Clash Between TDP and YSRCP Leader",
+  "[29 Nov 16:57:23] stale or low-score, skipped: PM Modi Announces Rs 2 Lakh Ex Gratia for Jharkhand Accident",
+  "[29 Nov 16:57:23] stale or low-score, skipped: East Godavari: TDP Leader's Son Dies After Drowning at Water",
+  "[29 Nov 16:57:23] stale or low-score, skipped: Naidu Condoles Death of Four in Prakasam Road Accident",
+  "[29 Nov 16:57:23] stale or low-score, skipped: Attacked by Indian-origin passenger over Mohamed name, Uber ",
+  "[29 Nov 16:57:23] stale or low-score, skipped: GB's Smith ends captaincy 'I could only dream of' - and Trot",
+  "[29 Nov 16:57:23] stale or low-score, skipped: Prasidh comes in as concussion sub for Akash Deep in Christc",
+  "[29 Nov 16:57:23] stale or low-score, skipped: Puducherry: Mahbubnagar Student Goes Missing in Sea, Six Res",
+  "[29 Nov 16:57:23] stale or low-score, skipped: Six Telangana students rescued after being swept away by wav",
+  "[29 Nov 16:57:23] stale or low-score, skipped: Derby day arrives as Liverpool find belief again with Iraola",
+  "[29 Nov 16:57:23] stale or low-score, skipped: Hamilton and Redmayne give Heat hope of finals",
+  "[29 Nov 16:57:23] stale or low-score, skipped: Petrol Bunk Worker Critically Injured After Car Drags Him Al",
+  "[29 Nov 16:57:23] stale or low-score, skipped: School Bus Overturns on Kailasagiri Ghat Road in Vizag, Five",
+  "[29 Nov 16:57:23] stale or low-score, skipped: School bus overturns at Kailasagiri in Visakhapatnam; severa",
+  "[29 Nov 16:57:23] queued for editorial pass (no safe auto frame): Terrorists Will Be Hunted Down Even If They Hide In ‘Pataal’: Manoj Si",
+  "[29 Nov 16:57:23] stale or low-score, skipped: Ram Gopal Varma announces Police Company release date",
+  "[29 Nov 16:57:23] stale or low-score, skipped: Mann Ki Baat episode 140: From cyber fraud to AI, what PM Mo"
  ]
 }
