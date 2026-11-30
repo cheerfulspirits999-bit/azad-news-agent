@@ -1272,7 +1272,12 @@ SP_POWER = re.compile(
 
 
 SP_DESCRIPTOR = re.compile(
-    r"^(?:injured|former|ex|star|skipper|captain|veteran|young|debutant|"
+    # 21 Nov owner saw "Brilliant Musetti beat Jodar" on a card: the
+    # feed's praise adjective had been swallowed into the name.
+    r"^(?:brilliant|superb|clinical|ruthless|dominant|inspired|"
+    r"magnificent|stunning|heroic|gritty|sensational|incredible|"
+    r"unstoppable|fearless|classy|majestic|rampant|defiant|"
+    r"injured|former|ex|star|skipper|captain|veteran|young|debutant|"
     r"record-breaking|in-form|out-of-form|seven-star|\w+-star|opener|"
     r"all-rounder|spinner|pacer|keeper|teen|teenager|rising)\s+", re.I)
 
@@ -1322,6 +1327,9 @@ SP_SQUAD = re.compile(
     NAME + r"\s+(?i:returns? to|recalled to|named in|included in|added to|"
     r"back in)\s+(?:the\s+)?" + NAME + r"?\s*(?i:squad|team|side)\b")
 SP_OUT = re.compile(
+    # "Naseem and Shamar ruled out of ILT20" - the card printed only the
+    # second name, so the line read as if one man had "injuries"
+    r"(?:" + NAME + r"\s+(?i:and|&)\s+)?" +
     NAME + r"\s+(?i:out of|ruled out of|withdraws? from|pulls? out of)\s+"
     r"([^,.;]{4,44}?)"
     r"(?:\s+(?i:due to|because of|owing to|with|after)\s+"
@@ -1365,13 +1373,129 @@ def _sp_num(v):
     return str(WORD_NUM[v]) if v in WORD_NUM else v
 
 
+# ---- 21 Nov owner: "give proper sports news ... doesnt look complete" ----
+# "England beat Australia by seven runs to take unassailable 3-1 series lead"
+# was being published as "England beat Australia." Every fact below is lifted
+# verbatim from the headline, so the grounding gates still pass.
+SP_SCORER = re.compile(
+    NAME + r"\s+(?i:scores?|scored|nets?|netted)\s+(?i:the\s+|a\s+)?"
+    r"(?i:(lone|only|winner|winning|opening|late|injury-time|stoppage-time))"
+    r"\s+(?i:goal)\s+(?i:as)\s+" + NAME +
+    r"\s+(?i:beat|beats|defeat|defeats|defeated|edge|edged|stun|stunned|"
+    r"down|downed)\s+" + NAME + r"(?:\s+(\d{1,2}-\d{1,2}))?")
+SP_SCORE_RX = re.compile(r"^[\s,:-]*(\d{1,2}\s*-\s*\d{1,2})\b")
+SP_MARGIN_RX = re.compile(
+    r"^[\s,]*by\s+" + SP_N + r"\s+"
+    r"(wickets?|runs?|goals?|points?|sets?|balls?|lengths?)\b", re.I)
+# the clause that says what the win was FOR - a trophy, a series, a final
+SP_PURPOSE_RX = re.compile(
+    r"^[\s,]*((?:to|in|at|after|with)\s+[^,;:]{3,64})", re.I)
+SP_TROPHY_RX = re.compile(
+    r"(?:lift|win|clinch|seal|claim|retain)\s+(?:the\s+|their\s+)?"
+    r"([A-Z][\w\u2019'-]*(?:\s+[A-Z][\w\u2019'-]*){0,3}"
+    r"(?:\s+(?:Cup|Trophy|Championship|title|series|crown))?)")
+
+
+def _sp_fullname(name, src):
+    """A surname in the headline, the full name in the summary.
+
+    The feeds write "Musetti beats Jodar" and then "Lorenzo Musetti ...
+    against Rafael Jodar" underneath. The full name is sourced, so use it.
+    """
+    if not name or " " in name:
+        return name
+    _STOP = {"the", "and", "but", "with", "for", "from", "after", "while",
+             "when", "that", "this", "his", "her", "its", "their", "cup",
+             "trophy", "league", "series", "final", "test", "match", "win",
+             "beat", "against", "versus"}
+    rx = re.compile(r"\b([A-Z][a-z\u2019'-]{2,})\s+" + re.escape(name) + r"\b")
+    # each field separately: src is title+" "+excerpt, so a joined search
+    # produced "Davis Cup" + "Italy's..." -> the name "Cup Italy"
+    for m in rx.finditer(src or ""):
+        first = m.group(1)
+        if first.lower() in _STOP:
+            continue
+        # "Brilliant Musetti" is the headline's praise, not his first name
+        if SP_DESCRIPTOR.match(first + " "):
+            continue
+        return f"{first} {name}"
+    # the other way round: the headline gives the first name ("Naseem"),
+    # the summary gives the surname ("Naseem Shah suffered a knee injury")
+    rx2 = re.compile(r"\b" + re.escape(name) + r"\s+([A-Z][a-z\u2019'-]{2,})\b")
+    for m in rx2.finditer(src or ""):
+        last = m.group(1)
+        if last.lower() in _STOP:
+            continue
+        return f"{name} {last}"
+    return name
+
+
+def _sp_result_detail(tail):
+    """Turn the rest of a result headline into a complete, sourced clause.
+
+    Returns (english_clause, urdu_clause, has_context). Everything is copied
+    from the headline, never invented. has_context is True when the clause
+    already says where the result happened, so the caller does not append a
+    second, vaguer "in the X".
+    """
+    en, ur, ctx = "", "", False
+    rest = tail or ""
+    m = SP_SCORE_RX.match(rest)
+    if m:
+        sc = re.sub(r"\s*-\s*", "-", m.group(1))
+        en += f" {sc}"
+        ur += f" {sc} se"
+        rest = rest[m.end():]
+    m = SP_MARGIN_RX.match(rest)
+    if m:
+        n, unit = _sp_num(m.group(1)), m.group(2).lower()
+        if not unit.endswith("s"):
+            unit += "s"
+        en += f" by {n} {unit}"
+        ur += f" {n} {unit} se"
+        rest = rest[m.end():]
+    m = SP_PURPOSE_RX.match(rest)
+    if m:
+        clause = re.sub(r"\s+", " ", m.group(1)).strip().rstrip(".,;:")
+        # headlines drop articles ("in doubles decider to lift Davis Cup");
+        # a card is a sentence, so put them back when a noun phrase follows
+        # the feed's colour word is not news: "in incredible Davis Cup
+        # encounter" -> "in the Davis Cup encounter"
+        clause = re.sub(
+            r"\b(in|at|after)\s+(?i:incredible|spellbinding|thrilling|"
+            r"dramatic|stunning|brilliant|epic|remarkable|unbelievable|"
+            r"sensational|breathtaking|astonishing|pulsating)\s+",
+            r"\1 ", clause)
+        clause = re.sub(
+            r"\b(in|to lift|to win|to clinch|to seal|to claim|to retain|"
+            r"to set up|to level|to reach)\s+"
+            r"(?!the\b|a\b|an\b|his\b|her\b|their\b|its\b)"
+            r"(?=[\w\u2019'-]+\s+[\w\u2019'-]+)",
+            r"\1 the ", clause)
+        en += f" {clause}"
+        ctx = True
+        t = SP_TROPHY_RX.search(clause)
+        if t:
+            ur += f" aur {t.group(1)} jeet liya"
+        elif re.search(r"series\s+lead", clause, re.I):
+            sl = re.search(r"(\d{1,2}-\d{1,2})", clause)
+            ur += (f" aur series mein {sl.group(1)} ki lead le li"
+                   if sl else " aur series mein lead le li")
+    return en, ur, ctx
+
+
 def _frame_sport(c):
     title = _dedateline(c["title"]).strip()
     excerpt = _dedateline(c.get("excerpt") or "")
+    src = title.rstrip(".") + ". " + excerpt
     # the competition, when the headline names one ("1st Test", "Ranji Trophy")
-    comp = re.search(r"\b(\d(?:st|nd|rd|th)\s+Test|Test\s+match|"
-                     r"[A-Z][\w’'-]+\s+Trophy|Ranji\s+Trophy|World\s+Cup|"
-                     r"Asia\s+Cup|T20|ODI|IPL|ISL|Premier\s+League)\b", title)
+    _COMP_RX = (r"\b(\d(?:st|nd|rd|th)\s+(?:Test|ODI|T20I)|Test\s+match|"
+                r"[A-Z][\w\u2019'-]+\s+Trophy|Ranji\s+Trophy|World\s+Cup|"
+                r"Asia\s+Cup|Davis\s+Cup|Champions\s+Trophy|Ashes|ILT20|"
+                r"SA20|BBL|WPL|T20\s+series|T20|ODI|IPL|ISL|Premier\s+League)\b")
+    # the headline names the competition most of the time; when it does not,
+    # the feed's own summary almost always does
+    comp = re.search(_COMP_RX, title) or re.search(_COMP_RX, excerpt)
     where = f" in the {comp.group(1)}" if comp else ""
     where_ur = f"{comp.group(1)} mein " if comp else ""
 
@@ -1418,18 +1542,43 @@ def _frame_sport(c):
                        f"{where_ur}{who} ne {b} gendon par {r} runs banaye.",
                        title, excerpt)
 
+    # football: "X scores lone goal as A defeat B 1-0" - the scorer is the
+    # story, and a bare "A beat B" threw him away
+    m = SP_SCORER.search(title)
+    if m:
+        who = _sp_fullname(_sp_clean(m.group(1)), src)
+        kind = m.group(2).lower()
+        a, b = _sp_clean(m.group(3)), _sp_clean(m.group(4))
+        sc = f" {m.group(5)}" if m.group(5) else ""
+        en = f"{who} scored the {kind} goal as {a} beat {b}{sc}{where}."
+        ur = (f"{where_ur}{who} ke {kind} goal se {a} ne {b} ko"
+              f"{(' ' + m.group(5) + ' se') if m.group(5) else ''} hara diya.")
+        return _sp_out(en, ur, title, excerpt)
+
     m = SP_BEAT.search(title)
     if m and m.group(1).lower() not in ("the", "a"):
         a, b = _sp_clean(m.group(1)), _sp_clean(m.group(2))
-        if m.group(3):
-            n, unit = m.group(3), m.group(4).lower()
+        a, b = _sp_fullname(a, src), _sp_fullname(b, src)
+        # everything the headline says after the loser's name: the margin,
+        # the score, and what the win won
+        det_en, det_ur, _ctx = _sp_result_detail(title[m.end(2):])
+        if not det_en and m.group(3):
+            n, unit = _sp_num(m.group(3)), m.group(4).lower()
             if not unit.endswith("s"):
                 unit += "s"
-            en = f"{a} beat {b} by {n} {unit}{where}."
-            ur = f"{where_ur}{a} ne {b} ko {n} {unit} se hara diya."
-        else:
-            en = f"{a} beat {b}{where}."
-            ur = f"{where_ur}{a} ne {b} ko hara diya."
+            det_en, det_ur = f" by {n} {unit}", f" {n} {unit} se"
+        # English keeps the richer sourced clause, so the vaguer "in the X"
+        # would be a repeat; the Urdu line has no such clause unless the
+        # result won something, so it keeps the competition.
+        _w = "" if _ctx else where
+        _wu = "" if " aur " in det_ur else where_ur
+        en = f"{a} beat {b}{det_en}{_w}."
+        ur = f"{_wu}{a} ne {b} ko{det_ur} hara diya."
+        if det_ur.endswith("le li") or det_ur.endswith("jeet liya"):
+            # the Urdu clause already carries its own verb
+            _core, _, _extra = det_ur.partition(" aur ")
+            ur = (f"{_wu}{a} ne {b} ko{_core} hara diya"
+                  f"{(' aur ' + _extra) if _extra else ''}.")
         return _sp_out(en, ur, title, excerpt)
 
     m = SP_LEAD.search(title)
@@ -1495,14 +1644,21 @@ def _frame_sport(c):
 
     m = SP_OUT.search(title)
     if m:
-        who, ev = _sp_clean(m.group(1)), _sp_clean(m.group(2))
-        why = (m.group(3) or "").strip().lower()
+        who = _sp_fullname(_sp_clean(m.group(2)), src)
+        _mate = _sp_clean(m.group(1) or "")
+        who_ur = who
+        if _mate:
+            _mate = _sp_fullname(_mate, src)
+            who, who_ur = f"{_mate} and {who}", f"{_mate} aur {who}"
+        ev = _sp_clean(m.group(3))
+        why = (m.group(4) or "").strip().lower()
+        _are = "are" if _mate else "is"
         if why:
-            return _sp_out(f"{who} is out of {ev} with {why}.",
-                           f"{who} {why} ki wajah se {ev} se bahar ho gaye.",
+            return _sp_out(f"{who} {_are} out of {ev} with {why}.",
+                           f"{who_ur} {why} ki wajah se {ev} se bahar ho gaye.",
                            title, excerpt)
-        return _sp_out(f"{who} is out of {ev}.",
-                       f"{who} {ev} se bahar ho gaye.", title, excerpt)
+        return _sp_out(f"{who} {_are} out of {ev}.",
+                       f"{who_ur} {ev} se bahar ho gaye.", title, excerpt)
 
     m = SP_SQUAD.search(title)
     if m:
