@@ -1498,6 +1498,107 @@ def _sport_kind(text):
     return 3
 
 
+# 21 Nov owner: "so set it to make proper headlines why it is skipping the
+# words". The sport frames only copy facts they can pattern-match, so a
+# headline with no matching shape produced no bullet at all and the story was
+# dropped. The news card has always had a second tier - the headline itself
+# plus a translated Urdu line - and the sports card now gets the same one.
+# Only genuine colour pieces and quote fragments are still refused.
+SPORT_FEATURE_RX = re.compile(
+    r"\b(life after|what we learned|talking points|five things|"
+    r"\d+ things|preview|explained|analysis|opinion|column|verdict|"
+    r"how to watch|where to watch|live blog|live score|highlights|"
+    r"in pictures|best of|the rise of|the story of|what next|obsession|"
+    r"throwback|flashback|quiz|poll|rewind|watch:|listen:|must-see)\b", re.I)
+# A quote that CARRIES the headline makes a fragment, not a sentence:
+# "'Still enough there' - discipline the key for quicks" or "Latham: 'No
+# magic answer'". A quote merely embedded inside a complete sentence is
+# fine - "Duffy bounces back from one of his 'worst weeks'" is news.
+SPORT_QUOTE_LEAD_RX = re.compile(r"^\s*[\u2018\u201c\"']\s*[A-Za-z]")
+SPORT_QUOTE_ATTR_RX = re.compile(
+    r"[\u2019\u201d\"']\s*[-\u2013\u2014]\s|"          # quote - attribution
+    r"^[A-Z][a-z]{2,}(?:\s+[A-Z][a-z]+){0,2}:\s|"        # "Latham: ..."
+    r",\s*(?i:says|said|tells|told)\s+[A-Z]")            # ", says Jamieson"
+# a lone quoted adjective in front of a name is just colour: drop it and the
+# rest of the headline is a clean sentence
+SPORT_QUOTE_ADJ_RX = re.compile(
+    r"^[\u2018\u201c\"']([A-Za-z-]+(?:\s[A-Za-z-]+)?)[\u2019\u201d\"']\s+"
+    r"(?=[A-Z])")
+SPORT_TAIL_RX = re.compile(
+    r"\s*(?:&nbsp;|\u00a0)*\s*(?:[-|\u2013\u2014]\s*)?"
+    r"(?:BBC Sport|ESPNcricinfo|Cricbuzz|The Indian Express|Times of India|"
+    r"NDTV Sports|Sportstar|The Hindu)\s*$", re.I)
+
+
+def _clean_sport_headline(t):
+    t = re.sub(r"&nbsp;|\u00a0", " ", t or "")
+    t = SPORT_TAIL_RX.sub("", t)
+    t = re.sub(r"^\s*(?i:watch|video|photos?|gallery)\s*:\s*", "", t)
+    t = SPORT_QUOTE_ADJ_RX.sub("", t)
+    return re.sub(r"\s+", " ", t).strip()
+
+
+def _sport_headline_ok(t):
+    """True when a bare sport headline reads as a complete piece of news."""
+    if not t or t.endswith("?") or t.endswith(":"):
+        return False
+    w = t.split()
+    if not (5 <= len(w) <= 24):
+        return False
+    if SPORT_FEATURE_RX.search(t):
+        return False
+    if SPORT_QUOTE_LEAD_RX.search(t) or SPORT_QUOTE_ATTR_RX.search(t):
+        return False
+    # a bare "Name: something" label with no verb is a feature teaser
+    if re.match(r"^[A-Z][\w.'\u2019-]{1,18}:\s", t) and len(w) <= 8:
+        return False
+    return True
+
+
+_SPORT_DUP_STOP = set("""after with from their this that will have been more
+than over into match side team game play plays played player players first
+second third last next back take takes took make makes made come comes came
+beat beats beaten win wins won lose loses lost draw drawn lead leads leading
+keep keeps kept give gives given good great best time days hours ahead amid
+against about says said tells told what when where which while they them
+their there here year years""".split())
+
+
+def _same_match(t1, t2):
+    """Two sport headlines about one fixture.
+
+    Actor matching cannot do this job here: the general guard drops "India"
+    as a generic capital and treats "rahul" as a common actor (Rahul
+    Gandhi), so "Rahul's fifty keeps India alive in chase" and "Rahul,
+    Padikkal lead India's fight to keep win alive" read as two stories and
+    both reached one card. Significant-word overlap catches it.
+    """
+    def toks(t):
+        return {w.lower() for w in re.findall(r"[A-Za-z]{3,}", t or "")} \
+            - _SPORT_DUP_STOP
+    a, b = toks(t1), toks(t2)
+    if not a or not b:
+        return False
+    inter = a & b
+    if len(inter) >= 3:
+        return True
+    return len(inter) >= 2 and len(inter) / min(len(a), len(b)) >= 0.5
+
+
+def _sport_headline_pair(c):
+    """Tier 2: the headline itself, kept whole, with its Urdu line."""
+    t = _clean_sport_headline(c.get("title"))
+    if not _sport_headline_ok(t):
+        return None
+    lead = _lead_ok(t)
+    if not lead:
+        return None
+    ur = writer.urdu_headline(t)
+    if not ur or len(ur) > 118:
+        return None
+    return lead, ur
+
+
 def build_sports_digest(cands):
     """One card carrying 3-5 sports stories, one sourced line each."""
     pool = []
@@ -1508,15 +1609,22 @@ def build_sports_digest(cands):
         # a crash or a court case that merely mentions a club is not sport
         if set(c.get("categories") or []) & NO_CARD_CATS:
             continue
-        pair = writer.sport_bullet(c)
+        pair, tier = writer.sport_bullet(c), 0
+        if not pair:
+            # no pattern matched: keep the headline whole rather than drop
+            # the story (owner 21 Nov: "why it is skipping the words")
+            pair, tier = _sport_headline_pair(c), 1
         if not pair:
             continue
-        pool.append((_sport_kind(txt), -(c.get("score") or 0), c, pair))
+        pool.append((_sport_kind(txt), tier, -(c.get("score") or 0), c, pair))
     if len(pool) < SPORTS_CARD_MIN:
         log(f"[sports] only {len(pool)} framed sports lines, need "
             f"{SPORTS_CARD_MIN} - no sports card this cycle")
         return None
-    pool.sort(key=lambda x: (x[0], x[1]))
+    _t0 = sum(1 for r in pool if r[1] == 0)
+    log(f"[sports] pool={len(pool)} ({_t0} framed, {len(pool) - _t0} headline)")
+    # a detailed frame outranks a bare headline within the same sport
+    pool.sort(key=lambda x: (x[0], x[1], x[2]))
 
     # owner: "CRICKET MORE" - cricket leads and keeps the most slots, but a
     # football and a tennis story still get a look in before extra cricket.
@@ -1526,13 +1634,18 @@ def build_sports_digest(cands):
         for row in pool:
             if len(picks) >= limit:
                 break
-            if id(row[2]) in used or not pred(row):
+            if id(row[3]) in used or not pred(row):
                 continue
-            # never two lines about the same match
-            if any(_same_story(row[2]["title"], p[2]["title"]) for p in picks):
+            # never two lines about the same match - "Rahul's fifty keeps
+            # India alive" and "Rahul, Padikkal lead India's fight" are one
+            # story, so the event guard runs here too
+            if any(_same_story(row[3]["title"], p[3]["title"])
+                   or _same_event(row[3]["title"], p[3]["title"])
+                   or _same_match(row[3]["title"], p[3]["title"])
+                   for p in picks):
                 continue
             picks.append(row)
-            used.add(id(row[2]))
+            used.add(id(row[3]))
 
     _take(lambda r: r[0] == 0, 3)                 # up to 3 cricket first
     _take(lambda r: r[0] == 1, len(picks) + 1)    # one football
@@ -1543,7 +1656,7 @@ def build_sports_digest(cands):
 
     now = datetime.now(IST)
     today = now.strftime("%Y-%m-%d")
-    srcs = [p[2] for p in picks]
+    srcs = [p[3] for p in picks]
     return {
         "slug": f"auto-sports-{today}-s{now.strftime('%H%M')}",
         "topic": f"sports-{today}-{now.strftime('%H%M')}",
@@ -1556,8 +1669,8 @@ def build_sports_digest(cands):
         "verified_by": "automated pipeline (multi-feed cross-check)",
         "key_facts": [],
         "story_topics": [c["url"] for c in srcs],
-        "bullets_en": [p[3][0] for p in picks],
-        "bullets_ur": [p[3][1] for p in picks],
+        "bullets_en": [p[4][0] for p in picks],
+        "bullets_ur": [p[4][1] for p in picks],
         "image_url": next((c.get("image") for c in srcs
                            if isinstance(c.get("image"), str)
                            and c.get("image", "").strip()), ""),
