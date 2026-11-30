@@ -362,6 +362,11 @@ def kw_hit(text, kw):
 # only) and ONLY after every Indian signal has already failed, so a local story
 # that merely mentions a foreign place later on ("...Nepal-based gang held") keeps
 # its correct region.
+# "US: Republican leader Haley reaffirms..." - an uppercase country code at
+# the very start of a headline is unambiguous (unlike the pronoun "us"), and
+# it beats every domain prior underneath.
+FOREIGN_LEAD_RE = re.compile(r"^(US|U\.S\.|UK|U\.K\.|EU|UN|UAE|NATO|WHO)\b\s*[:,-]")
+
 FOREIGN_SUBJECT_RE = re.compile(
     r"(?<![a-z0-9])(saudi|saudi arabia|aramco|riyadh|uae|emirates|dubai|abu dhabi|"
     r"qatar|doha|kuwait|bahrain|oman|muscat|yemen|houthi|sanaa|iran|tehran|"
@@ -382,7 +387,21 @@ FOREIGN_SUBJECT_RE = re.compile(
     r"morocco|tunisia|algeria|greece|athens|italy|rome|spain|madrid|barcelona|"
     r"netherlands|amsterdam|belgium|brussels|sweden|stockholm|norway|oslo|"
     r"denmark|copenhagen|finland|helsinki|austria|vienna|switzerland|zurich|"
-    r"portugal|lisbon|ireland|dublin)(?![a-z0-9])")
+    r"portugal|lisbon|ireland|dublin|"
+    # 21 Nov: an Alaska quake on telanganatoday.com was tagged Telangana by
+    # the domain prior because no foreign subject matched. US states and the
+    # remaining large countries close that hole.
+    r"alaska|california|texas|florida|hawaii|new york|chicago|los angeles|"
+    r"san francisco|seattle|boston|houston|philippines|manila|indonesia|"
+    r"jakarta|malaysia|kuala lumpur|singapore|thailand|bangkok|vietnam|"
+    r"hanoi|cambodia|laos|mongolia|kazakhstan|uzbekistan|azerbaijan|armenia|"
+    r"georgia|argentina|buenos aires|chile|santiago|colombia|bogota|"
+    r"venezuela|caracas|peru|lima|cuba|havana|haiti|jamaica|zimbabwe|"
+    r"uganda|tanzania|rwanda|congo|cameroon|mali|niger|chad|iceland|"
+    r"hungary|budapest|czech|prague|slovakia|romania|bucharest|bulgaria|"
+    r"serbia|belgrade|croatia|bosnia|albania|estonia|latvia|lithuania|"
+    r"maldives|male|bhutan|thimphu|fiji|papua new guinea"
+    r")(?![a-z0-9])")
 
 
 def detect_region(item):
@@ -393,10 +412,21 @@ def detect_region(item):
     if any(f in title for f in FALSE_LOCAL):
         return "india"
     url = item.get("url", "").lower()
+    # 21 Nov: these matched the whole URL including the HOST, so every story
+    # on telanganatoday.com was tagged telangana - "Magnitude 7.4 quake
+    # triggers Alaska tsunami advisory" came through as Telangana news, and
+    # siasat.com made "US: Republican leader Haley..." a Hyderabad story.
+    # A local outlet's wire copy is not local news. Only the PATH counts.
+    _host_end = url.find("/", url.find("//") + 2) if "//" in url else -1
+    path = url[_host_end:] if _host_end != -1 else ""
+    # an explicit foreign subject at the head of the headline outranks any
+    # URL or domain signal below
+    if FOREIGN_LEAD_RE.match(item["title"].strip()):
+        return "world"
     # a Hyderabad/Telangana URL slug is a strong, reliable signal
-    if any(kw_hit(url, k) for k in REGION_KEYS["hyderabad"]) or "/hyderabad" in url:
+    if any(kw_hit(path, k) for k in REGION_KEYS["hyderabad"]) or "/hyderabad" in path:
         return "hyderabad"
-    if any(kw_hit(url, k) for k in REGION_KEYS["telangana"]) or "/telangana" in url:
+    if any(kw_hit(path, k) for k in REGION_KEYS["telangana"]) or "/telangana" in path:
         return "telangana"
     # now the title
     for region in ("hyderabad", "telangana", "india"):
@@ -407,7 +437,7 @@ def detect_region(item):
     # like .../cities/Visakhapatnam/ or .../andhra-pradesh/. Normalise hyphens so
     # "andhra pradesh" can match "andhra-pradesh", then re-run the india keys over
     # the whole URL before anything is allowed to fall through to world.
-    url_norm = url.replace("-", " ").replace("/", " ").replace("_", " ")
+    url_norm = path.replace("-", " ").replace("/", " ").replace("_", " ")
     if any(kw_hit(url_norm, k) for k in REGION_KEYS["india"]):
         return "india"
     if "/nation" in url or "india-news" in url or "national-news" in url:
