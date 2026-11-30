@@ -957,6 +957,15 @@ minister ministry department cyclone rain weather temple festival market crime
 arrest raid probe case russia russian ukraine israel gaza iran china pakistan
 america american united states kashmir delhi mumbai chennai kolkata bengaluru
 andhra pradesh karnataka kerala""".split())
+# event nouns specific enough that sharing one with a rare actor means the
+# two headlines are covering the same event, not two events about one person
+_EV_HARD = set("""election elections poll polls defeat defeated won win victory
+resign resigned resignation sacked quit arrest arrested jailed convicted
+verdict acquitted summit talks ceasefire truce treaty strike strikes attack
+attacked killed dead toll crash crashed quake earthquake tsunami blast
+explosion flood floods cyclone protest protests banned ban sanctions
+appointed appointment inaugurated launched merger acquisition bankruptcy
+indicted impeached coup shooting stabbing hostage ruling verdict""".split())
 _EV_STOP = set("""the a an of in on at to for and or is are was were be been being by
 with from as it its this that these those after before over under new news more said
 says say will would can could has have had not no who whom which what when where why
@@ -971,7 +980,16 @@ def _event_actors(text):
     for w in _EV_CAP_RX.findall(text or ""):
         if w in _EV_GEN_CAP:
             continue
-        out.add(w.lower().strip("\u2019's"))
+        # 21 Nov: strip() takes a SET of characters, so "Sanchez" lost its
+        # leading S ("anchez") and "Spain" became "pain" - the duplicate
+        # guard was comparing mangled tokens on every card. Remove only a
+        # trailing possessive.
+        w = w.lower()
+        for _suf in ("\u2019s", "'s"):
+            if w.endswith(_suf):
+                w = w[:-len(_suf)]
+                break
+        out.add(w.rstrip("\u2019'"))
     return out
 
 
@@ -993,6 +1011,14 @@ def _same_event(t1, t2):
         return True          # three actors in common: same story
     if len(shared) >= 2 and distinctive and (_event_words(t1) & _event_words(t2)):
         return True          # a rare actor plus the same event word
+    # 21 Nov owner ("same news 2 bullets"): one rare actor plus a shared
+    # *event* word is already the same story told from two angles -
+    # "Spain election results: ... Pedro Sanchez defeated" and "Trump hails
+    # Spanish PM Sanchez's election defeat" both rode one world card.
+    if distinctive:
+        ev = (_event_words(t1) & _event_words(t2)) - a - b
+        if ev & _EV_HARD:
+            return True
     return False
 
 
@@ -1044,7 +1070,9 @@ def eligible(c):
 
 DAILY_REGULAR_LIMIT = 12    # owner 26 Sep: raised with 24/7 hourly mode
 MONTHLY_EMERGENCY_LIMIT = 10  # (casualty cats stay banned - kept as guard)
-DAILY_TOTAL_LIMIT = 30      # hard flood guard only
+# 24 hourly news + 4 world + 3 sports = 31, so the old ceiling of 30 would
+# have silently killed the last card of the day. Headroom left for breaking.
+DAILY_TOTAL_LIMIT = 34      # hard flood guard only
 EMERG_CATS = {"fire_explosion", "accident_casualty", "major_crime"}
 
 
@@ -1431,6 +1459,8 @@ def _same_story(t1, t2):
 # TENNIS PREFERRED, CRICKET MORE". Sport used to ride slot 4 of the general
 # card - one lonely match report wedged between a police raid and a war
 # story. It now gets a card of its own and is barred from the news card.
+WORLD_GAP_HOURS = 3          # one world card every ~3 hours
+WORLD_PER_DAY = 4            # ... and at most four a day
 SPORTS_GAP_HOURS = 4         # one sports card every ~4 hours
 SPORTS_PER_DAY = 3           # ... and at most three a day
 SPORTS_CARD_MIN = 3          # fewer than three real lines: no card at all
@@ -1537,8 +1567,30 @@ def build_sports_digest(cands):
     }
 
 
-def build_digest(cands, catchup=False):
-    """One card, three full headlines: Hyderabad + Telangana + India.
+def _world_important(c):
+    """Important world news only - war, cyber, a big incident or a major power.
+
+    21 Nov owner: "make separate card for world ... when you get 3-5 news of
+    important world". Minor foreign news still never rides a card at all.
+    """
+    t = (c.get("title") or "")
+    if _is_war_cyber(t) or _is_big_incident(_cand_text(c)):
+        return True
+    try:
+        # WORLD_MAJOR carries no re.I - monitor.score() hands it an already
+        # lowercased title, so it must be lowercased here too or it never
+        # matches ("...visit China..." silently failed).
+        return bool(monitor.WORLD_MAJOR.search(t.lower()))
+    except Exception:
+        return False
+
+
+def build_digest(cands, catchup=False, kind="news"):
+    """One card of 3-5 stories.
+
+    kind="news"  -> Hyderabad + Telangana + India, the hourly card.
+    kind="world" -> important world news only (owner 21 Nov: "dont mix world
+                    news with hyderabad, telangana, india").
     catchup (owner 25 Sep): after silence, older-but-clean stories may still
     ride a backlog card; quality gates are identical."""
     pub = os.path.join(STATE, "published.json")
@@ -1849,27 +1901,38 @@ def build_digest(cands, catchup=False):
             return ("sports" in (x[0].get("categories") or [])
                     or _is_sport(_cand_text(x[0])))
 
-        _take(lambda x: x[0]["region"] == "hyderabad" and not _sportish(x),
-              picks)
-        _take(lambda x: x[0]["region"] == "telangana" and not _sportish(x),
-              picks)
-        _take(lambda x: x[0]["region"] == "india" and not _sportish(x), picks)
+        if kind == "world":
+            # the whole card is important world news, best story first
+            _take(lambda x: (x[0]["region"] == "world"
+                             and not _sportish(x)
+                             and _world_important(x[0])),
+                  picks, limit=DIGEST_SIZE)
+            _world_only = True
+        else:
+            _world_only = False
+            _take(lambda x: x[0]["region"] == "hyderabad"
+                  and not _sportish(x), picks)
+            _take(lambda x: x[0]["region"] == "telangana"
+                  and not _sportish(x), picks)
+            _take(lambda x: x[0]["region"] == "india"
+                  and not _sportish(x), picks)
         # 21 Nov owner: "COLLECT SPORTS NEWS AND POST IN ONE CARD NOT MIX
         # WITH OTHER NEWS". There is no sports slot on the news card any
         # more - sport rides its own 3-5 bullet card (build_sports_digest).
-        # world slot: ONLY important world news - war, cyber or a big incident.
-        # Minor world news still never rides the card.
-        _take(lambda x: (x[0]["region"] == "world"
-                         and (_is_war_cyber(x[0].get("title"))
-                              or _is_big_incident(_cand_text(x[0])))), picks)
-        # any war story that is not tagged world (Manipur, Kashmir) still
-        # belongs on the card - it is the news the owner asked for on 16 Nov
-        _take(lambda x: _is_war_cyber(x[0].get("title")), picks)
-        # fill the rest local-first so the card never runs short
-        for _reg in ("hyderabad", "telangana", "india"):
-            _take(lambda x, r=_reg: x[0]["region"] == r and not _sportish(x),
+        # 21 Nov owner: "dont mix world news with hyderabad, telangana,
+        # india". There is no world slot on the local card any more - world
+        # rides its own card (build_digest(kind="world")).
+        if not _world_only:
+            # a war story inside India (Manipur, Kashmir) is Indian news and
+            # still belongs here; foreign war goes on the world card
+            _take(lambda x: (_is_war_cyber(x[0].get("title"))
+                             and x[0]["region"] != "world"), picks)
+            # fill the rest local-first so the card never runs short
+            for _reg in ("hyderabad", "telangana", "india"):
+                _take(lambda x, r=_reg: x[0]["region"] == r
+                      and not _sportish(x), picks, limit=DIGEST_SIZE)
+            _take(lambda x: not _sportish(x) and x[0]["region"] != "world",
                   picks, limit=DIGEST_SIZE)
-        _take(lambda x: not _sportish(x), picks, limit=DIGEST_SIZE)
         if len(picks) < DIGEST_SIZE:  # fallback: full headline bullets with Urdu tags
             def rank2(c):
                 return (0 if "political_major" in c.get("categories", []) else 1,
@@ -1882,9 +1945,15 @@ def build_digest(cands, catchup=False):
                     continue
                 if set(c.get("categories", [])) & NO_CARD_CATS:
                     continue
-                # sport has its own card and never fills the news card
+                # sport has its own card and never fills either card
                 if "sports" in (c.get("categories") or []) \
                         or _is_sport(_cand_text(c)):
+                    continue
+                # world and local never mix, in the fallback either
+                if kind == "world":
+                    if c["region"] != "world" or not _world_important(c):
+                        continue
+                elif c["region"] == "world":
                     continue
                 if NO_CARD_RX.search(c["title"]):
                     continue
@@ -2200,12 +2269,17 @@ def build_digest(cands, catchup=False):
         log("[digest] wait: <3 stories with publishable Urdu this cycle")
         return None
     now = datetime.now(IST)
+    _pref = "world" if kind == "world" else "digest"
+    _slug = "auto-world" if kind == "world" else "auto-digest"
     return {
-        "slug": f"auto-digest-{today}-s{now.strftime('%H%M')}",
-        "topic": f"digest-{today}-{now.strftime('%H%M')}",
-        "title": "Daily digest: " + " | ".join(p[0]["title"][:40] for p in picks),
-        "headline": "📰 LATEST NEWS",
-        "region": "india", "classification": "B",
+        "slug": f"{_slug}-{today}-s{now.strftime('%H%M')}",
+        "topic": f"{_pref}-{today}-{now.strftime('%H%M')}",
+        "title": ("World: " if kind == "world" else "Daily digest: ")
+                 + " | ".join(p[0]["title"][:40] for p in picks),
+        "headline": ("🌍 WORLD" if kind == "world"
+                     else "📰 LATEST NEWS"),
+        "region": "world" if kind == "world" else "india",
+        "classification": "B",
         "timestamp": now.strftime("%d %b %Y, %I:%M %p IST"),
         "source": " / ".join(dict.fromkeys(p[0]["source"] for p in picks)),
         "source_urls": [p[0]["url"] for p in picks],
@@ -2363,7 +2437,16 @@ def _drop_repeats(dg):
     return out
 
 
-def _cadence_from_published(today, sports=False):
+def _card_kind(topic):
+    t = str(topic or "")
+    if t.startswith("sports-"):
+        return "sports"
+    if t.startswith("world-"):
+        return "world"
+    return "news"
+
+
+def _cadence_from_published(today, kind="news"):
     """(cards published today, minutes since the last one) from published.json.
 
     21 Nov: the sports card has its own rhythm, so each kind counts only its
@@ -2385,8 +2468,7 @@ def _cadence_from_published(today, sports=False):
         return 0, 9999.0
     if not isinstance(rows, list):
         return 0, 9999.0
-    rows = [r for r in rows
-            if str(r.get("topic") or "").startswith("sports-") == bool(sports)]
+    rows = [r for r in rows if _card_kind(r.get("topic")) == kind]
     stamps = [r.get("published_at") or "" for r in rows]
     stamps = [a for a in stamps if a[:10] == today]
     gap = 9999.0
@@ -2531,11 +2613,50 @@ def one_cycle():
                           "Meta side (permissions/review). Pipeline will resume on its own "
                           "the moment Graph accepts posts again.")
                 save_quota(q0)
+    # ---------------- world card (owner 21 Nov) ----------------
+    # "dont mix world news with hyderabad, telangana, india ... when you get
+    # 3-5 news of important world ... then post world card". It builds only
+    # when three important world stories are ready, and rides its own
+    # cadence so it never displaces the hourly local card.
+    wdc = None
+    try:
+        _wn, _wgap = _cadence_from_published(today0, kind="world")
+        _world_due = (_wn < WORLD_PER_DAY
+                      and _wgap >= WORLD_GAP_HOURS * 60
+                      and q0.get("day_total", 0) < DAILY_TOTAL_LIMIT)
+        log(f"[world] today={_wn}/{WORLD_PER_DAY} gap={_wgap:.0f}min "
+            f"due={_world_due}")
+        if _world_due:
+            try:
+                wdc = build_digest(cyc["candidates"], catchup=catchup,
+                                   kind="world")
+            except Exception as _we:
+                import traceback
+                log("WORLD BUILD CRASH:", _we, traceback.format_exc()[-300:])
+                wdc = None
+            if wdc:
+                wdc = _drop_repeats(wdc)
+                if wdc is None:
+                    log("[world] every line had already ridden a card")
+            if wdc:
+                _rcw, _ = try_publish(wdc)
+                if _rcw == 0:
+                    q0["day_total"] = q0.get("day_total", 0) + 1
+                    q0["last_card_at"] = datetime.now(IST).isoformat()
+                    save_quota(q0)
+                    log("published world card:", wdc["slug"],
+                        "with", len(wdc["bullets_en"]), "bullets")
+                    time.sleep(POST_SPACING_SECONDS)
+                else:
+                    log(f"[world] publish refused rc={_rcw}")
+    except Exception as _we:
+        log("[world] block errored:", str(_we)[:120])
+
     # ---------------- sports card (owner 21 Nov) ----------------
     # "FOR SPORTS MAKE 3-5 BULLETS CARD SEPARATELY ... NOT MIX WITH OTHER
     # NEWS". It rides its own cadence so it never displaces a news card.
     try:
-        _sn, _sgap = _cadence_from_published(today0, sports=True)
+        _sn, _sgap = _cadence_from_published(today0, kind="sports")
         _sport_due = (_sn < SPORTS_PER_DAY
                       and _sgap >= SPORTS_GAP_HOURS * 60
                       and q0.get("day_total", 0) < DAILY_TOTAL_LIMIT)
@@ -2607,6 +2728,9 @@ def one_cycle():
                 _breaking = False
         # never post as breaking a story that already rode this cycle's card
         if _breaking and dg and story.get("topic") in (dg.get("story_topics") or []):
+            _breaking = False
+        # ... the world card counts too, or a world story goes out twice
+        if _breaking and wdc and story.get("topic") in (wdc.get("story_topics") or []):
             _breaking = False
         if not _breaking:
             log("held for the next card:", story["slug"])
