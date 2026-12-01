@@ -1,40 +1,62 @@
 {
- "cycle": "20261201-1156",
- "at": "2026-12-01T11:56:47.961858+05:30",
+ "cycle": "20261201-1206",
+ "at": "2026-12-01T12:09:31.849730+05:30",
  "candidates": 170,
  "published_this_cycle": 0,
- "digest": "gate closed: ncards 12/24, gap 49 min, retry_pending=0",
- "ru": {},
+ "digest": "PUBLISHED auto-digest-2026-12-01-s1208",
+ "ru": {
+  "pre_ru_picks": 5,
+  "to_translate": 4,
+  "kills": {
+   "digits": [
+    4
+   ]
+  },
+  "engine": {
+   "ok": true,
+   "lines_in": 4,
+   "lines_want": 4,
+   "method": "llm",
+   "problems": "[]"
+  },
+  "accepted": 4,
+  "salvaged": [
+   4
+  ],
+  "via": {
+   "4": "primary"
+  }
+ },
  "tail": [
-  "[01 Dec 11:56:47] stale or low-score, skipped: Keesara police bust illegal Alprazolam manufacturing unit, s",
-  "[01 Dec 11:56:47] stale or low-score, skipped: Six missing, 15 injured in explosion on Colombian cargo ship",
-  "[01 Dec 11:56:47] stale or low-score, skipped: Shabana Azmi Injured, Suffers Multiple Fractures",
-  "[01 Dec 11:56:47] queued for editorial pass (no safe auto frame): India House In London Marks 18th Anniversary of Mumbai Terror Attacks",
-  "[01 Dec 11:56:47] stale or low-score, skipped: IWL: Sethu FC reclaims top spot with big win",
-  "[01 Dec 11:56:47] stale or low-score, skipped: Man City contact Pro Ref over five incidents in Arsenal draw",
-  "[01 Dec 11:56:47] stale or low-score, skipped: Devotee Bus Overturns in Bihar’s Nalanda, Leaving 60 Injured",
-  "[01 Dec 11:56:47] stale or low-score, skipped: Marco Jansen retires from IPL days after being retained by P",
-  "[01 Dec 11:56:47] queued for editorial pass (no safe auto frame): U.S. military kills 6 in strike on alleged drug boat in Caribbean Sea",
-  "[01 Dec 11:56:47] stale or low-score, skipped: Ahmedabad plane crash probe: Pilots’ federation FIP seeks re",
-  "[01 Dec 11:56:47] stale or low-score, skipped: Bisleri Goa Official Faces Criminal Case Over 'Failed' Sampl",
-  "[01 Dec 11:56:47] stale or low-score, skipped: 19-Year-Old Student Dies By Suicide In IIT Roorkee, 2nd Inci",
-  "[01 Dec 11:56:47] stale or low-score, skipped: LIVE: Delimitation Vote: Numbers Worry Govt, Cong Says Injur",
-  "[01 Dec 11:56:47] stale or low-score, skipped: Chennai: Woman Killed in Accident Involving Tamil Actor Yogi",
-  "[01 Dec 11:56:47] stale or low-score, skipped: Delhi EV policy, Bihar museum gets first rank, and IIT Roork",
-  "[01 Dec 11:56:47] stale or low-score, skipped: Chahar leads Rajasthan's demolition of Punjab",
-  "[01 Dec 11:56:47] stale or low-score, skipped: Rajanna Sircilla: Woman Dies of Electrocution, Boy Injured",
-  "[01 Dec 11:56:47] stale or low-score, skipped: Telangana Governor stresses collective action on water conse",
-  "[01 Dec 11:56:47] stale or low-score, skipped: Super League Kerala to introduce Football Video Support syst",
-  "[01 Dec 11:56:47] stale or low-score, skipped: Telangana trio to represent India at Philippines softball ch",
-  "[01 Dec 11:56:47] stale or low-score, skipped: Over 20 Injured as RTC Bus Collides With Sand-Laden Tractor ",
-  "[01 Dec 11:56:47] stale or low-score, skipped: Chennai Mayor Hits Out at Govt for Fund Crunch, Unfulfilled ",
-  "[01 Dec 11:56:47] stale or low-score, skipped: Delhi Airport issues advisory after SpiceJet cancels flights",
-  "[01 Dec 11:56:47] stale or low-score, skipped: SpiceJet crisis deepens: Delhi airport issues advisory as ai",
-  "[01 Dec 11:56:47] stale or low-score, skipped: You're older, I don't like you: Gujarat woman dies by suicid",
-  "[01 Dec 11:56:47] stale or low-score, skipped: From Rs 9 crore to Rs 2.5 lakh: Dr Sivaranjani hands drug to",
-  "[01 Dec 11:56:47] stale or low-score, skipped: Aman Sehrawat targets PWL title, LA Olympics gold after Asia",
-  "[01 Dec 11:56:47] stale or low-score, skipped: ‘This one hurts a lot’: Alcaraz on the Davis Cup final that ",
-  "[01 Dec 11:56:47] stale or low-score, skipped: NFL Pays Tribute As Baltimore Ravens Legend Haloti Ngata Die",
-  "[01 Dec 11:56:47] stale or low-score, skipped: Bangladesh look for repeat of 2022 to end winless streak"
+  "[01 Dec 12:09:31] stale or low-score, skipped: Shabana Azmi Injured, Suffers Multiple Fractures",
+  "[01 Dec 12:09:31] stale or low-score, skipped: Keralam Assembly: Toofan Eye to boost CCTV surveillance in s",
+  "[01 Dec 12:09:31] queued for editorial pass (no safe auto frame): India House In London Marks 18th Anniversary of Mumbai Terror Attacks",
+  "[01 Dec 12:09:31] stale or low-score, skipped: IWL: Sethu FC reclaims top spot with big win",
+  "[01 Dec 12:09:31] stale or low-score, skipped: Man City contact Pro Ref over five incidents in Arsenal draw",
+  "[01 Dec 12:09:31] stale or low-score, skipped: Devotee Bus Overturns in Bihar’s Nalanda, Leaving 60 Injured",
+  "[01 Dec 12:09:31] stale or low-score, skipped: Marco Jansen retires from IPL days after being retained by P",
+  "[01 Dec 12:09:31] queued for editorial pass (no safe auto frame): U.S. military kills 6 in strike on alleged drug boat in Caribbean Sea",
+  "[01 Dec 12:09:31] stale or low-score, skipped: Ahmedabad plane crash probe: Pilots’ federation FIP seeks re",
+  "[01 Dec 12:09:31] stale or low-score, skipped: Bisleri Goa Official Faces Criminal Case Over 'Failed' Sampl",
+  "[01 Dec 12:09:31] stale or low-score, skipped: Maharashtra Woman Gets Husband Killed, Stages It As Road Acc",
+  "[01 Dec 12:09:31] stale or low-score, skipped: 19-Year-Old Student Dies By Suicide In IIT Roorkee, 2nd Inci",
+  "[01 Dec 12:09:31] stale or low-score, skipped: LIVE: Delimitation Vote: Numbers Worry Govt, Cong Says Injur",
+  "[01 Dec 12:09:31] stale or low-score, skipped: Chennai: Woman Killed in Accident Involving Tamil Actor Yogi",
+  "[01 Dec 12:09:31] stale or low-score, skipped: Chahar leads Rajasthan's demolition of Punjab",
+  "[01 Dec 12:09:31] stale or low-score, skipped: Rajanna Sircilla: Woman Dies of Electrocution, Boy Injured",
+  "[01 Dec 12:09:31] stale or low-score, skipped: Telangana Governor stresses collective action on water conse",
+  "[01 Dec 12:09:31] stale or low-score, skipped: Super League Kerala to introduce Football Video Support syst",
+  "[01 Dec 12:09:31] stale or low-score, skipped: Telangana trio to represent India at Philippines softball ch",
+  "[01 Dec 12:09:31] stale or low-score, skipped: Over 20 Injured as RTC Bus Collides With Sand-Laden Tractor ",
+  "[01 Dec 12:09:31] stale or low-score, skipped: Chennai Mayor Hits Out at Govt for Fund Crunch, Unfulfilled ",
+  "[01 Dec 12:09:31] stale or low-score, skipped: Delhi Airport issues advisory after SpiceJet cancels flights",
+  "[01 Dec 12:09:31] stale or low-score, skipped: SpiceJet crisis deepens: Delhi airport issues advisory as ai",
+  "[01 Dec 12:09:31] stale or low-score, skipped: Delhi EV policy, Bihar museum gets first rank, and IIT Roork",
+  "[01 Dec 12:09:31] stale or low-score, skipped: You're older, I don't like you: Gujarat woman dies by suicid",
+  "[01 Dec 12:09:31] stale or low-score, skipped: From Rs 9 crore to Rs 2.5 lakh: Dr Sivaranjani hands drug to",
+  "[01 Dec 12:09:31] stale or low-score, skipped: Aman Sehrawat targets PWL title, LA Olympics gold after Asia",
+  "[01 Dec 12:09:31] stale or low-score, skipped: ‘This one hurts a lot’: Alcaraz on the Davis Cup final that ",
+  "[01 Dec 12:09:31] stale or low-score, skipped: NFL Pays Tribute As Baltimore Ravens Legend Haloti Ngata Die",
+  "[01 Dec 12:09:31] stale or low-score, skipped: Bangladesh look for repeat of 2022 to end winless streak"
  ]
 }
