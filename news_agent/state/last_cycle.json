@@ -1,52 +1,62 @@
 {
- "cycle": "20261201-1746",
- "at": "2026-12-01T17:49:20.281570+05:30",
+ "cycle": "20261201-1842",
+ "at": "2026-12-01T18:45:36.371981+05:30",
  "candidates": 170,
  "published_this_cycle": 0,
- "digest": "PUBLISHED auto-digest-2026-12-01-s1747",
+ "digest": "PUBLISHED auto-digest-2026-12-01-s1844",
  "ru": {
   "pre_ru_picks": 5,
-  "to_translate": 4,
-  "kills": {},
+  "to_translate": 5,
+  "kills": {
+   "english-echo": [
+    2
+   ]
+  },
   "engine": {
    "ok": true,
-   "lines_in": 4,
-   "lines_want": 4,
-   "method": "retry",
+   "lines_in": 5,
+   "lines_want": 5,
+   "method": "llm",
    "problems": "[]"
   },
-  "accepted": 4
+  "accepted": 5,
+  "salvaged": [
+   2
+  ],
+  "via": {
+   "2": "primary"
+  }
  },
  "tail": [
-  "[01 Dec 17:49:20] stale or low-score, skipped: FSSAI files criminal case against Bisleri official over unsa",
-  "[01 Dec 17:49:20] stale or low-score, skipped: Coal Transport Tub Falls on SCCL Worker at Kothagudem Mine",
-  "[01 Dec 17:49:20] stale or low-score, skipped: 'Divya Drishti’: How IIT-H innovation can help HYDRAA detect",
-  "[01 Dec 17:49:20] stale or low-score, skipped: IWL: Sethu FC reclaims top spot with big win",
-  "[01 Dec 17:49:20] stale or low-score, skipped: Bangladesh opt to bat in ODI series opener against South Afr",
-  "[01 Dec 17:49:20] stale or low-score, skipped: Death, dissent, Congress MP accident: Delimitation numbers g",
-  "[01 Dec 17:49:20] stale or low-score, skipped: New Zealand wary sandpaper scandal could fire up Australia f",
-  "[01 Dec 17:49:20] stale or low-score, skipped: Sahitya Akademi Awardee Malayalam Writer N Prabhakaran Dies ",
-  "[01 Dec 17:49:20] stale or low-score, skipped: Naidu Welcomes Discharge of Raptadu Schoolgirl, Assures Cont",
-  "[01 Dec 17:49:20] stale or low-score, skipped: Mother, Son Found Dead at Home in Keralam’s Wayanad",
-  "[01 Dec 17:49:20] stale or low-score, skipped: Srikakulam Road Accident: Mother, Daughter Killed as Car Ram",
-  "[01 Dec 17:49:20] stale or low-score, skipped: Chirala: Petrol Bunk Employee Dies After Chasing Car That Fl",
-  "[01 Dec 17:49:20] stale or low-score, skipped: Paddy heaps gutted in fire at IKP procurement centre in Sidd",
-  "[01 Dec 17:49:20] stale or low-score, skipped: Keesara police bust illegal Alprazolam manufacturing unit, s",
-  "[01 Dec 17:49:20] stale or low-score, skipped: Six missing, 15 injured in explosion on Colombian cargo ship",
-  "[01 Dec 17:49:20] stale or low-score, skipped: Chahar leads Rajasthan's demolition of Punjab",
-  "[01 Dec 17:49:20] stale or low-score, skipped: Duan Jansen bags four to restrict Bangladesh to 245",
-  "[01 Dec 17:49:20] stale or low-score, skipped: 'Entire world' needs to see answers from VAR - Maresca",
-  "[01 Dec 17:49:20] stale or low-score, skipped: Telangana Governor stresses collective action on water conse",
-  "[01 Dec 17:49:20] stale or low-score, skipped: Super League Kerala to introduce Football Video Support syst",
-  "[01 Dec 17:49:20] stale or low-score, skipped: Telangana trio to represent India at Philippines softball ch",
-  "[01 Dec 17:49:20] stale or low-score, skipped: TRAI tightens 5G, broadband quality rules to protect users",
-  "[01 Dec 17:49:20] stale or low-score, skipped: Hiding as security guard in Mumbai, Delhi robbery mastermind",
-  "[01 Dec 17:49:20] stale or low-score, skipped: Twisha Sharma death case: Daughters killed for dowry",
-  "[01 Dec 17:49:20] stale or low-score, skipped: Injured Congress MP's air ambulance yet to take off ahead of",
-  "[01 Dec 17:49:20] stale or low-score, skipped: 'Police blocking access': Cong protests outside Nagpur hospi",
-  "[01 Dec 17:49:20] stale or low-score, skipped: Two Ballari Jail Staff Suspended After Life Convict Escapes ",
-  "[01 Dec 17:49:20] stale or low-score, skipped: SMAT: BCCI scraps 9am starts in Nagpur because of dew and da",
-  "[01 Dec 17:49:20] stale or low-score, skipped: Chennai: Woman Killed in Accident Involving Tamil Actor Yogi",
-  "[01 Dec 17:49:20] stale or low-score, skipped: Delhi EV policy, Bihar museum gets first rank, and IIT Roork"
+  "[01 Dec 18:45:36] stale or low-score, skipped: Shabana Azmi Injured, Suffers Multiple Fractures",
+  "[01 Dec 18:45:36] stale or low-score, skipped: Let him fly, let him vote: Rahul shares video of MP Padole s",
+  "[01 Dec 18:45:36] stale or low-score, skipped: Manipur Class IX student's e-waste idea earns fully funded t",
+  "[01 Dec 18:45:36] stale or low-score, skipped: FSSAI files criminal case against Bisleri official over unsa",
+  "[01 Dec 18:45:36] stale or low-score, skipped: KPHB: Class 10 Student Dies in Tragic Incident at Srinivas N",
+  "[01 Dec 18:45:36] stale or low-score, skipped: Coal Transport Tub Falls on SCCL Worker at Kothagudem Mine",
+  "[01 Dec 18:45:36] stale or low-score, skipped: 'Divya Drishti’: How IIT-H innovation can help HYDRAA detect",
+  "[01 Dec 18:45:36] stale or low-score, skipped: IWL: Sethu FC reclaims top spot with big win",
+  "[01 Dec 18:45:36] stale or low-score, skipped: Bangladesh opt to bat in ODI series opener against South Afr",
+  "[01 Dec 18:45:36] stale or low-score, skipped: Death, dissent, Congress MP accident: Delimitation numbers g",
+  "[01 Dec 18:45:36] stale or low-score, skipped: New Zealand wary sandpaper scandal could fire up Australia f",
+  "[01 Dec 18:45:36] stale or low-score, skipped: Sahitya Akademi Awardee Malayalam Writer N Prabhakaran Dies ",
+  "[01 Dec 18:45:36] stale or low-score, skipped: Naidu Welcomes Discharge of Raptadu Schoolgirl, Assures Cont",
+  "[01 Dec 18:45:36] stale or low-score, skipped: Paddy heaps gutted in fire at IKP procurement centre in Sidd",
+  "[01 Dec 18:45:36] stale or low-score, skipped: Keesara police bust illegal Alprazolam manufacturing unit, s",
+  "[01 Dec 18:45:36] stale or low-score, skipped: Six missing, 15 injured in explosion on Colombian cargo ship",
+  "[01 Dec 18:45:36] stale or low-score, skipped: Chahar leads Rajasthan's demolition of Punjab",
+  "[01 Dec 18:45:36] stale or low-score, skipped: Bangladesh drop Fahima Khatun and Fariha Trisna for New Zeal",
+  "[01 Dec 18:45:36] stale or low-score, skipped: Duan Jansen bags four to restrict Bangladesh to 245",
+  "[01 Dec 18:45:36] queued for editorial pass (no safe auto frame): PK sharpens attack on delimitation, says poor Bihar will be politicall",
+  "[01 Dec 18:45:36] stale or low-score, skipped: Telangana Governor stresses collective action on water conse",
+  "[01 Dec 18:45:36] stale or low-score, skipped: Super League Kerala to introduce Football Video Support syst",
+  "[01 Dec 18:45:36] stale or low-score, skipped: Telangana trio to represent India at Philippines softball ch",
+  "[01 Dec 18:45:36] stale or low-score, skipped: Mother, Son Found Dead at Home in Keralam’s Wayanad",
+  "[01 Dec 18:45:36] stale or low-score, skipped: Srikakulam Road Accident: Mother, Daughter Killed as Car Ram",
+  "[01 Dec 18:45:36] stale or low-score, skipped: Chirala: Petrol Bunk Employee Dies After Chasing Car That Fl",
+  "[01 Dec 18:45:36] stale or low-score, skipped: Injured Congress MP's air ambulance yet to take off ahead of",
+  "[01 Dec 18:45:36] stale or low-score, skipped: Two Ballari Jail Staff Suspended After Life Convict Escapes ",
+  "[01 Dec 18:45:36] stale or low-score, skipped: SMAT: BCCI scraps 9am starts in Nagpur because of dew and da",
+  "[01 Dec 18:45:36] stale or low-score, skipped: Chennai: Woman Killed in Accident Involving Tamil Actor Yogi"
  ]
 }
