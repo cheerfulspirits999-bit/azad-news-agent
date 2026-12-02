@@ -1,5 +1,5 @@
 {
- "at": "2026-12-01T15:51:59Z",
+ "at": "2026-12-02T21:23:09Z",
  "keys": {
   "RU_API_KEY": "set(len=73)",
   "GEMINI_API_KEY": "set(len=53)",
@@ -9,12 +9,18 @@
  "endpoint": "https://openrouter.ai/api/v1/chat/completions",
  "lanes": {
   "openrouter_free_raw": {
-   "http": "ERR",
-   "body": "TimeoutError: The read operation timed out"
+   "http": 200,
+   "body": "\n         \n{\"id\":\"gen-1796246589-EjyMoxnDW5AwIZIz7vuv\",\"object\":\"chat.completion\",\"created\":1796246589,\"model\":\"nvidia/nemotron-3-ultra-550b-a55b:free\",\"provider\":\"Nvidia\",\"system_fingerprint\":null,\"service_tier\":null,\"choices\":[{\"index\":0,\"logprobs\":null,\"finish_reason\":\"length\",\"native_finish_reas"
   },
   "openrouter_free_engine": {
-   "skipped": true,
-   "reason": "raw probe HTTP ERR"
+   "method": "llm",
+   "ok": true,
+   "problems": "[]",
+   "lines": [
+    "Telangana hukumat nayi data centre policy manzoor kar di",
+    "Afsaron ka kehna hai ke yeh project paanch hazaar rozgar paida karega",
+    "Cabinet ne bhi single-window clearance system manzoor kar diya"
+   ]
   },
   "openai_direct": {
    "skipped": true,
