@@ -1,60 +1,52 @@
 {
- "cycle": "20261205-1530",
- "at": "2026-12-05T15:33:26.311329+05:30",
+ "cycle": "20261205-1626",
+ "at": "2026-12-05T16:29:23.173011+05:30",
  "candidates": 170,
  "published_this_cycle": 0,
- "digest": "PUBLISHED auto-digest-2026-12-05-s1532",
+ "digest": "PUBLISHED auto-digest-2026-12-05-s1628",
  "ru": {
   "pre_ru_picks": 5,
   "to_translate": 5,
-  "kills": {
-   "passthrough-refused": "all"
-  },
+  "kills": {},
   "engine": {
-   "ok": false,
+   "ok": true,
    "lines_in": 5,
    "lines_want": 5,
-   "method": "fallback",
-   "problems": "['Lines [1, 2, 3, 4, 5] copy 4+ consecutive English words verbatim into the Roman Urdu. Re-express those phrases in Urdu; keep only proper nouns/brands/technica"
+   "method": "retry",
+   "problems": "[]"
   },
-  "accepted": 5,
-  "salvaged": [
-   3
-  ],
-  "via": {
-   "3": "primary"
-  }
+  "accepted": 5
  },
  "tail": [
-  "[05 Dec 15:33:26] stale or low-score, skipped: Belagavi: Mobile Phone Quarrel Ends In Maharashtra Worker's ",
-  "[05 Dec 15:33:26] queued for editorial pass (no safe auto frame): Man Attacks Three People With Knife In Nellore District",
-  "[05 Dec 15:33:26] stale or low-score, skipped: 3rd-Year IIT Madras BTech Student Found Dead At Campus",
-  "[05 Dec 15:33:26] stale or low-score, skipped: At least 5 killed as fighters take hostages at Pakistani cop",
-  "[05 Dec 15:33:26] stale or low-score, skipped: Man dies by suicide after wife’s death in Mancherial",
-  "[05 Dec 15:33:26] stale or low-score, skipped: Gambhir’s remarks on former players below the belt: Kapil De",
-  "[05 Dec 15:33:26] stale or low-score, skipped: McIlroy nine shots off lead at Australian Open",
-  "[05 Dec 15:33:26] stale or low-score, skipped: Toone's England comeback a show of character",
-  "[05 Dec 15:33:26] queued for editorial pass (no safe auto frame): Devil reciting Vedas: YS Sharmila's sharp attack on PM over women's qu",
-  "[05 Dec 15:33:26] queued for editorial pass (no safe auto frame): Anti-Terror Agency Chargesheets 10 In Killing Of 6 Naga Civilians In M",
-  "[05 Dec 15:33:26] stale or low-score, skipped: 26 Dead After Truck Catches Fire In Tunnel In China, Trappin",
-  "[05 Dec 15:33:26] stale or low-score, skipped: India women begin seven-match South Africa tour, eye redempt",
-  "[05 Dec 15:33:26] stale or low-score, skipped: RBL Bank ordered to pay ₹64,303 to Hyderabad cyber fraud vic",
-  "[05 Dec 15:33:26] stale or low-score, skipped: Playing in front of that yellow wall at Kochi… it’s like Dor",
-  "[05 Dec 15:33:26] stale or low-score, skipped: ISL: Unbeaten Bengaluru FC rides on Martinez’s brace",
-  "[05 Dec 15:33:26] stale or low-score, skipped: India leave out Samson in T20Is against Sri Lanka, retain Si",
-  "[05 Dec 15:33:26] stale or low-score, skipped: Siraj returns, Samson dropped as India name T20I squad for S",
-  "[05 Dec 15:33:26] stale or low-score, skipped: Siraj, Bumrah headline India’s ODI squad for Sri Lanka serie",
-  "[05 Dec 15:33:26] stale or low-score, skipped: BRS leaders lodge complaint over Telangana Bhavan incident",
-  "[05 Dec 15:33:26] queued for editorial pass (no safe auto frame): Kanimozhi condemns attack on Telangana Bhavan, backs BRS",
-  "[05 Dec 15:33:26] stale or low-score, skipped: Rats, clogged drains, reused oil: Maharashtra FDA suspends l",
-  "[05 Dec 15:33:26] stale or low-score, skipped: Rats, cockroaches, worms: FDA shuts restaurants of Karan Joh",
-  "[05 Dec 15:33:26] stale or low-score, skipped: Noida-Greater Noida Expressway traffic diversion near Sector",
-  "[05 Dec 15:33:26] stale or low-score, skipped: Watch: Ruckus at Rinku Singh wedding, guests thrown off stag",
-  "[05 Dec 15:33:26] stale or low-score, skipped: Telangana Man Kills Brother Over 4 Acres Land, Then Files Mi",
-  "[05 Dec 15:33:26] stale or low-score, skipped: From Anfield to Harvard: Origi on Liverpool and life after f",
-  "[05 Dec 15:33:26] stale or low-score, skipped: Samarawickrama replaces Athapaththu as Sri Lanka white-ball ",
-  "[05 Dec 15:33:26] stale or low-score, skipped: Highway tunnel fire in China kills 26, state media reports",
-  "[05 Dec 15:33:26] stale or low-score, skipped: Fire breaks out in Chinese traffic tunnel, killing 26",
-  "[05 Dec 15:33:26] stale or low-score, skipped: For Birds on Ice, debutant director Sahil Shah explores Lada"
+  "[05 Dec 16:29:23] queued for editorial pass (no safe auto frame): ‘Congress activists’ attack on BRS office, MPs homes is political terr",
+  "[05 Dec 16:29:23] stale or low-score, skipped: Video: Groom's car runs over wedding guests dancing on road;",
+  "[05 Dec 16:29:23] stale or low-score, skipped: Cummins explains why India’s current batting line-up poses a",
+  "[05 Dec 16:29:23] stale or low-score, skipped: Andhra Pradesh Launches 45-Day Food Safety Drive Ahead of Fe",
+  "[05 Dec 16:29:23] stale or low-score, skipped: Jadcherla woman kills daughters after sensing ‘negative ener",
+  "[05 Dec 16:29:23] stale or low-score, skipped: Six-Yr-Old Girl Dies After Suspicious Object Explodes in Mou",
+  "[05 Dec 16:29:23] stale or low-score, skipped: Man Dies In Maharashtra After Lover's Husband Puts Him In Pl",
+  "[05 Dec 16:29:23] stale or low-score, skipped: Belagavi: Mobile Phone Quarrel Ends In Maharashtra Worker's ",
+  "[05 Dec 16:29:23] queued for editorial pass (no safe auto frame): Man Attacks Three People With Knife In Nellore District",
+  "[05 Dec 16:29:23] stale or low-score, skipped: 3rd-Year IIT Madras BTech Student Found Dead At Campus",
+  "[05 Dec 16:29:23] stale or low-score, skipped: Guruvayur flat explosion prima facie caused by PNG, says ADG",
+  "[05 Dec 16:29:23] stale or low-score, skipped: At least 5 killed as fighters take hostages at Pakistani cop",
+  "[05 Dec 16:29:23] stale or low-score, skipped: Man dies by suicide after wife’s death in Mancherial",
+  "[05 Dec 16:29:23] stale or low-score, skipped: Gambhir’s remarks on former players below the belt: Kapil De",
+  "[05 Dec 16:29:23] queued for editorial pass (no safe auto frame): Devil reciting Vedas: YS Sharmila's sharp attack on PM over women's qu",
+  "[05 Dec 16:29:23] queued for editorial pass (no safe auto frame): Anti-Terror Agency Chargesheets 10 In Killing Of 6 Naga Civilians In M",
+  "[05 Dec 16:29:23] stale or low-score, skipped: India women begin seven-match South Africa tour, eye redempt",
+  "[05 Dec 16:29:23] stale or low-score, skipped: RBL Bank ordered to pay ₹64,303 to Hyderabad cyber fraud vic",
+  "[05 Dec 16:29:23] stale or low-score, skipped: Playing in front of that yellow wall at Kochi… it’s like Dor",
+  "[05 Dec 16:29:23] stale or low-score, skipped: ISL: Unbeaten Bengaluru FC rides on Martinez’s brace",
+  "[05 Dec 16:29:23] stale or low-score, skipped: India leave out Samson in T20Is against Sri Lanka, retain Si",
+  "[05 Dec 16:29:23] stale or low-score, skipped: Siraj returns, Samson dropped as India name T20I squad for S",
+  "[05 Dec 16:29:23] stale or low-score, skipped: Siraj, Bumrah headline India’s ODI squad for Sri Lanka serie",
+  "[05 Dec 16:29:23] stale or low-score, skipped: Man-eating Tiger Escapes from Chennai's Vandalur Zoo, Alert ",
+  "[05 Dec 16:29:23] stale or low-score, skipped: Rats, clogged drains, reused oil: Maharashtra FDA suspends l",
+  "[05 Dec 16:29:23] stale or low-score, skipped: Noida-Greater Noida Expressway traffic diversion near Sector",
+  "[05 Dec 16:29:23] stale or low-score, skipped: McIlroy nine shots off lead at Australian Open",
+  "[05 Dec 16:29:23] stale or low-score, skipped: Toone's England comeback a show of character",
+  "[05 Dec 16:29:23] stale or low-score, skipped: Watch: Ruckus at Rinku Singh wedding, guests thrown off stag",
+  "[05 Dec 16:29:23] stale or low-score, skipped: Telangana Man Kills Brother Over 4 Acres Land, Then Files Mi"
  ]
 }
