@@ -1,62 +1,54 @@
 {
- "cycle": "20261206-2200",
- "at": "2026-12-06T22:03:02.935581+05:30",
+ "cycle": "20261206-2257",
+ "at": "2026-12-06T23:00:03.415620+05:30",
  "candidates": 170,
  "published_this_cycle": 0,
- "digest": "PUBLISHED auto-digest-2026-12-06-s2201",
+ "digest": "PUBLISHED auto-digest-2026-12-06-s2258",
  "ru": {
   "pre_ru_picks": 5,
   "to_translate": 5,
   "kills": {
-   "english-echo": [
-    3
-   ]
+   "passthrough-refused": "all"
   },
   "engine": {
-   "ok": true,
+   "ok": false,
    "lines_in": 5,
    "lines_want": 5,
-   "method": "llm",
-   "problems": "[]"
+   "method": "fallback",
+   "problems": "['Lines [1, 2, 3, 4, 5] copy 4+ consecutive English words verbatim into the Roman Urdu. Re-express those phrases in Urdu; keep only proper nouns/brands/technica"
   },
-  "accepted": 5,
-  "salvaged": [
-   3
-  ],
-  "via": {
-   "3": "gemini-3.1-flash-lite"
-  }
+  "accepted": 5
  },
  "tail": [
-  "[06 Dec 22:03:02] stale or low-score, skipped: Jangaon: Attempt-to-murder case booked against Warangal poli",
-  "[06 Dec 22:03:02] stale or low-score, skipped: Tragedy at Amberpet Police Grounds: Head Constable Dies Duri",
-  "[06 Dec 22:03:02] stale or low-score, skipped: 17-Year-Old Student Loses Leg in Adibatla Road Accident",
-  "[06 Dec 22:03:02] stale or low-score, skipped: Anakapalli Accident: 3 Killed, 7 Injured as Tanker Rams Into",
-  "[06 Dec 22:03:02] stale or low-score, skipped: 60-year-old patient dies after being trapped in Kerala hospi",
-  "[06 Dec 22:03:02] stale or low-score, skipped: Odisha panel rejects 7-day delay plea, orders Rs 2.15 lakh p",
-  "[06 Dec 22:03:02] stale or low-score, skipped: Ahmedabad: 13 Rescued After Slab Collapses, Rescue Operation",
-  "[06 Dec 22:03:02] stale or low-score, skipped: Drug Case Accused Injured In Police Encounter In Ahmedabad",
-  "[06 Dec 22:03:02] stale or low-score, skipped: ‘India could have dropped Abhishek for Sanju, but…’: Former ",
-  "[06 Dec 22:03:02] stale or low-score, skipped: VVS Laxman congratulates India A women on 3-0 T20 series swe",
-  "[06 Dec 22:03:02] stale or low-score, skipped: Fire at Pulwama’s Jamia Masjid put off, cause not known yet",
-  "[06 Dec 22:03:02] stale or low-score, skipped: 1 killed, 13 injured as iron shed collapses during construct",
-  "[06 Dec 22:03:02] stale or low-score, skipped: Hyderabad police trace three children missing from Saifabad ",
-  "[06 Dec 22:03:02] stale or low-score, skipped: NHM workers in Telangana worry over plan to merge job roles",
-  "[06 Dec 22:03:02] stale or low-score, skipped: Surname change exposes passport fraud: Hyderabad man caught ",
-  "[06 Dec 22:03:02] stale or low-score, skipped: Premier League: Chelsea thrash 10-man Liverpool, Man Utd bea",
-  "[06 Dec 22:03:02] stale or low-score, skipped: Niraj Kumar finishes fifth in 50m rifle event at ISSF World ",
-  "[06 Dec 22:03:02] stale or low-score, skipped: India selection: Why is Samson dropped again? Why Jadeja ove",
-  "[06 Dec 22:03:02] stale or low-score, skipped: Omar Abdullah's \"Idiot\" Jab At People Driving To Gulmarg In ",
-  "[06 Dec 22:03:02] queued for editorial pass (no safe auto frame): New Yorkers demand justice after Chinese chef dies from subway attack",
-  "[06 Dec 22:03:02] stale or low-score, skipped: NZC CEO 'categorically' rules out NZ team in BBL",
-  "[06 Dec 22:03:02] stale or low-score, skipped: State-Level Youth Parliament concludes first day in Hyderaba",
-  "[06 Dec 22:03:02] stale or low-score, skipped: Medak man’s family donates organs under Jeevandan after brai",
-  "[06 Dec 22:03:02] stale or low-score, skipped: ‘Not the way you deal with criticism’: Abbas urges BCCI to c",
-  "[06 Dec 22:03:02] stale or low-score, skipped: Deflated Bangladesh desperate to get on the board",
-  "[06 Dec 22:03:02] stale or low-score, skipped: Man Utd co-chair Glazer says he doesn't blame fans for frust",
-  "[06 Dec 22:03:02] stale or low-score, skipped: Du Plessis points to workload, mental health behind Jansen’s",
-  "[06 Dec 22:03:02] stale or low-score, skipped: Toe injury sidelines Josh Tongue from South Africa Tests and",
-  "[06 Dec 22:03:02] stale or low-score, skipped: Travis Head says neutralising Jasprit Bumrah key to Australi",
-  "[06 Dec 22:03:02] queued for editorial pass (no safe auto frame): China's attack on Philippines boat draws US into new South China Sea r"
+  "[06 Dec 23:00:03] stale or low-score, skipped: 2 killed as market building collapses in Indonesia's East Ja",
+  "[06 Dec 23:00:03] stale or low-score, skipped: Rasikh Dar’s all-round show fires Baroda to record-equalling",
+  "[06 Dec 23:00:03] stale or low-score, skipped: Jangaon: Attempt-to-murder case booked against Warangal poli",
+  "[06 Dec 23:00:03] stale or low-score, skipped: Tragedy at Amberpet Police Grounds: Head Constable Dies Duri",
+  "[06 Dec 23:00:03] stale or low-score, skipped: Anakapalli Accident: 3 Killed, 7 Injured as Tanker Rams Into",
+  "[06 Dec 23:00:03] stale or low-score, skipped: BJD Calls Statewide Hartal on Dec. 9 as Crime Branch Hunts S",
+  "[06 Dec 23:00:03] stale or low-score, skipped: 60-year-old patient dies after being trapped in Kerala hospi",
+  "[06 Dec 23:00:03] stale or low-score, skipped: Odisha panel rejects 7-day delay plea, orders Rs 2.15 lakh p",
+  "[06 Dec 23:00:03] stale or low-score, skipped: Ahmedabad: 13 Rescued After Slab Collapses, Rescue Operation",
+  "[06 Dec 23:00:03] stale or low-score, skipped: HMWSSB replaces damaged 1,000-mm pipeline in Banjara Hills",
+  "[06 Dec 23:00:03] stale or low-score, skipped: ‘India could have dropped Abhishek for Sanju, but…’: Former ",
+  "[06 Dec 23:00:03] stale or low-score, skipped: 17-Year-Old Student Loses Leg in Adibatla Road Accident",
+  "[06 Dec 23:00:03] stale or low-score, skipped: Deflated Bangladesh desperate to get on the board",
+  "[06 Dec 23:00:03] stale or low-score, skipped: Fire at Pulwama’s Jamia Masjid put off, cause not known yet",
+  "[06 Dec 23:00:03] stale or low-score, skipped: India captain Shubman Gill spotted in F1 paddock at Abu Dhab",
+  "[06 Dec 23:00:03] stale or low-score, skipped: French teen alleges rape by Goa hotel staff, Zero FIR in Man",
+  "[06 Dec 23:00:03] stale or low-score, skipped: 1 killed, 13 injured as iron shed collapses during construct",
+  "[06 Dec 23:00:03] stale or low-score, skipped: Hyderabad police trace three children missing from Saifabad ",
+  "[06 Dec 23:00:03] stale or low-score, skipped: NHM workers in Telangana worry over plan to merge job roles",
+  "[06 Dec 23:00:03] stale or low-score, skipped: Surname change exposes passport fraud: Hyderabad man caught ",
+  "[06 Dec 23:00:03] stale or low-score, skipped: Premier League: Chelsea thrash 10-man Liverpool, Man Utd bea",
+  "[06 Dec 23:00:03] stale or low-score, skipped: VVS Laxman congratulates India A women on 3-0 T20 series swe",
+  "[06 Dec 23:00:03] stale or low-score, skipped: India selection: Why is Samson dropped again? Why Jadeja ove",
+  "[06 Dec 23:00:03] stale or low-score, skipped: Omar Abdullah's \"Idiot\" Jab At People Driving To Gulmarg In ",
+  "[06 Dec 23:00:03] queued for editorial pass (no safe auto frame): New Yorkers demand justice after Chinese chef dies from subway attack",
+  "[06 Dec 23:00:03] stale or low-score, skipped: NZC CEO 'categorically' rules out NZ team in BBL",
+  "[06 Dec 23:00:03] stale or low-score, skipped: Niraj Kumar finishes fifth in 50m rifle event at ISSF World ",
+  "[06 Dec 23:00:03] stale or low-score, skipped: Medak man’s family donates organs under Jeevandan after brai",
+  "[06 Dec 23:00:03] stale or low-score, skipped: ‘Not the way you deal with criticism’: Abbas urges BCCI to c",
+  "[06 Dec 23:00:03] stale or low-score, skipped: Travis Head says neutralising Jasprit Bumrah key to Australi"
  ]
 }
