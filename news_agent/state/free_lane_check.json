@@ -1,5 +1,5 @@
 {
- "at": "2026-12-06T07:14:46Z",
+ "at": "2026-12-07T07:49:48Z",
  "keys": {
   "RU_API_KEY": "set(len=73)",
   "GEMINI_API_KEY": "set(len=53)",
@@ -10,7 +10,7 @@
  "lanes": {
   "openrouter_free_raw": {
    "http": 200,
-   "body": "\n         \n{\"id\":\"gen-1796541286-wZypp9tnQIJHjr07Thlq\",\"object\":\"chat.completion\",\"created\":1796541286,\"model\":\"nvidia/nemotron-3-ultra-550b-a55b:free\",\"provider\":\"Nvidia\",\"system_fingerprint\":null,\"service_tier\":null,\"choices\":[{\"index\":0,\"logprobs\":null,\"finish_reason\":\"length\",\"native_finish_reas"
+   "body": "\n         \n{\"id\":\"gen-1796629788-oZ3WMzV8xJGggjwrR2m4\",\"object\":\"chat.completion\",\"created\":1796629788,\"model\":\"nvidia/nemotron-3-ultra-550b-a55b:free\",\"provider\":\"Nvidia\",\"system_fingerprint\":null,\"service_tier\":null,\"choices\":[{\"index\":0,\"logprobs\":null,\"finish_reason\":\"length\",\"native_finish_reas"
   },
   "openrouter_free_engine": {
    "method": "llm",
@@ -18,8 +18,8 @@
    "problems": "[]",
    "lines": [
     "Telangana hukumat nayi data centre policy manzoor kar di",
-    "Afsaron ka kehna hai ke yeh project 5 hazar rozgar paida karega",
-    "Cabinet ne bhi single-window clearance system manzoor kar diya"
+    "Afsaron ka kehna hai ke yeh project paanch hazar rozgar paida karega",
+    "Cabinet ne bhi single-window clearance system ko manzoori de di"
    ]
   },
   "openai_direct": {
@@ -27,13 +27,13 @@
    "reason": "no key"
   },
   "gemini_direct": {
-   "method": "llm",
-   "ok": true,
-   "problems": "[]",
+   "method": "fallback",
+   "ok": false,
+   "problems": "['Lines [2, 3] copy 4+ consecutive English words verbatim into the Roman Urdu. Re-express those phrases in Urdu; keep only proper nouns/brands/technical terms in English.', 'Output looks mostly untranslated (90% of words identical to English). Translate the sentences into natural Roman Urdu, keeping",
    "lines": [
-    "Telangana hukumat ne nayi data centre policy ki manzoori de di",
-    "Hukkaam ke mutabiq is project se 5 hazaar mulazmatein paida hon gi",
-    "Cabinet ne single-window clearance system ki bhi manzoori de di"
+    "Telangana hukumat approves a naya data centre policy",
+    "Officials say the project will create five thousand jobs",
+    "The cabinet also cleared a single-window clearance system"
    ]
   }
  }
