@@ -1,52 +1,65 @@
 {
- "cycle": "20261209-1843",
- "at": "2026-12-09T18:46:22.227111+05:30",
+ "cycle": "20261209-1940",
+ "at": "2026-12-09T19:45:08.885678+05:30",
  "candidates": 170,
  "published_this_cycle": 0,
- "digest": "PUBLISHED auto-digest-2026-12-09-s1844",
+ "digest": "PUBLISHED auto-digest-2026-12-09-s1943",
  "ru": {
   "pre_ru_picks": 5,
   "to_translate": 5,
-  "kills": {},
+  "kills": {
+   "english-echo": [
+    4
+   ],
+   "digits": [
+    5
+   ]
+  },
   "engine": {
    "ok": true,
    "lines_in": 5,
    "lines_want": 5,
-   "method": "llm",
+   "method": "retry",
    "problems": "[]"
   },
-  "accepted": 5
+  "accepted": 4,
+  "salvaged": [
+   4
+  ],
+  "via": {
+   "4": "gemini-3-flash-preview"
+  }
  },
  "tail": [
-  "[09 Dec 18:46:22] stale or low-score, skipped: Bangkok-based trafficker got 4 women to smuggle OG weed into",
-  "[09 Dec 18:46:22] stale or low-score, skipped: Wanaparthy: Ganja Peddlers Use Secret Codes and Location Pin",
-  "[09 Dec 18:46:22] stale or low-score, skipped: Telangana Nipah outbreak signals wider virus risk across Ind",
-  "[09 Dec 18:46:22] stale or low-score, skipped: Nipah outbreak puts Telangana on alert: 10 things to know",
-  "[09 Dec 18:46:22] stale or low-score, skipped: Jagtial reports fifth death amid suspected Nipah virus outbr",
-  "[09 Dec 18:46:22] stale or low-score, skipped: Nipah outbreak: Telangana puts Hyderabad private hospitals o",
-  "[09 Dec 18:46:22] stale or low-score, skipped: Barcelona beats Manchester City 2-1 in Champions League",
-  "[09 Dec 18:46:22] stale or low-score, skipped: Tennis Premier League: Strikers edge Royals, Panthers beat B",
-  "[09 Dec 18:46:22] stale or low-score, skipped: Girinagar burnt-body case: Cops examine self-inflicted fire ",
-  "[09 Dec 18:46:22] stale or low-score, skipped: Indian Embassy Partially Lifts Advisory for Travel to Iran",
-  "[09 Dec 18:46:22] stale or low-score, skipped: Woman Kills Husband Over Family Dispute In Kaikaluru",
-  "[09 Dec 18:46:22] stale or low-score, skipped: PBKS and GT complete Shedge-Brar trade ahead of IPL 2027",
-  "[09 Dec 18:46:22] stale or low-score, skipped: Bengal: Sixth Accused Killed in Police Exchange of Fire Sinc",
-  "[09 Dec 18:46:22] stale or low-score, skipped: IPL 2027: Punjab Kings trade Suryansh Shedge to Gujarat Tita",
-  "[09 Dec 18:46:22] stale or low-score, skipped: Singur Reservoir Reaches Dead Storage Level",
-  "[09 Dec 18:46:22] stale or low-score, skipped: Nipah Scare Hits Toddy Tappers As Jagtial Ban Halts Business",
-  "[09 Dec 18:46:22] stale or low-score, skipped: PT Usha, Jwala Gutta visit YIPESU stall at Telangana Global ",
-  "[09 Dec 18:46:22] stale or low-score, skipped: Nellore District To Emerge As Major Defence Manufacturing Hu",
-  "[09 Dec 18:46:22] stale or low-score, skipped: Singur reservoir nears dead storage, raises drinking water c",
-  "[09 Dec 18:46:22] queued for editorial pass (no safe auto frame): Assam Policemen Injured in Mob Attack During Discussion on New Project",
-  "[09 Dec 18:46:22] stale or low-score, skipped: 'We needed them then, we don't need them today' - Lalit Modi",
-  "[09 Dec 18:46:22] stale or low-score, skipped: Telangana lists Nipah symptoms and precautions",
-  "[09 Dec 18:46:22] stale or low-score, skipped: DME Cancels Leave for Government Medical College and Hospita",
-  "[09 Dec 18:46:22] stale or low-score, skipped: Cyber Crooks Dupe Advocate of Rs.13.9 Lakh in Stock Scam in ",
-  "[09 Dec 18:46:22] stale or low-score, skipped: Raducanu set for Grand Slam return in Australia",
-  "[09 Dec 18:46:22] stale or low-score, skipped: Arsenal equaliser v Man City among VAR errors - Premier Leag",
-  "[09 Dec 18:46:22] stale or low-score, skipped: Clayton's debut hundred gives Australia the edge in Perth he",
-  "[09 Dec 18:46:22] stale or low-score, skipped: What xG tells us about how well Premier League teams are pla",
-  "[09 Dec 18:46:22] stale or low-score, skipped: Champions League: Bayern stunned by Slavia, PSG rescued by l",
-  "[09 Dec 18:46:22] stale or low-score, skipped: Water Supply Only on Alternate Days from Dec. 10 in Chennai"
+  "[09 Dec 19:45:08] stale or low-score, skipped: Bangkok-based trafficker got 4 women to smuggle OG weed into",
+  "[09 Dec 19:45:08] stale or low-score, skipped: What’s Dhoni’s 10-minute anger rule that helped Ayush Mhatre",
+  "[09 Dec 19:45:08] stale or low-score, skipped: Telangana Nipah outbreak signals wider virus risk across Ind",
+  "[09 Dec 19:45:08] stale or low-score, skipped: Telangana suspends food safety licences of nine eateries ove",
+  "[09 Dec 19:45:08] stale or low-score, skipped: Nipah outbreak puts Telangana on alert: 10 things to know",
+  "[09 Dec 19:45:08] stale or low-score, skipped: Jagtial reports fifth death amid suspected Nipah virus outbr",
+  "[09 Dec 19:45:08] stale or low-score, skipped: Nipah outbreak: Telangana puts Hyderabad private hospitals o",
+  "[09 Dec 19:45:08] stale or low-score, skipped: Barcelona beats Manchester City 2-1 in Champions League",
+  "[09 Dec 19:45:08] stale or low-score, skipped: Tennis Premier League: Strikers edge Royals, Panthers beat B",
+  "[09 Dec 19:45:08] stale or low-score, skipped: I'm awake, says British endurance runner injured in Colombia",
+  "[09 Dec 19:45:08] stale or low-score, skipped: Girinagar burnt-body case: Cops examine self-inflicted fire ",
+  "[09 Dec 19:45:08] stale or low-score, skipped: 'Remain vigilant': India partially relaxes Iran travel advis",
+  "[09 Dec 19:45:08] stale or low-score, skipped: Indian Embassy Partially Lifts Advisory for Travel to Iran",
+  "[09 Dec 19:45:08] stale or low-score, skipped: Woman Kills Husband Over Family Dispute In Kaikaluru",
+  "[09 Dec 19:45:08] stale or low-score, skipped: PBKS and GT complete Shedge-Brar trade ahead of IPL 2027",
+  "[09 Dec 19:45:08] stale or low-score, skipped: Mocking Hindu Faith Exposes Congress’s Anti-Sanatan Mindset:",
+  "[09 Dec 19:45:08] stale or low-score, skipped: IPL 2027: Punjab Kings trade Suryansh Shedge to Gujarat Tita",
+  "[09 Dec 19:45:08] stale or low-score, skipped: Singur Reservoir Reaches Dead Storage Level",
+  "[09 Dec 19:45:08] stale or low-score, skipped: Nipah Scare Hits Toddy Tappers As Jagtial Ban Halts Business",
+  "[09 Dec 19:45:08] stale or low-score, skipped: Wanaparthy: Ganja Peddlers Use Secret Codes and Location Pin",
+  "[09 Dec 19:45:08] stale or low-score, skipped: Nellore District To Emerge As Major Defence Manufacturing Hu",
+  "[09 Dec 19:45:08] stale or low-score, skipped: Flights cancelled across Japan after outage hits travel soft",
+  "[09 Dec 19:45:08] stale or low-score, skipped: 'Govt hunting down drug cartels one after another': Amit Sha",
+  "[09 Dec 19:45:08] stale or low-score, skipped: Singur reservoir nears dead storage, raises drinking water c",
+  "[09 Dec 19:45:08] stale or low-score, skipped: Bengal: Sixth Accused Killed in Police Exchange of Fire Sinc",
+  "[09 Dec 19:45:08] queued for editorial pass (no safe auto frame): Assam Policemen Injured in Mob Attack During Discussion on New Project",
+  "[09 Dec 19:45:08] stale or low-score, skipped: 'We needed them then, we don't need them today' - Lalit Modi",
+  "[09 Dec 19:45:08] stale or low-score, skipped: Telangana lists Nipah symptoms and precautions",
+  "[09 Dec 19:45:08] stale or low-score, skipped: DME Cancels Leave for Government Medical College and Hospita",
+  "[09 Dec 19:45:08] stale or low-score, skipped: Nipah not airborne like Covid, but highly fatal; hygiene is "
  ]
 }
