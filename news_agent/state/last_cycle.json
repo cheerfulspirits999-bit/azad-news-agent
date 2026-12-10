@@ -1,60 +1,52 @@
 {
- "cycle": "20261210-0702",
- "at": "2026-12-10T07:05:00.891675+05:30",
+ "cycle": "20261210-0758",
+ "at": "2026-12-10T08:00:57.714487+05:30",
  "candidates": 170,
  "published_this_cycle": 0,
- "digest": "PUBLISHED auto-digest-2026-12-10-s0703",
+ "digest": "PUBLISHED auto-digest-2026-12-10-s0759",
  "ru": {
   "pre_ru_picks": 5,
   "to_translate": 5,
-  "kills": {
-   "passthrough-refused": "all"
-  },
+  "kills": {},
   "engine": {
-   "ok": false,
+   "ok": true,
    "lines_in": 5,
    "lines_want": 5,
-   "method": "fallback",
-   "problems": "['Lines [1, 2, 3, 4, 5] copy 4+ consecutive English words verbatim into the Roman Urdu. Re-express those phrases in Urdu; keep only proper nouns/brands/technica"
+   "method": "llm",
+   "problems": "[]"
   },
-  "accepted": 5,
-  "salvaged": [
-   4
-  ],
-  "via": {
-   "4": "primary"
-  }
+  "accepted": 5
  },
  "tail": [
-  "[10 Dec 07:05:00] stale or low-score, skipped: Telangana names team for Sub-Junior Girls National Football ",
-  "[10 Dec 07:05:00] stale or low-score, skipped: Mocking Hindu Faith Exposes Congress’s Anti-Sanatan Mindset:",
-  "[10 Dec 07:05:00] stale or low-score, skipped: IPL 2027: Punjab Kings trade Suryansh Shedge to Gujarat Tita",
-  "[10 Dec 07:05:00] stale or low-score, skipped: Tom Haines named Sussex's County Championship captain",
-  "[10 Dec 07:05:00] stale or low-score, skipped: Atkinson reclaims new-ball role ahead of Johannesburg Test",
-  "[10 Dec 07:05:00] stale or low-score, skipped: What’s Dhoni’s 10-minute anger rule that helped Ayush Mhatre",
-  "[10 Dec 07:05:00] stale or low-score, skipped: Telangana Nipah outbreak signals wider virus risk across Ind",
-  "[10 Dec 07:05:00] stale or low-score, skipped: Telangana suspends food safety licences of nine eateries ove",
-  "[10 Dec 07:05:00] stale or low-score, skipped: ATP Tour to reduce doubles prize money from 2028",
-  "[10 Dec 07:05:00] stale or low-score, skipped: 'King of Europe' - Mbappe stars under 'classic Mourinho'",
-  "[10 Dec 07:05:00] stale or low-score, skipped: Omar’s ‘elitist’ jibe over opposition to Srinagar flyover dr",
-  "[10 Dec 07:05:00] stale or low-score, skipped: Man Loses ₹16.93 Lakh In Restaurant Review Job Scam",
-  "[10 Dec 07:05:00] stale or low-score, skipped: KTR’s Business Partner Sridhar Held in Illegal Fertility Sca",
-  "[10 Dec 07:05:00] stale or low-score, skipped: Revanth Targets KTR Family Over Alleged Rackets",
-  "[10 Dec 07:05:00] stale or low-score, skipped: Pradeep C. Nair | Manipur: Let Christmas Herald a New Dawn o",
-  "[10 Dec 07:05:00] stale or low-score, skipped: Guruvayur Blast: Indian Oil Adani Gas Facility in Thrissur S",
-  "[10 Dec 07:05:00] queued for editorial pass (no safe auto frame): Terror Suspect Held In West Bengal",
-  "[10 Dec 07:05:00] stale or low-score, skipped: SJ Suryah Helps Injured Woman After Road Accident in Chennai",
-  "[10 Dec 07:05:00] stale or low-score, skipped: Stokes: Entering IPL auction was last-minute call",
-  "[10 Dec 07:05:00] stale or low-score, skipped: Woman Kills Husband Over Family Dispute In Kaikaluru",
-  "[10 Dec 07:05:00] stale or low-score, skipped: PBKS and GT complete Shedge-Brar trade ahead of IPL 2027",
-  "[10 Dec 07:05:00] stale or low-score, skipped: Bengal: Sixth Accused Killed in Police Exchange of Fire Sinc",
-  "[10 Dec 07:05:00] queued for editorial pass (no safe auto frame): Assam Policemen Injured in Mob Attack During Discussion on New Project",
-  "[10 Dec 07:05:00] stale or low-score, skipped: 'We needed them then, we don't need them today' - Lalit Modi",
-  "[10 Dec 07:05:00] stale or low-score, skipped: Badminton is bigger than its scoring format",
-  "[10 Dec 07:05:00] stale or low-score, skipped: Missing Chennai tiger found shopping, eating and travelling:",
-  "[10 Dec 07:05:00] stale or low-score, skipped: Tenant Held For Cheating House Owner Of Gold, Cash In Bengal",
-  "[10 Dec 07:05:00] stale or low-score, skipped: Nipah virus alert: Karnataka issues public health advisory, ",
-  "[10 Dec 07:05:00] stale or low-score, skipped: Leopard Movement Suspected in Nellore Village",
-  "[10 Dec 07:05:00] stale or low-score, skipped: Farmer, wife found dead in suspected murder-suicide in Gadag"
+  "[10 Dec 08:00:57] stale or low-score, skipped: Telangana names team for Sub-Junior Girls National Football ",
+  "[10 Dec 08:00:57] stale or low-score, skipped: Mocking Hindu Faith Exposes Congress’s Anti-Sanatan Mindset:",
+  "[10 Dec 08:00:57] stale or low-score, skipped: IPL 2027: Punjab Kings trade Suryansh Shedge to Gujarat Tita",
+  "[10 Dec 08:00:57] stale or low-score, skipped: India accounts for 1/3rd of global deaths from unsafe water:",
+  "[10 Dec 08:00:57] stale or low-score, skipped: Bangladesh desperate to break duck as gruelling tour moves t",
+  "[10 Dec 08:00:57] stale or low-score, skipped: Tom Haines named Sussex's County Championship captain",
+  "[10 Dec 08:00:57] stale or low-score, skipped: Atkinson reclaims new-ball role ahead of Johannesburg Test",
+  "[10 Dec 08:00:57] stale or low-score, skipped: What’s Dhoni’s 10-minute anger rule that helped Ayush Mhatre",
+  "[10 Dec 08:00:57] stale or low-score, skipped: Telangana Nipah outbreak signals wider virus risk across Ind",
+  "[10 Dec 08:00:57] stale or low-score, skipped: Telangana suspends food safety licences of nine eateries ove",
+  "[10 Dec 08:00:57] stale or low-score, skipped: How Liverpool's comeback kings were dethroned",
+  "[10 Dec 08:00:57] stale or low-score, skipped: ATP Tour to reduce doubles prize money from 2028",
+  "[10 Dec 08:00:57] stale or low-score, skipped: 'King of Europe' - Mbappe stars under 'classic Mourinho'",
+  "[10 Dec 08:00:57] stale or low-score, skipped: SC judge slams Assam for derailed probes into 52 encounter k",
+  "[10 Dec 08:00:57] stale or low-score, skipped: Buyer Pays ₹1 cr, Flat Sold To Another Firm",
+  "[10 Dec 08:00:57] stale or low-score, skipped: Man Loses ₹16.93 Lakh In Restaurant Review Job Scam",
+  "[10 Dec 08:00:57] stale or low-score, skipped: KTR’s Business Partner Sridhar Held in Illegal Fertility Sca",
+  "[10 Dec 08:00:57] stale or low-score, skipped: Revanth Targets KTR Family Over Alleged Rackets",
+  "[10 Dec 08:00:57] stale or low-score, skipped: Pradeep C. Nair | Manipur: Let Christmas Herald a New Dawn o",
+  "[10 Dec 08:00:57] stale or low-score, skipped: Guruvayur Blast: Indian Oil Adani Gas Facility in Thrissur S",
+  "[10 Dec 08:00:57] queued for editorial pass (no safe auto frame): Terror Suspect Held In West Bengal",
+  "[10 Dec 08:00:57] stale or low-score, skipped: SJ Suryah Helps Injured Woman After Road Accident in Chennai",
+  "[10 Dec 08:00:57] stale or low-score, skipped: Stokes: Entering IPL auction was last-minute call",
+  "[10 Dec 08:00:57] stale or low-score, skipped: Woman Kills Husband Over Family Dispute In Kaikaluru",
+  "[10 Dec 08:00:57] stale or low-score, skipped: PBKS and GT complete Shedge-Brar trade ahead of IPL 2027",
+  "[10 Dec 08:00:57] stale or low-score, skipped: Bengal: Sixth Accused Killed in Police Exchange of Fire Sinc",
+  "[10 Dec 08:00:57] queued for editorial pass (no safe auto frame): Assam Policemen Injured in Mob Attack During Discussion on New Project",
+  "[10 Dec 08:00:57] stale or low-score, skipped: 'We needed them then, we don't need them today' - Lalit Modi",
+  "[10 Dec 08:00:57] stale or low-score, skipped: Badminton is bigger than its scoring format",
+  "[10 Dec 08:00:57] stale or low-score, skipped: Nipah virus alert: Karnataka issues public health advisory, "
  ]
 }
