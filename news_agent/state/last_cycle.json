@@ -1,60 +1,52 @@
 {
- "cycle": "20261210-1401",
- "at": "2026-12-10T14:05:22.497425+05:30",
+ "cycle": "20261210-1458",
+ "at": "2026-12-10T15:01:25.123060+05:30",
  "candidates": 170,
  "published_this_cycle": 0,
- "digest": "PUBLISHED auto-digest-2026-12-10-s1404",
+ "digest": "PUBLISHED auto-digest-2026-12-10-s1500",
  "ru": {
   "pre_ru_picks": 5,
   "to_translate": 4,
-  "kills": {
-   "passthrough-refused": "all"
-  },
+  "kills": {},
   "engine": {
-   "ok": false,
+   "ok": true,
    "lines_in": 4,
    "lines_want": 4,
-   "method": "fallback",
-   "problems": "['Lines [1, 2, 3, 4] copy 4+ consecutive English words verbatim into the Roman Urdu. Re-express those phrases in Urdu; keep only proper nouns/brands/technical t"
+   "method": "llm",
+   "problems": "[]"
   },
-  "accepted": 4,
-  "salvaged": [
-   2
-  ],
-  "via": {
-   "2": "primary"
-  }
+  "accepted": 4
  },
  "tail": [
-  "[10 Dec 14:05:22] stale or low-score, skipped: Virat Kohli names ground where he has not scored ODI century",
-  "[10 Dec 14:05:22] stale or low-score, skipped: Tata AIA told to pay widow Rs 1.5 crore after rejecting acci",
-  "[10 Dec 14:05:22] queued for editorial pass (no safe auto frame): Dushmantha Chameera backs Sri Lanka’s pace attack ahead of India T20I ",
-  "[10 Dec 14:05:22] stale or low-score, skipped: 1 More Dies With Nipah Symptoms In Karimnagar; Suspected Tol",
-  "[10 Dec 14:05:22] stale or low-score, skipped: Trader Dies While Boarding Moving Train at Alwal Station",
-  "[10 Dec 14:05:22] stale or low-score, skipped: Telangana: Nipah death toll rises to five; one patient under",
-  "[10 Dec 14:05:22] stale or low-score, skipped: Two brain-dead patients donate six organs under Telangana’s ",
-  "[10 Dec 14:05:22] stale or low-score, skipped: Telangana’s Nipah death toll rises to four",
-  "[10 Dec 14:05:22] stale or low-score, skipped: 'King of Europe' - Mbappe stars under 'classic Mourinho'",
-  "[10 Dec 14:05:22] stale or low-score, skipped: Mbappe beats Messi’s record as Real Madrid hand drubbing to ",
-  "[10 Dec 14:05:22] stale or low-score, skipped: Indian Super League: Bengaluru FC edges Mohun Bagan, climbs ",
-  "[10 Dec 14:05:22] stale or low-score, skipped: Rohan Bopanna appointed India's Davis Cup captain, replaces ",
-  "[10 Dec 14:05:22] stale or low-score, skipped: Brar moves to Punjab Kings, Shedge goes to Gujarat Titans in",
-  "[10 Dec 14:05:22] stale or low-score, skipped: South Africa field six debutants, ask India to bowl in Gqebe",
-  "[10 Dec 14:05:22] stale or low-score, skipped: Telangana names team for Sub-Junior Girls National Football ",
-  "[10 Dec 14:05:22] stale or low-score, skipped: Salman Rushdie’s attacker faces sentencing in federal case",
-  "[10 Dec 14:05:22] stale or low-score, skipped: What’s Dhoni’s 10-minute anger rule that helped Ayush Mhatre",
-  "[10 Dec 14:05:22] stale or low-score, skipped: Telangana Nipah outbreak signals wider virus risk across Ind",
-  "[10 Dec 14:05:22] stale or low-score, skipped: Telangana suspends food safety licences of nine eateries ove",
-  "[10 Dec 14:05:22] stale or low-score, skipped: 'There is just darkness for us' - Rashid appeals to ICC for ",
-  "[10 Dec 14:05:22] stale or low-score, skipped: In Bengal, woman and son murdered, then 6th encounter killin",
-  "[10 Dec 14:05:22] stale or low-score, skipped: Bangladesh desperate to break duck as gruelling tour moves t",
-  "[10 Dec 14:05:22] stale or low-score, skipped: Tom Haines named Sussex's County Championship captain",
-  "[10 Dec 14:05:22] stale or low-score, skipped: Atkinson reclaims new-ball role ahead of Johannesburg Test",
-  "[10 Dec 14:05:22] queued for editorial pass (no safe auto frame): Man-eater tiger hunt: Kumki elephant deployed in search of animal atta",
-  "[10 Dec 14:05:22] stale or low-score, skipped: SJ Suryah Helps Injured Woman After Road Accident in Chennai",
-  "[10 Dec 14:05:22] stale or low-score, skipped: Stokes: Entering IPL auction was last-minute call",
-  "[10 Dec 14:05:22] stale or low-score, skipped: Woman Kills Husband Over Family Dispute In Kaikaluru",
-  "[10 Dec 14:05:22] stale or low-score, skipped: PBKS and GT complete Shedge-Brar trade ahead of IPL 2027",
-  "[10 Dec 14:05:22] stale or low-score, skipped: Real Madrid humble Arsenal: How Arteta’s champions came apar"
+  "[10 Dec 15:01:25] stale or low-score, skipped: Kylian Mbappe scores a stunner in Real Madrid’s 4-2 win over",
+  "[10 Dec 15:01:25] stale or low-score, skipped: Investigation underway after newborn’s body found behind Man",
+  "[10 Dec 15:01:25] stale or low-score, skipped: Telangana Nipah virus alert | As ban on toddy kicks in, tapp",
+  "[10 Dec 15:01:25] stale or low-score, skipped: Bihar road accident: Khan Sir 'out of danger'; moved to Patn",
+  "[10 Dec 15:01:25] stale or low-score, skipped: Popular educator and YouTuber Khan Sir injured after car ram",
+  "[10 Dec 15:01:25] stale or low-score, skipped: Sharp, Melie Kerr and Illing make it a canter for New Zealan",
+  "[10 Dec 15:01:25] stale or low-score, skipped: BBL previews: Perth Scorchers begin defence against soon-to-",
+  "[10 Dec 15:01:25] queued for editorial pass (no safe auto frame): Dushmantha Chameera backs Sri Lanka’s pace attack ahead of India T20I ",
+  "[10 Dec 15:01:25] stale or low-score, skipped: 1 More Dies With Nipah Symptoms In Karimnagar; Suspected Tol",
+  "[10 Dec 15:01:25] stale or low-score, skipped: Trader Dies While Boarding Moving Train at Alwal Station",
+  "[10 Dec 15:01:25] stale or low-score, skipped: Telangana: Nipah death toll rises to five; one patient under",
+  "[10 Dec 15:01:25] stale or low-score, skipped: From Kashmir to Kanyakumari: Telangana cop Gaddam Mallesh ta",
+  "[10 Dec 15:01:25] stale or low-score, skipped: Mbappe beats Messi’s record as Real Madrid hand drubbing to ",
+  "[10 Dec 15:01:25] stale or low-score, skipped: Indian Super League: Bengaluru FC edges Mohun Bagan, climbs ",
+  "[10 Dec 15:01:25] stale or low-score, skipped: Rohan Bopanna appointed India's Davis Cup captain, replaces ",
+  "[10 Dec 15:01:25] stale or low-score, skipped: Vaibhav Sooryavanshi named Bihar captain for first 2 Vijay H",
+  "[10 Dec 15:01:25] stale or low-score, skipped: South Africa field six debutants, ask India to bowl in Gqebe",
+  "[10 Dec 15:01:25] stale or low-score, skipped: Salman Rushdie’s attacker faces sentencing in federal case",
+  "[10 Dec 15:01:25] stale or low-score, skipped: What’s Dhoni’s 10-minute anger rule that helped Ayush Mhatre",
+  "[10 Dec 15:01:25] stale or low-score, skipped: Telangana Nipah outbreak signals wider virus risk across Ind",
+  "[10 Dec 15:01:25] stale or low-score, skipped: 12-Hour Bandh Over Teacher Shortage In Arunachal's Longding ",
+  "[10 Dec 15:01:25] stale or low-score, skipped: 'King of Europe' - Mbappe stars under 'classic Mourinho'",
+  "[10 Dec 15:01:25] stale or low-score, skipped: 'There is just darkness for us' - Rashid appeals to ICC for ",
+  "[10 Dec 15:01:25] stale or low-score, skipped: In Bengal, woman and son murdered, then 6th encounter killin",
+  "[10 Dec 15:01:25] stale or low-score, skipped: Tom Haines named Sussex's County Championship captain",
+  "[10 Dec 15:01:25] stale or low-score, skipped: Atkinson reclaims new-ball role ahead of Johannesburg Test",
+  "[10 Dec 15:01:25] queued for editorial pass (no safe auto frame): Man-eater tiger hunt: Kumki elephant deployed in search of animal atta",
+  "[10 Dec 15:01:25] stale or low-score, skipped: SJ Suryah Helps Injured Woman After Road Accident in Chennai",
+  "[10 Dec 15:01:25] stale or low-score, skipped: Stokes: Entering IPL auction was last-minute call",
+  "[10 Dec 15:01:25] stale or low-score, skipped: Woman Kills Husband Over Family Dispute In Kaikaluru"
  ]
 }
