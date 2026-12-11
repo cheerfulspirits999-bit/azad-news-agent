@@ -1,5 +1,5 @@
 {
- "at": "2026-12-10T14:16:15Z",
+ "at": "2026-12-11T14:52:54Z",
  "keys": {
   "RU_API_KEY": "set(len=73)",
   "GEMINI_API_KEY": "set(len=53)",
@@ -10,16 +10,16 @@
  "lanes": {
   "openrouter_free_raw": {
    "http": 200,
-   "body": "\n         \n{\"id\":\"gen-1796912175-mV28OqmzlT4L1x5ruBrw\",\"object\":\"chat.completion\",\"created\":1796912175,\"model\":\"nvidia/nemotron-3-ultra-550b-a55b:free\",\"provider\":\"Nvidia\",\"system_fingerprint\":null,\"service_tier\":null,\"choices\":[{\"index\":0,\"logprobs\":null,\"finish_reason\":\"length\",\"native_finish_reas"
+   "body": "\n         \n{\"id\":\"gen-1797000775-02WjJa5joNtqE5ckT7RH\",\"object\":\"chat.completion\",\"created\":1797000775,\"model\":\"nvidia/nemotron-3-ultra-550b-a55b:free\",\"provider\":\"Nvidia\",\"system_fingerprint\":null,\"service_tier\":null,\"choices\":[{\"index\":0,\"logprobs\":null,\"finish_reason\":\"length\",\"native_finish_reas"
   },
   "openrouter_free_engine": {
    "method": "llm",
    "ok": true,
    "problems": "[]",
    "lines": [
-    "Telangana hukumat ne nayi data centre policy ko manzoori de di",
-    "Officials ke mutabiq yeh project paanch hazar mulazmatain paida kare ga",
-    "Cabinet ne single-window clearance system ko bhi manzoor kar liya"
+    "Telangana hukumat nayi data centre policy manzoor kar di",
+    "Officials kehte hain ke yeh project paanch hazaar rozgar paida karega",
+    "Cabinet ne bhi single-window clearance system ko manzoori de di"
    ]
   },
   "openai_direct": {
