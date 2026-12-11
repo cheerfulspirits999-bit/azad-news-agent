@@ -1,64 +1,63 @@
 {
- "cycle": "20261211-2319",
- "at": "2026-12-11T23:29:15.872827+05:30",
+ "cycle": "20261212-0000",
+ "at": "2026-12-12T00:08:50.718259+05:30",
  "candidates": 170,
  "published_this_cycle": 0,
- "digest": "PUBLISHED auto-digest-2026-12-11-s2327",
+ "digest": "PUBLISHED auto-digest-2026-12-12-s0004",
  "ru": {
   "pre_ru_picks": 5,
   "to_translate": 5,
   "kills": {
-   "passthrough-refused": "all"
+   "digits": [
+    2,
+    3
+   ]
   },
   "engine": {
-   "ok": false,
+   "ok": true,
    "lines_in": 5,
    "lines_want": 5,
-   "method": "fallback",
-   "problems": "['Lines [1, 2, 3, 4, 5] copy 4+ consecutive English words verbatim into the Roman Urdu. Re-express those phrases in Urdu; keep only proper nouns/brands/technica"
+   "method": "llm",
+   "problems": "[]"
   },
-  "accepted": 3,
+  "accepted": 4,
   "salvaged": [
-   1,
-   3,
-   4
+   2
   ],
   "via": {
-   "1": "primary",
-   "3": "gemini-flash-lite-latest",
-   "4": "gemini-flash-lite-latest"
+   "2": "gemini-flash-lite-latest"
   }
  },
  "tail": [
-  "[11 Dec 23:29:15] stale or low-score, skipped: Folk Singer Shot Dead In Celebratory Firing At Jodhpur Weddi",
-  "[11 Dec 23:29:15] stale or low-score, skipped: Vizag : Class 9 Student Killed, 3 Injured As Car Rams Autori",
-  "[11 Dec 23:29:15] stale or low-score, skipped: Kurnool-bound RTC Bus Overturns Near Pebbair, Conductor Kill",
-  "[11 Dec 23:29:15] stale or low-score, skipped: Class 10 Student Killed, 2 Injured As Car Rams Culvert In Pa",
-  "[11 Dec 23:29:15] stale or low-score, skipped: TGSRTC driver dies after suffering heart attack on Secundera",
-  "[11 Dec 23:29:15] stale or low-score, skipped: Hyderabad: Class X student dies after allegedly collapsing d",
-  "[11 Dec 23:29:15] stale or low-score, skipped: TGSRTC bus conductor killed as Hyderabad-bound bus overturns",
-  "[11 Dec 23:29:15] stale or low-score, skipped: Keralam Assembly’s rejection of Delimitation Bill a continua",
-  "[11 Dec 23:29:15] stale or low-score, skipped: Simon Harmer: Fleming will make England a harder team to bea",
-  "[11 Dec 23:29:15] stale or low-score, skipped: Nitish Kumar Reddy: I 'really want game time' during ODI ser",
-  "[11 Dec 23:29:15] stale or low-score, skipped: Nizamabad school prepares to host Khelo India Youth Games ta",
-  "[11 Dec 23:29:15] stale or low-score, skipped: Triple Riding Claims Lives of 2 Youngsters in Suryapet",
-  "[11 Dec 23:29:15] stale or low-score, skipped: Two students, bus conductor killed in three accidents in And",
-  "[11 Dec 23:29:15] stale or low-score, skipped: Youth Stabbed to Death in Warangal; Old Dispute Suspected",
-  "[11 Dec 23:29:15] stale or low-score, skipped: All 67 Samples Test Negative for Nipah; 435 in Home Quaranti",
-  "[11 Dec 23:29:15] stale or low-score, skipped: England drawn with Colombia for 2027 Women's World Cup",
-  "[11 Dec 23:29:15] stale or low-score, skipped: Jamie Murray seeks Davis Cup captaincy but defers to Andy",
-  "[11 Dec 23:29:15] stale or low-score, skipped: Coventry to file report over Man Utd delay",
-  "[11 Dec 23:29:15] stale or low-score, skipped: 675 SIM cards, 3 phones, 4 bank staff: Hyderabad Police expo",
-  "[11 Dec 23:29:15] stale or low-score, skipped: Telangana outbreak sharpens focus on Nipah vaccine race",
-  "[11 Dec 23:29:15] queued for editorial pass (no safe auto frame): Tanker hit in Gulf of Aden, Houthis say strikes killed 8 in Sanaa",
-  "[11 Dec 23:29:15] stale or low-score, skipped: Karnataka Cow Law 2026 vs 2020: Higher Fines, Tighter Transp",
-  "[11 Dec 23:29:15] stale or low-score, skipped: Punch, the internet-famous monkey, dies aged one at Japanese",
-  "[11 Dec 23:29:15] stale or low-score, skipped: Bidar Murder: Family Says Activist Was Targeted for Raising ",
-  "[11 Dec 23:29:15] stale or low-score, skipped: A call, a Rs 1,000 dispute: How 4 friends allegedly plotted ",
-  "[11 Dec 23:29:15] stale or low-score, skipped: Centre asks states to up surveillance for Nipah virus, deplo",
-  "[11 Dec 23:29:15] stale or low-score, skipped: 4,526 Challans, 56 FIRs: Delhi Cops Crack Down On Wrong-Side",
-  "[11 Dec 23:29:15] stale or low-score, skipped: CBI secures deportation of wanted drug trafficker from Oman",
-  "[11 Dec 23:29:15] stale or low-score, skipped: Indian tennis prospects Maaya, Shrivalli to face internation",
-  "[11 Dec 23:29:15] stale or low-score, skipped: Anantnag: CRPF jawan injured during firing practice"
+  "[12 Dec 00:08:50] stale or low-score, skipped: Nipah virus: Telangana govt rejects outbreak claims in Hyder",
+  "[12 Dec 00:08:50] queued for editorial pass (no safe auto frame): Wife claims planned killing in murder of Hubballi rowdy-sheeter",
+  "[12 Dec 00:08:50] queued for editorial pass (no safe auto frame): Sarfaraz Khan named Mumbai captain for Vijay Hazare Trophy",
+  "[12 Dec 00:08:50] stale or low-score, skipped: Nathan Lyon draws confidence from New Zealand’s historic 3-0",
+  "[12 Dec 00:08:50] stale or low-score, skipped: 16-Year-Old Student Dies After Forced To Do Squats For Comin",
+  "[12 Dec 00:08:50] stale or low-score, skipped: Vizag : Class 9 Student Killed, 3 Injured As Car Rams Autori",
+  "[12 Dec 00:08:50] stale or low-score, skipped: Kurnool-bound RTC Bus Overturns Near Pebbair, Conductor Kill",
+  "[12 Dec 00:08:50] stale or low-score, skipped: Class 10 Student Killed, 2 Injured As Car Rams Culvert In Pa",
+  "[12 Dec 00:08:50] stale or low-score, skipped: TGSRTC driver dies after suffering heart attack on Secundera",
+  "[12 Dec 00:08:50] stale or low-score, skipped: Hyderabad: Class X student dies after allegedly collapsing d",
+  "[12 Dec 00:08:50] stale or low-score, skipped: TGSRTC bus conductor killed as Hyderabad-bound bus overturns",
+  "[12 Dec 00:08:50] stale or low-score, skipped: Simon Harmer: Fleming will make England a harder team to bea",
+  "[12 Dec 00:08:50] stale or low-score, skipped: Folk Singer Shot Dead In Celebratory Firing At Jodhpur Weddi",
+  "[12 Dec 00:08:50] stale or low-score, skipped: Nitish Kumar Reddy: I 'really want game time' during ODI ser",
+  "[12 Dec 00:08:50] stale or low-score, skipped: Triple Riding Claims Lives of 2 Youngsters in Suryapet",
+  "[12 Dec 00:08:50] stale or low-score, skipped: Two students, bus conductor killed in three accidents in And",
+  "[12 Dec 00:08:50] stale or low-score, skipped: England drawn with Colombia for 2027 Women's World Cup",
+  "[12 Dec 00:08:50] stale or low-score, skipped: 675 SIM cards, 3 phones, 4 bank staff: Hyderabad Police expo",
+  "[12 Dec 00:08:50] stale or low-score, skipped: Telangana outbreak sharpens focus on Nipah vaccine race",
+  "[12 Dec 00:08:50] stale or low-score, skipped: Nizamabad school prepares to host Khelo India Youth Games ta",
+  "[12 Dec 00:08:50] stale or low-score, skipped: Goa CM blames live-in relationships for rape cases, migrants",
+  "[12 Dec 00:08:50] queued for editorial pass (no safe auto frame): Tanker hit in Gulf of Aden, Houthis say strikes killed 8 in Sanaa",
+  "[12 Dec 00:08:50] stale or low-score, skipped: Karnataka Cow Law 2026 vs 2020: Higher Fines, Tighter Transp",
+  "[12 Dec 00:08:50] stale or low-score, skipped: Punch, the internet-famous monkey, dies aged one at Japanese",
+  "[12 Dec 00:08:50] stale or low-score, skipped: Bidar Murder: Family Says Activist Was Targeted for Raising ",
+  "[12 Dec 00:08:50] stale or low-score, skipped: A call, a Rs 1,000 dispute: How 4 friends allegedly plotted ",
+  "[12 Dec 00:08:50] stale or low-score, skipped: Centre asks states to up surveillance for Nipah virus, deplo",
+  "[12 Dec 00:08:50] stale or low-score, skipped: Jamie Murray seeks Davis Cup captaincy but defers to Andy",
+  "[12 Dec 00:08:50] stale or low-score, skipped: Coventry to file report over Man Utd delay",
+  "[12 Dec 00:08:50] stale or low-score, skipped: CBI secures deportation of wanted drug trafficker from Oman"
  ]
 }
