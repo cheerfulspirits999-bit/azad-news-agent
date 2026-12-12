@@ -1,5 +1,5 @@
 {
- "at": "2026-12-11T14:52:54Z",
+ "at": "2026-12-12T14:39:49Z",
  "keys": {
   "RU_API_KEY": "set(len=73)",
   "GEMINI_API_KEY": "set(len=53)",
@@ -9,31 +9,25 @@
  "endpoint": "https://openrouter.ai/api/v1/chat/completions",
  "lanes": {
   "openrouter_free_raw": {
-   "http": 200,
-   "body": "\n         \n{\"id\":\"gen-1797000775-02WjJa5joNtqE5ckT7RH\",\"object\":\"chat.completion\",\"created\":1797000775,\"model\":\"nvidia/nemotron-3-ultra-550b-a55b:free\",\"provider\":\"Nvidia\",\"system_fingerprint\":null,\"service_tier\":null,\"choices\":[{\"index\":0,\"logprobs\":null,\"finish_reason\":\"length\",\"native_finish_reas"
+   "http": 429,
+   "body": "{\"error\":{\"message\":\"Rate limit exceeded: free-models-per-day. Add 10 credits to unlock 1000 free model requests per day: https://openrouter.ai/settings/credits?utm_source=api&utm_campaign=free_daily_limit\",\"code\":429,\"metadata\":{\"headers\":{\"X-RateLimit-Limit\":\"50\",\"X-RateLimit-Remaining\":\"0\",\"X-Rat"
   },
   "openrouter_free_engine": {
-   "method": "llm",
-   "ok": true,
-   "problems": "[]",
-   "lines": [
-    "Telangana hukumat nayi data centre policy manzoor kar di",
-    "Officials kehte hain ke yeh project paanch hazaar rozgar paida karega",
-    "Cabinet ne bhi single-window clearance system ko manzoori de di"
-   ]
+   "skipped": true,
+   "reason": "raw probe HTTP 429"
   },
   "openai_direct": {
    "skipped": true,
    "reason": "no key"
   },
   "gemini_direct": {
-   "method": "fallback",
-   "ok": false,
-   "problems": "['Lines [2, 3] copy 4+ consecutive English words verbatim into the Roman Urdu. Re-express those phrases in Urdu; keep only proper nouns/brands/technical terms in English.', 'Output looks mostly untranslated (90% of words identical to English). Translate the sentences into natural Roman Urdu, keeping",
+   "method": "llm",
+   "ok": true,
+   "problems": "[]",
    "lines": [
-    "Telangana hukumat approves a naya data centre policy",
-    "Officials say the project will create five thousand jobs",
-    "The cabinet also cleared a single-window clearance system"
+    "Telangana hukumat ne nayi data centre policy manzoor kar li",
+    "Hukkam ke mutabiq is mansoobay se 5,000 mulazmatein paida hongi",
+    "Cabinet ne single-window clearance system ki bhi manzoori de di"
    ]
   }
  }
