@@ -1,5 +1,5 @@
 {
- "at": "2026-12-12T14:39:49Z",
+ "at": "2026-12-13T13:10:36Z",
  "keys": {
   "RU_API_KEY": "set(len=73)",
   "GEMINI_API_KEY": "set(len=53)",
@@ -9,12 +9,18 @@
  "endpoint": "https://openrouter.ai/api/v1/chat/completions",
  "lanes": {
   "openrouter_free_raw": {
-   "http": 429,
-   "body": "{\"error\":{\"message\":\"Rate limit exceeded: free-models-per-day. Add 10 credits to unlock 1000 free model requests per day: https://openrouter.ai/settings/credits?utm_source=api&utm_campaign=free_daily_limit\",\"code\":429,\"metadata\":{\"headers\":{\"X-RateLimit-Limit\":\"50\",\"X-RateLimit-Remaining\":\"0\",\"X-Rat"
+   "http": 200,
+   "body": "\n         \n{\"id\":\"gen-1797167437-ABChZnvA7RmU0CLQVb2N\",\"object\":\"chat.completion\",\"created\":1797167437,\"model\":\"nvidia/nemotron-3-ultra-550b-a55b:free\",\"provider\":\"Nvidia\",\"system_fingerprint\":null,\"service_tier\":null,\"choices\":[{\"index\":0,\"logprobs\":null,\"finish_reason\":\"length\",\"native_finish_reas"
   },
   "openrouter_free_engine": {
-   "skipped": true,
-   "reason": "raw probe HTTP 429"
+   "method": "llm",
+   "ok": true,
+   "problems": "[]",
+   "lines": [
+    "Telangana hukumat nayi data centre policy manzoor kar di",
+    "Afsaron ke mutabiq yeh project paanch hazar rozgar paida karega",
+    "Cabinet ne bhi single-window clearance system ko manzoori de di"
+   ]
   },
   "openai_direct": {
    "skipped": true,
@@ -25,8 +31,8 @@
    "ok": true,
    "problems": "[]",
    "lines": [
-    "Telangana hukumat ne nayi data centre policy manzoor kar li",
-    "Hukkam ke mutabiq is mansoobay se 5,000 mulazmatein paida hongi",
+    "Telangana hukumat ne nayi data centre policy ki manzoori de di",
+    "Hukkaam ka kehna hai ke is project se 5,000 mulazmatein paida hongi",
     "Cabinet ne single-window clearance system ki bhi manzoori de di"
    ]
   }
