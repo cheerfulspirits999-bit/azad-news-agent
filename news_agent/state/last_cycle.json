@@ -1,60 +1,52 @@
 {
- "cycle": "20261214-0543",
- "at": "2026-12-14T05:44:01.632074+05:30",
+ "cycle": "20261214-0554",
+ "at": "2026-12-14T05:54:50.786910+05:30",
  "candidates": 170,
  "published_this_cycle": 0,
  "digest": "duplicate, slot skipped",
  "ru": {
   "pre_ru_picks": 5,
   "to_translate": 5,
-  "kills": {
-   "passthrough-refused": "all"
-  },
+  "kills": {},
   "engine": {
-   "ok": false,
+   "ok": true,
    "lines_in": 5,
    "lines_want": 5,
-   "method": "fallback",
-   "problems": "['Lines [1, 2, 3, 4, 5] copy 4+ consecutive English words verbatim into the Roman Urdu. Re-express those phrases in Urdu; keep only proper nouns/brands/technica"
+   "method": "retry",
+   "problems": "[]"
   },
-  "accepted": 5,
-  "salvaged": [
-   2
-  ],
-  "via": {
-   "2": "primary"
-  }
+  "accepted": 5
  },
  "tail": [
-  "[14 Dec 05:44:01] stale or low-score, skipped: Defensive shambles and missed chances - Man Utd survival in ",
-  "[14 Dec 05:44:01] queued for editorial pass (no safe auto frame): Anti-terror force, key defence pacts unveiled as PM vows joint action ",
-  "[14 Dec 05:44:01] stale or low-score, skipped: Sri Lanka bowl; India pick Jadeja, Reddy and Kuldeep",
-  "[14 Dec 05:44:01] stale or low-score, skipped: Why Ishan Kishan over Shreyas Iyer in ODI XI is ideal for In",
-  "[14 Dec 05:44:01] stale or low-score, skipped: India vs Sri Lanka 1st ODI Playing 11 prediction: Kishan in,",
-  "[14 Dec 05:44:01] stale or low-score, skipped: Ishan Kishan focused on making most of number four opportuni",
-  "[14 Dec 05:44:01] stale or low-score, skipped: Sri Lanka opts to bowl against India in first ODI in Visakha",
-  "[14 Dec 05:44:01] stale or low-score, skipped: India vs Sri Lanka 1st ODI live streaming guide for 1st ODI ",
-  "[14 Dec 05:44:01] stale or low-score, skipped: Wrong-side driving leads to fatal car-bus collision in Anaka",
-  "[14 Dec 05:44:01] stale or low-score, skipped: Telangana Sends Subject-Wise Student Performance Reports to ",
-  "[14 Dec 05:44:01] stale or low-score, skipped: PSL-IPL tussle over players heats up",
-  "[14 Dec 05:44:01] stale or low-score, skipped: A River Treaty Drowned In India-Bangladesh Mistrust",
-  "[14 Dec 05:44:01] queued for editorial pass (no safe auto frame): Govt Gives ₹10 lakh Aid To Kin Of Elephant Attack Victim",
-  "[14 Dec 05:44:01] stale or low-score, skipped: 3 Cheetah Cubs Of Kuno ‘Deemed Dead’, Mystery Over Their Dis",
-  "[14 Dec 05:44:01] stale or low-score, skipped: Damaged Drainage Grill on Kothaguda Flyover Repaired Followi",
-  "[14 Dec 05:44:01] stale or low-score, skipped: Packed Test calendar a concern but IPL remains on Cummins' a",
-  "[14 Dec 05:44:01] stale or low-score, skipped: Explosion at Bengal coal mine leaves several workers injured",
-  "[14 Dec 05:44:01] stale or low-score, skipped: Missing migrant worker’s phone found in pond in Kochi",
-  "[14 Dec 05:44:01] stale or low-score, skipped: CISF foils gold smuggling bid at Bengaluru airport; 14 passe",
-  "[14 Dec 05:44:01] stale or low-score, skipped: West Bengal coal mine blast kills two, around 48 workers fea",
-  "[14 Dec 05:44:01] stale or low-score, skipped: Fire at Arasavalli Temple Raises Safety Concerns",
-  "[14 Dec 05:44:01] stale or low-score, skipped: Rajasthan’s Udaipur witnesses arson, stone-pelting after you",
-  "[14 Dec 05:44:01] stale or low-score, skipped: New Zealand call-up Ajaz Patel, will assess fast bowlers' wo",
-  "[14 Dec 05:44:01] stale or low-score, skipped: Lokesh Assures Support To Two Girls Orphaned After Their Fat",
-  "[14 Dec 05:44:01] stale or low-score, skipped: BBL previews: Eyes on Khawaja for Brisbane Heat, new era for",
-  "[14 Dec 05:44:01] stale or low-score, skipped: Mandhana: Would be fascinating to have a World Test Champion",
-  "[14 Dec 05:44:01] stale or low-score, skipped: Six Killed, Six Injured as Vehicle Plunges into Gorge in Utt",
-  "[14 Dec 05:44:01] stale or low-score, skipped: Mumbai Woman Tourist Dies as Rented Jeep Plunges into Mandov",
-  "[14 Dec 05:44:01] stale or low-score, skipped: Andhra Pradesh: Five killed, two critically injured as car c",
-  "[14 Dec 05:44:01] stale or low-score, skipped: Ashwin Naik dead: Shot in court, the gangster who ran Mumbai"
+  "[14 Dec 05:54:50] stale or low-score, skipped: Defensive shambles and missed chances - Man Utd survival in ",
+  "[14 Dec 05:54:50] queued for editorial pass (no safe auto frame): Anti-terror force, key defence pacts unveiled as PM vows joint action ",
+  "[14 Dec 05:54:50] stale or low-score, skipped: Sri Lanka bowl; India pick Jadeja, Reddy and Kuldeep",
+  "[14 Dec 05:54:50] stale or low-score, skipped: Why Ishan Kishan over Shreyas Iyer in ODI XI is ideal for In",
+  "[14 Dec 05:54:50] stale or low-score, skipped: India vs Sri Lanka 1st ODI Playing 11 prediction: Kishan in,",
+  "[14 Dec 05:54:50] stale or low-score, skipped: Ishan Kishan focused on making most of number four opportuni",
+  "[14 Dec 05:54:50] stale or low-score, skipped: Sri Lanka opts to bowl against India in first ODI in Visakha",
+  "[14 Dec 05:54:50] stale or low-score, skipped: India vs Sri Lanka 1st ODI live streaming guide for 1st ODI ",
+  "[14 Dec 05:54:50] stale or low-score, skipped: Wrong-side driving leads to fatal car-bus collision in Anaka",
+  "[14 Dec 05:54:50] stale or low-score, skipped: Telangana Sends Subject-Wise Student Performance Reports to ",
+  "[14 Dec 05:54:50] stale or low-score, skipped: PSL-IPL tussle over players heats up",
+  "[14 Dec 05:54:50] stale or low-score, skipped: A River Treaty Drowned In India-Bangladesh Mistrust",
+  "[14 Dec 05:54:50] queued for editorial pass (no safe auto frame): Govt Gives ₹10 lakh Aid To Kin Of Elephant Attack Victim",
+  "[14 Dec 05:54:50] stale or low-score, skipped: 3 Cheetah Cubs Of Kuno ‘Deemed Dead’, Mystery Over Their Dis",
+  "[14 Dec 05:54:50] stale or low-score, skipped: Damaged Drainage Grill on Kothaguda Flyover Repaired Followi",
+  "[14 Dec 05:54:50] stale or low-score, skipped: Packed Test calendar a concern but IPL remains on Cummins' a",
+  "[14 Dec 05:54:50] stale or low-score, skipped: Missing migrant worker’s phone found in pond in Kochi",
+  "[14 Dec 05:54:50] stale or low-score, skipped: CISF foils gold smuggling bid at Bengaluru airport; 14 passe",
+  "[14 Dec 05:54:50] stale or low-score, skipped: West Bengal coal mine blast kills two, around 48 workers fea",
+  "[14 Dec 05:54:50] stale or low-score, skipped: Fire at Arasavalli Temple Raises Safety Concerns",
+  "[14 Dec 05:54:50] stale or low-score, skipped: Explosion at Bengal coal mine leaves several workers injured",
+  "[14 Dec 05:54:50] stale or low-score, skipped: Rajasthan’s Udaipur witnesses arson, stone-pelting after you",
+  "[14 Dec 05:54:50] stale or low-score, skipped: New Zealand call-up Ajaz Patel, will assess fast bowlers' wo",
+  "[14 Dec 05:54:50] stale or low-score, skipped: Lokesh Assures Support To Two Girls Orphaned After Their Fat",
+  "[14 Dec 05:54:50] stale or low-score, skipped: BBL previews: Eyes on Khawaja for Brisbane Heat, new era for",
+  "[14 Dec 05:54:50] stale or low-score, skipped: Mandhana: Would be fascinating to have a World Test Champion",
+  "[14 Dec 05:54:50] stale or low-score, skipped: Six Killed, Six Injured as Vehicle Plunges into Gorge in Utt",
+  "[14 Dec 05:54:50] stale or low-score, skipped: Mumbai Woman Tourist Dies as Rented Jeep Plunges into Mandov",
+  "[14 Dec 05:54:50] stale or low-score, skipped: Andhra Pradesh: Five killed, two critically injured as car c",
+  "[14 Dec 05:54:50] stale or low-score, skipped: Ashwin Naik dead: Shot in court, the gangster who ran Mumbai"
  ]
 }
