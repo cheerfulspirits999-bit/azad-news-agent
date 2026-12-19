@@ -1,60 +1,52 @@
 {
- "cycle": "20261219-2204",
- "at": "2026-12-19T22:06:56.635767+05:30",
+ "cycle": "20261219-2310",
+ "at": "2026-12-19T23:12:45.489395+05:30",
  "candidates": 170,
  "published_this_cycle": 0,
- "digest": "PUBLISHED auto-digest-2026-12-19-s2205",
+ "digest": "PUBLISHED auto-digest-2026-12-19-s2311",
  "ru": {
   "pre_ru_picks": 5,
   "to_translate": 5,
-  "kills": {
-   "passthrough-refused": "all"
-  },
+  "kills": {},
   "engine": {
-   "ok": false,
+   "ok": true,
    "lines_in": 5,
    "lines_want": 5,
-   "method": "fallback",
-   "problems": "['Lines [1, 2, 3, 4, 5] copy 4+ consecutive English words verbatim into the Roman Urdu. Re-express those phrases in Urdu; keep only proper nouns/brands/technica"
+   "method": "retry",
+   "problems": "[]"
   },
-  "accepted": 5,
-  "salvaged": [
-   2
-  ],
-  "via": {
-   "2": "gemini-flash-lite-latest"
-  }
+  "accepted": 5
  },
  "tail": [
-  "[19 Dec 22:06:56] stale or low-score, skipped: ‘Missing CCTV, registers found’: CM Suvendu gives update as ",
-  "[19 Dec 22:06:56] stale or low-score, skipped: India’s food safety crisis: A growing threat to public healt",
-  "[19 Dec 22:06:56] stale or low-score, skipped: Hyderabad Police issue traffic advisory for Vaikuntha Ekadas",
-  "[19 Dec 22:06:56] stale or low-score, skipped: Husband kills wife, sets body on fire and abandons 18-month-",
-  "[19 Dec 22:06:56] stale or low-score, skipped: 395 Killed in Road Accidents in Chittoor District This Year",
-  "[19 Dec 22:06:56] queued for editorial pass (no safe auto frame): Madhyamam journalists’ strike dominates KUWJ State meet in Kozhikode",
-  "[19 Dec 22:06:56] stale or low-score, skipped: Ex-DSP’s son found dead at Congress MP Tariq Anwar’s guest h",
-  "[19 Dec 22:06:56] stale or low-score, skipped: Powerful floods leave 11 dead and more missing in Ecuador",
-  "[19 Dec 22:06:56] stale or low-score, skipped: India elect to bat against South Africa in second women’s OD",
-  "[19 Dec 22:06:56] stale or low-score, skipped: Temporary Ban on Drone Flying in Cyberabad",
-  "[19 Dec 22:06:56] stale or low-score, skipped: Marques Ackerman dares to dream after Joe Root ton sets loft",
-  "[19 Dec 22:06:56] stale or low-score, skipped: Lhuan-dre Pretorius to bat despite fracturing thumb",
-  "[19 Dec 22:06:56] stale or low-score, skipped: Bengal mine blast: 7 days on, what's causing delays in Asans",
-  "[19 Dec 22:06:56] stale or low-score, skipped: Hyderabad: How ex-B.Tech student operated drug cartel from O",
-  "[19 Dec 22:06:56] stale or low-score, skipped: Owen and Meredith likely to miss rest of the BBL through inj",
-  "[19 Dec 22:06:56] stale or low-score, skipped: India vs Sri Lanka 3rd ODI: Shubman Gill elects to bowl as t",
-  "[19 Dec 22:06:56] stale or low-score, skipped: Mehul Choksi declared FEO: Court flags refusal to return des",
-  "[19 Dec 22:06:56] stale or low-score, skipped: Assam Launches Drive Against Adulterated Food Materials",
-  "[19 Dec 22:06:56] stale or low-score, skipped: Baker: 'Phenomenal' IPL will help me prepare for the Ashes",
-  "[19 Dec 22:06:56] stale or low-score, skipped: Tusker That Killed 4 in Kodagu Captured After 21-Hour Operat",
-  "[19 Dec 22:06:56] stale or low-score, skipped: Ten days after wedding, Bihar woman plots husband’s murder w",
-  "[19 Dec 22:06:56] stale or low-score, skipped: Centre forms high level committee to probe Chinakuri mine ex",
-  "[19 Dec 22:06:56] stale or low-score, skipped: 21-Year-Old Man Killed by Wife’s Minor Lover 10 Days After M",
-  "[19 Dec 22:06:56] stale or low-score, skipped: JNTU-Raidurg contra-flow bus lane likely to open by January ",
-  "[19 Dec 22:06:56] stale or low-score, skipped: Nathan Smith five-for puts NZ ahead despite Head's 151 and I",
-  "[19 Dec 22:06:56] stale or low-score, skipped: You have to be answerable: Azharuddin hits out at Gautam Gam",
-  "[19 Dec 22:06:56] stale or low-score, skipped: CM Revanth Links KTR To Oocyte Racket, Dares Him to Seek CBI",
-  "[19 Dec 22:06:56] stale or low-score, skipped: Mendis ton, Shanaka’s unbeaten 79 power Sri Lanka to 311 aga",
-  "[19 Dec 22:06:56] stale or low-score, skipped: BRS Activists Pelt Stones at ABN Office over Oocyte Scam Rep",
-  "[19 Dec 22:06:56] stale or low-score, skipped: Tusker that killed 4 in Karnataka’s Kodagu captured in Nagar"
+  "[19 Dec 23:12:45] stale or low-score, skipped: Pet Dog Dies in Hyderabad High-Rise Fire",
+  "[19 Dec 23:12:45] stale or low-score, skipped: 6 killed in Bangladesh clashes as Hasina's banned Awami Leag",
+  "[19 Dec 23:12:45] stale or low-score, skipped: 5 Killed In Clashes Between Sheikh Hasina Supporters, Bangla",
+  "[19 Dec 23:12:45] stale or low-score, skipped: 62-year-old cycles 3,000 km for Drug-Free India campaign",
+  "[19 Dec 23:12:45] stale or low-score, skipped: Rahul Gandhi accuses BJP of transforming Goa into drug and c",
+  "[19 Dec 23:12:45] stale or low-score, skipped: Bangladesh on edge: 5 killed in clashes during Awami League ",
+  "[19 Dec 23:12:45] stale or low-score, skipped: Four food establishments in Bengaluru temporarily shut over ",
+  "[19 Dec 23:12:45] stale or low-score, skipped: Hyderabad Police issue traffic advisory for Vaikuntha Ekadas",
+  "[19 Dec 23:12:45] stale or low-score, skipped: Husband kills wife, sets body on fire and abandons 18-month-",
+  "[19 Dec 23:12:45] stale or low-score, skipped: 395 Killed in Road Accidents in Chittoor District This Year",
+  "[19 Dec 23:12:45] stale or low-score, skipped: Punjab Congress leader murder: Six, including two alleged ju",
+  "[19 Dec 23:12:45] stale or low-score, skipped: Ex-Police Officer's Son Found Dead At Congress MP's Home In ",
+  "[19 Dec 23:12:45] stale or low-score, skipped: Ex-cop's son found dead at Congress MP Tariq Anwar's Patna g",
+  "[19 Dec 23:12:45] stale or low-score, skipped: India elect to bat against South Africa in second women’s OD",
+  "[19 Dec 23:12:45] stale or low-score, skipped: Temporary Ban on Drone Flying in Cyberabad",
+  "[19 Dec 23:12:45] stale or low-score, skipped: Marques Ackerman dares to dream after Joe Root ton sets loft",
+  "[19 Dec 23:12:45] queued for editorial pass (no safe auto frame): Kohli: 'I got into a template where I just wanted to rotate strike'",
+  "[19 Dec 23:12:45] stale or low-score, skipped: Jewellery owner, family identify robbery suspect at Malampuz",
+  "[19 Dec 23:12:45] stale or low-score, skipped: ‘Missing CCTV, registers found’: CM Suvendu gives update as ",
+  "[19 Dec 23:12:45] stale or low-score, skipped: Bengal mine blast: What's causing delays in Asansol rescue o",
+  "[19 Dec 23:12:45] stale or low-score, skipped: Hyderabad: How ex-B.Tech student operated drug cartel from O",
+  "[19 Dec 23:12:45] stale or low-score, skipped: India vs Sri Lanka 3rd ODI: Shubman Gill elects to bowl as t",
+  "[19 Dec 23:12:45] stale or low-score, skipped: 'Rape a male problem, not woman's fault': Rahul rebukes Goa ",
+  "[19 Dec 23:12:45] stale or low-score, skipped: Mehul Choksi declared FEO: Court flags refusal to return des",
+  "[19 Dec 23:12:45] queued for editorial pass (no safe auto frame): Madhyamam journalists’ strike dominates KUWJ State meet in Kozhikode",
+  "[19 Dec 23:12:45] stale or low-score, skipped: Tusker That Killed 4 in Kodagu Captured After 21-Hour Operat",
+  "[19 Dec 23:12:45] stale or low-score, skipped: Ten days after wedding, Bihar woman plots husband’s murder w",
+  "[19 Dec 23:12:45] stale or low-score, skipped: Owen and Meredith likely to miss rest of the BBL through inj",
+  "[19 Dec 23:12:45] stale or low-score, skipped: JNTU-Raidurg contra-flow bus lane likely to open by January ",
+  "[19 Dec 23:12:45] stale or low-score, skipped: Nathan Smith five-for puts NZ ahead despite Head's 151 and I"
  ]
 }
