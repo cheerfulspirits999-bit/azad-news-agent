@@ -1,5 +1,5 @@
 {
- "at": "2026-12-19T04:55:20Z",
+ "at": "2026-12-20T04:44:57Z",
  "keys": {
   "RU_API_KEY": "set(len=73)",
   "GEMINI_API_KEY": "set(len=53)",
@@ -9,18 +9,12 @@
  "endpoint": "https://openrouter.ai/api/v1/chat/completions",
  "lanes": {
   "openrouter_free_raw": {
-   "http": 200,
-   "body": "{\"id\":\"gen-1797656120-RlTmUhwo5N1cMnY5cBHt\",\"object\":\"chat.completion\",\"created\":1797656120,\"model\":\"nvidia/nemotron-3-ultra-550b-a55b:free\",\"provider\":\"Nvidia\",\"system_fingerprint\":null,\"service_tier\":null,\"choices\":[{\"index\":0,\"logprobs\":null,\"finish_reason\":\"length\",\"native_finish_reason\":\"length"
+   "http": 400,
+   "body": "{\"error\":{\"message\":\"Provider returned error\",\"code\":400,\"metadata\":{\"raw\":\"{\\\"status\\\":400,\\\"title\\\":\\\"Bad Request\\\",\\\"detail\\\":\\\"Function id '948fe171-ce7a-4332-8bc0-5e14e90259f9': DEGRADED function cannot be invoked\\\"}\",\"provider_name\":\"Nvidia\",\"is_byok\":false}},\"user_id\":\"user_3Ju8lpfk58DFv3LdFX"
   },
   "openrouter_free_engine": {
-   "method": "llm",
-   "ok": true,
-   "problems": "[]",
-   "lines": [
-    "Telangana hukumat ne nayi data centre policy manzoor kar di",
-    "Afsaron ke mutabiq yeh project paanch hazar rozgar ke mauqay paida karega",
-    "Cabinet ne single-window clearance system ko bhi manzoori de di"
-   ]
+   "skipped": true,
+   "reason": "raw probe HTTP 400"
   },
   "openai_direct": {
    "skipped": true,
