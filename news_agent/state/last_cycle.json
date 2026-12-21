@@ -1,57 +1,64 @@
 {
- "cycle": "20261221-1603",
- "at": "2026-12-21T16:11:54.979759+05:30",
+ "cycle": "20261221-1706",
+ "at": "2026-12-21T17:15:00.263276+05:30",
  "candidates": 170,
  "published_this_cycle": 0,
- "digest": "PUBLISHED auto-digest-2026-12-21-s1607",
+ "digest": "PUBLISHED auto-digest-2026-12-21-s1713",
  "ru": {
-  "pre_ru_picks": 1,
-  "to_translate": 1,
+  "pre_ru_picks": 5,
+  "to_translate": 5,
   "kills": {
-   "digits": [
-    1,
-    1
-   ]
+   "passthrough-refused": "all"
   },
   "engine": {
-   "ok": true,
-   "lines_in": 1,
-   "lines_want": 1,
-   "method": "retry",
-   "problems": "[]"
+   "ok": false,
+   "lines_in": 5,
+   "lines_want": 5,
+   "method": "fallback",
+   "problems": "['Lines [1, 2, 3, 4, 5] copy 4+ consecutive English words verbatim into the Roman Urdu. Re-express those phrases in Urdu; keep only proper nouns/brands/technica"
   },
-  "accepted": 1
+  "accepted": 3,
+  "salvaged": [
+   1,
+   3,
+   4
+  ],
+  "via": {
+   "1": "nvidia/nemotron-3.5-lightning:free",
+   "3": "gemini-3.5-flash-lite",
+   "4": "gemini-flash-lite-latest"
+  }
  },
  "tail": [
-  "[21 Dec 16:11:54] stale or low-score, skipped: Kuhnemann added to Australia's injury list; Rocchiccioli set",
-  "[21 Dec 16:11:54] stale or low-score, skipped: 2 Techies Found Dead In Hotel Room",
-  "[21 Dec 16:11:54] stale or low-score, skipped: Three Constable Aspirants Hurt In Nilgai Collision",
-  "[21 Dec 16:11:54] stale or low-score, skipped: Three killed, including toddler, as lorry rams auto in Zahee",
-  "[21 Dec 16:11:54] queued for editorial pass (no safe auto frame): Cyber attack on Bank of Maharashtra, Rs 92.5 crores siphoned-off, OTP ",
-  "[21 Dec 16:11:54] stale or low-score, skipped: Mumbai Police book four for drug use at Sunburn Festival",
-  "[21 Dec 16:11:54] stale or low-score, skipped: 'The young are dying': Drones carrying heroin plague skies o",
-  "[21 Dec 16:11:54] stale or low-score, skipped: 8 dead, 100 injured: Why Bangladesh is witnessing fresh viol",
-  "[21 Dec 16:11:54] stale or low-score, skipped: Keralam pharmacists call for ICMR research centre to strengt",
-  "[21 Dec 16:11:54] queued for editorial pass (no safe auto frame): 'Party of goons': BJP's Nishikant Dubey targets Congress over 1978 pla",
-  "[21 Dec 16:11:54] stale or low-score, skipped: Telangana Police warn of strangers’ party fraud",
-  "[21 Dec 16:11:54] stale or low-score, skipped: Bangladesh clashes: 8 dead, over 100 injured; Hasina alleges",
-  "[21 Dec 16:11:54] stale or low-score, skipped: Glenn Phillips reveals why he turned down PSL to stay with G",
-  "[21 Dec 16:11:54] stale or low-score, skipped: 2026 marks collapse of Maoist movement in former stronghold ",
-  "[21 Dec 16:11:54] stale or low-score, skipped: Why Mhambrey feels Shreyas losing India ODI vice-captaincy i",
-  "[21 Dec 16:11:54] stale or low-score, skipped: Bank of Maharashtra reverses BCCI’s  ₹3.5 crore: Weak 'maker",
-  "[21 Dec 16:11:54] stale or low-score, skipped: 26-year-old software engineer’s death in Gurugram crash",
-  "[21 Dec 16:11:54] stale or low-score, skipped: India plans mandatory skill tests for blood bank technical s",
-  "[21 Dec 16:11:54] stale or low-score, skipped: Anakapalli Road Accident: Two Youths From Rambilli Killed In",
-  "[21 Dec 16:11:54] stale or low-score, skipped: Opinion: Nipah outbreak in Telangana — a lesson in One Healt",
-  "[21 Dec 16:11:54] stale or low-score, skipped: Sreenidi Deccan beat Dempo SC 2-0 to top Indian Football Lea",
-  "[21 Dec 16:11:54] stale or low-score, skipped: The Pak-American PSL owner offering Virat Kohli USD 50 milli",
-  "[21 Dec 16:11:54] stale or low-score, skipped: India’s missing young women: neither learning nor earning",
-  "[21 Dec 16:11:54] stale or low-score, skipped: How technology transformed football at FIFA World Cup 2026",
-  "[21 Dec 16:11:54] stale or low-score, skipped: Chinakuri mine blast: Recovered body count rises to 36",
-  "[21 Dec 16:11:54] stale or low-score, skipped: Bengal mine blast: Rescuers use underwater cameras, drones; ",
-  "[21 Dec 16:11:54] stale or low-score, skipped: Rahul Dravid’s son Anvay makes senior domestic debut for Kar",
-  "[21 Dec 16:11:54] stale or low-score, skipped: Drug-carrying drones leave India's Punjab gripped by fear an",
-  "[21 Dec 16:11:54] stale or low-score, skipped: Bengal mine disaster: Another body recovered from Chinakuri ",
-  "[21 Dec 16:11:54] stale or low-score, skipped: Paine highlights PSL pay disparity as Multan Sultans target "
+  "[21 Dec 17:15:00] stale or low-score, skipped: India aim to extend winning run against Sri Lanka in T20I se",
+  "[21 Dec 17:15:00] stale or low-score, skipped: Kuhnemann added to Australia's injury list; Rocchiccioli set",
+  "[21 Dec 17:15:00] stale or low-score, skipped: 2 Techies Found Dead In Hotel Room",
+  "[21 Dec 17:15:00] stale or low-score, skipped: Three Constable Aspirants Hurt In Nilgai Collision",
+  "[21 Dec 17:15:00] stale or low-score, skipped: Mumbai Police book four for drug use at Sunburn Festival",
+  "[21 Dec 17:15:00] stale or low-score, skipped: 'The young are dying': Drones carrying heroin plague skies o",
+  "[21 Dec 17:15:00] stale or low-score, skipped: Keralam pharmacists call for ICMR research centre to strengt",
+  "[21 Dec 17:15:00] stale or low-score, skipped: Telangana Police warn of strangers’ party fraud",
+  "[21 Dec 17:15:00] stale or low-score, skipped: Bangladesh clashes: 8 dead, over 100 injured; Hasina alleges",
+  "[21 Dec 17:15:00] stale or low-score, skipped: 2026 marks collapse of Maoist movement in former stronghold ",
+  "[21 Dec 17:15:00] stale or low-score, skipped: Photographer behind Kasab’s 26/11 photos, Sebastian, dies at",
+  "[21 Dec 17:15:00] stale or low-score, skipped: 26-year-old software engineer’s death in Gurugram crash",
+  "[21 Dec 17:15:00] stale or low-score, skipped: Hamstring injury sidelines Shardul Thakur from Vijay Hazare ",
+  "[21 Dec 17:15:00] stale or low-score, skipped: Anakapalli Road Accident: Two Youths From Rambilli Killed In",
+  "[21 Dec 17:15:00] stale or low-score, skipped: Opinion: Nipah outbreak in Telangana — a lesson in One Healt",
+  "[21 Dec 17:15:00] stale or low-score, skipped: Russia’s Crimea crisis: How is Ukraine striking the Kerch Br",
+  "[21 Dec 17:15:00] stale or low-score, skipped: India’s missing young women: neither learning nor earning",
+  "[21 Dec 17:15:00] stale or low-score, skipped: How technology transformed football at FIFA World Cup 2026",
+  "[21 Dec 17:15:00] stale or low-score, skipped: India look to maintain winning momentum against South Africa",
+  "[21 Dec 17:15:00] queued for editorial pass (no safe auto frame): 'Party of goons': BJP's Nishikant Dubey targets Congress over 1978 pla",
+  "[21 Dec 17:15:00] stale or low-score, skipped: Bengal mine blast: Rescuers use underwater cameras, drones; ",
+  "[21 Dec 17:15:00] stale or low-score, skipped: Rahul Dravid’s son Anvay makes senior domestic debut for Kar",
+  "[21 Dec 17:15:00] stale or low-score, skipped: Drug-carrying drones leave India's Punjab gripped by fear an",
+  "[21 Dec 17:15:00] stale or low-score, skipped: How a heart arrived in dead of night to give 38-year-old Bih",
+  "[21 Dec 17:15:00] stale or low-score, skipped: Paine highlights PSL pay disparity as Multan Sultans target ",
+  "[21 Dec 17:15:00] stale or low-score, skipped: Odisha Woman Donates Brain-Dead Husband's Organs On Her Birt",
+  "[21 Dec 17:15:00] stale or low-score, skipped: 'Endured enough': Families of Asansol miners clash with poli",
+  "[21 Dec 17:15:00] stale or low-score, skipped: Lahore HC Pulls Up Punjab Police Over 315 Missing Women",
+  "[21 Dec 17:15:00] stale or low-score, skipped: Lalu Yadav, Rabri, Tejashwi to face trial as court frames ch",
+  "[21 Dec 17:15:00] stale or low-score, skipped: Rs 92 crore, OTP flaw: Inside the Bank of Maharashtra cyber "
  ]
 }
