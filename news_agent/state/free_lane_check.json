@@ -1,5 +1,5 @@
 {
- "at": "2026-12-22T06:32:36Z",
+ "at": "2026-12-23T05:48:54Z",
  "keys": {
   "RU_API_KEY": "set(len=73)",
   "GEMINI_API_KEY": "set(len=53)",
@@ -9,12 +9,18 @@
  "endpoint": "https://openrouter.ai/api/v1/chat/completions",
  "lanes": {
   "openrouter_free_raw": {
-   "http": 404,
-   "body": "{\"error\":{\"message\":\"Provider returned error\",\"code\":404,\"metadata\":{\"raw\":\"{\\\"status\\\":404,\\\"title\\\":\\\"Not Found\\\",\\\"detail\\\":\\\"Function '8c5526a6-7ce6-4d65-b5d6-62c72144cf15': Not found for account 'sxpm0VR-knE2_K2__i14ZbzmXEludXpJbFGRvrvc08w'\\\"}\",\"provider_name\":\"Nvidia\",\"is_byok\":false}},\"user_i"
+   "http": 200,
+   "body": "\n         \n{\"id\":\"gen-1798004934-gnOzuI8oQ3gnAz2uXDhT\",\"object\":\"chat.completion\",\"created\":1798004934,\"model\":\"nvidia/nemotron-3-ultra-550b-a55b:free\",\"provider\":\"Nvidia\",\"system_fingerprint\":null,\"service_tier\":null,\"choices\":[{\"index\":0,\"logprobs\":null,\"finish_reason\":\"length\",\"native_finish_reas"
   },
   "openrouter_free_engine": {
-   "skipped": true,
-   "reason": "raw probe HTTP 404"
+   "method": "llm",
+   "ok": true,
+   "problems": "[]",
+   "lines": [
+    "Telangana hukumat nayi data centre policy manzoor kar di",
+    "Afsaron ka kehna hai ke yeh project 5 hazar rozgar paida karega",
+    "Cabinet ne bhi single-window clearance system ko manzoori de di"
+   ]
   },
   "openai_direct": {
    "skipped": true,
