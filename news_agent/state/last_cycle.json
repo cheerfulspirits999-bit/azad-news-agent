@@ -1,60 +1,52 @@
 {
- "cycle": "20261224-1010",
- "at": "2026-12-24T10:19:58.314727+05:30",
+ "cycle": "20261224-1030",
+ "at": "2026-12-24T10:32:27.170240+05:30",
  "candidates": 170,
  "published_this_cycle": 0,
- "digest": "starved: <3 publishable Urdu lines",
+ "digest": "PUBLISHED auto-digest-2026-12-24-s1031",
  "ru": {
   "pre_ru_picks": 5,
   "to_translate": 5,
-  "kills": {
-   "passthrough-refused": "all"
-  },
+  "kills": {},
   "engine": {
-   "ok": false,
+   "ok": true,
    "lines_in": 5,
    "lines_want": 5,
-   "method": "fallback",
-   "problems": "['Lines [1, 2, 3, 4, 5] copy 4+ consecutive English words verbatim into the Roman Urdu. Re-express those phrases in Urdu; keep only proper nouns/brands/technica"
+   "method": "retry",
+   "problems": "[]"
   },
-  "accepted": 1,
-  "salvaged": [
-   1
-  ],
-  "via": {
-   "1": "nvidia/nemotron-3.5-lightning:free"
-  }
+  "accepted": 5
  },
  "tail": [
-  "[24 Dec 10:19:58] stale or low-score, skipped: 3 Killed, 10 Injured as School Van Crushed Between Two Truck",
-  "[24 Dec 10:19:58] stale or low-score, skipped: Melie and Jess Kerr, Nensi Patel combine to seal 3-0 sweep o",
-  "[24 Dec 10:19:58] stale or low-score, skipped: Four Killed, 14 Injured as Pick-up Vehicle Plunges into Gorg",
-  "[24 Dec 10:19:58] stale or low-score, skipped: 3 Youth Killed in NH-765 Crash",
-  "[24 Dec 10:19:58] stale or low-score, skipped: Leopard kills calf in Vikarabad village, panic continues for",
-  "[24 Dec 10:19:58] stale or low-score, skipped: BRS flags Hyderabad water crisis, raises farmers’ and civic ",
-  "[24 Dec 10:19:58] stale or low-score, skipped: Two Found Dead in Lodge Room in Siddipet",
-  "[24 Dec 10:19:58] stale or low-score, skipped: Telangana Sets Up Joint Outbreak Response Teams Amid Nipah S",
-  "[24 Dec 10:19:58] stale or low-score, skipped: Bengal mine blast: NHRC sends notices, BJP ‘purifies’ Rahul’",
-  "[24 Dec 10:19:58] stale or low-score, skipped: India look for more of the same in Cuttack, Sri Lanka need m",
-  "[24 Dec 10:19:58] stale or low-score, skipped: Nirav Modi's sister Purvi gets pardon in PNB fraud cases: Wh",
-  "[24 Dec 10:19:58] stale or low-score, skipped: Congress leader Kamal Kishore murder case: key shooter held",
-  "[24 Dec 10:19:58] stale or low-score, skipped: Krishna Water Supply Works Completed Early",
-  "[24 Dec 10:19:58] stale or low-score, skipped: Mangaluru: 21-Year-Old Woman Killed In Road Accident, Scoote",
-  "[24 Dec 10:19:58] stale or low-score, skipped: ‘My fate, don't worry': Delhi woman’s last words to mother b",
-  "[24 Dec 10:19:58] stale or low-score, skipped: Telangana cab, auto drivers call nighttime strike till Dec 3",
-  "[24 Dec 10:19:58] stale or low-score, skipped: Ashmita Chaliha, Anmol Kharb enter women’s singles final at ",
-  "[24 Dec 10:19:58] stale or low-score, skipped: 5 Missing, Buildings Damaged In China Chemical Plant Explosi",
-  "[24 Dec 10:19:58] stale or low-score, skipped: Rahul Gandhi stopped from visiting Chinakuri mine site, meet",
-  "[24 Dec 10:19:58] stale or low-score, skipped: Chinakuri blast puts spotlight on safety gaps in coal mines",
-  "[24 Dec 10:19:58] stale or low-score, skipped: Parliament to adjourn early today to let MPs be part of Xmas",
-  "[24 Dec 10:19:58] stale or low-score, skipped: 11 days after Chinakuri mine blast, West Bengal police arres",
-  "[24 Dec 10:19:58] stale or low-score, skipped: Man’s defence of ‘unlawful’ transaction in cheque bounce cas",
-  "[24 Dec 10:19:58] stale or low-score, skipped: Car used by accused in Mangalapuram rape case found with sun",
-  "[24 Dec 10:19:58] stale or low-score, skipped: Cabinet Expansion: ‘Let Us See After A Week,' Says DK Shivak",
-  "[24 Dec 10:19:58] stale or low-score, skipped: Cyberabad to Pilot Contra-Flow Bus Lanes on 7-km JNTU–Raidur",
-  "[24 Dec 10:19:58] stale or low-score, skipped: 26-Year-Old Sabarimala Devotee From Telangana Drowns in Pamb",
-  "[24 Dec 10:19:58] stale or low-score, skipped: Pope drafted into England Test squad as batting and wicketke",
-  "[24 Dec 10:19:58] stale or low-score, skipped: IPL ratifies new RCB and Royals ownership structure",
-  "[24 Dec 10:19:58] stale or low-score, skipped: AP Draws Up Plan To Avert Drinking Water Crisis In 5,402 Hab"
+  "[24 Dec 10:32:27] stale or low-score, skipped: 3 Killed, 10 Injured as School Van Crushed Between Two Truck",
+  "[24 Dec 10:32:27] stale or low-score, skipped: Melie and Jess Kerr, Nensi Patel combine to seal 3-0 sweep o",
+  "[24 Dec 10:32:27] stale or low-score, skipped: Four Killed, 14 Injured as Pick-up Vehicle Plunges into Gorg",
+  "[24 Dec 10:32:27] stale or low-score, skipped: Andhra Man Accused of Killing Migrant Labourer Held",
+  "[24 Dec 10:32:27] stale or low-score, skipped: 3 Youth Killed in NH-765 Crash",
+  "[24 Dec 10:32:27] stale or low-score, skipped: Leopard kills calf in Vikarabad village, panic continues for",
+  "[24 Dec 10:32:27] stale or low-score, skipped: BRS flags Hyderabad water crisis, raises farmers’ and civic ",
+  "[24 Dec 10:32:27] stale or low-score, skipped: Two Found Dead in Lodge Room in Siddipet",
+  "[24 Dec 10:32:27] stale or low-score, skipped: Telangana Sets Up Joint Outbreak Response Teams Amid Nipah S",
+  "[24 Dec 10:32:27] stale or low-score, skipped: Bengal mine blast: NHRC sends notices, BJP ‘purifies’ Rahul’",
+  "[24 Dec 10:32:27] stale or low-score, skipped: India look for more of the same in Cuttack, Sri Lanka need m",
+  "[24 Dec 10:32:27] stale or low-score, skipped: Nirav Modi's sister Purvi gets pardon in PNB fraud cases: Wh",
+  "[24 Dec 10:32:27] stale or low-score, skipped: Congress leader Kamal Kishore murder case: key shooter held",
+  "[24 Dec 10:32:27] stale or low-score, skipped: Krishna Water Supply Works Completed Early",
+  "[24 Dec 10:32:27] stale or low-score, skipped: Mangaluru: 21-Year-Old Woman Killed In Road Accident, Scoote",
+  "[24 Dec 10:32:27] stale or low-score, skipped: ‘My fate, don't worry': Delhi woman’s last words to mother b",
+  "[24 Dec 10:32:27] stale or low-score, skipped: Telangana cab, auto drivers call nighttime strike till Dec 3",
+  "[24 Dec 10:32:27] stale or low-score, skipped: Ashmita Chaliha, Anmol Kharb enter women’s singles final at ",
+  "[24 Dec 10:32:27] stale or low-score, skipped: Rahul Gandhi stopped from visiting Chinakuri mine site, meet",
+  "[24 Dec 10:32:27] stale or low-score, skipped: Chinakuri blast puts spotlight on safety gaps in coal mines",
+  "[24 Dec 10:32:27] stale or low-score, skipped: Parliament to adjourn early today to let MPs be part of Xmas",
+  "[24 Dec 10:32:27] stale or low-score, skipped: 11 days after Chinakuri mine blast, West Bengal police arres",
+  "[24 Dec 10:32:27] stale or low-score, skipped: Man’s defence of ‘unlawful’ transaction in cheque bounce cas",
+  "[24 Dec 10:32:27] stale or low-score, skipped: Car used by accused in Mangalapuram rape case found with sun",
+  "[24 Dec 10:32:27] stale or low-score, skipped: Cabinet Expansion: ‘Let Us See After A Week,' Says DK Shivak",
+  "[24 Dec 10:32:27] stale or low-score, skipped: Cyberabad to Pilot Contra-Flow Bus Lanes on 7-km JNTU–Raidur",
+  "[24 Dec 10:32:27] stale or low-score, skipped: 26-Year-Old Sabarimala Devotee From Telangana Drowns in Pamb",
+  "[24 Dec 10:32:27] stale or low-score, skipped: Pope drafted into England Test squad as batting and wicketke",
+  "[24 Dec 10:32:27] stale or low-score, skipped: IPL ratifies new RCB and Royals ownership structure",
+  "[24 Dec 10:32:27] stale or low-score, skipped: AP Draws Up Plan To Avert Drinking Water Crisis In 5,402 Hab"
  ]
 }
