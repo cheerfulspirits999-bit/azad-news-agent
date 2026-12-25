@@ -1,40 +1,63 @@
 {
- "cycle": "20261226-0405",
- "at": "2026-12-26T04:06:21.062434+05:30",
+ "cycle": "20261226-0416",
+ "at": "2026-12-26T04:21:10.542436+05:30",
  "candidates": 170,
  "published_this_cycle": 0,
- "digest": "gate closed: ncards 4/24, gap 52 min, retry_pending=0",
- "ru": {},
+ "digest": "PUBLISHED auto-digest-2026-12-26-s0419",
+ "ru": {
+  "pre_ru_picks": 5,
+  "to_translate": 5,
+  "kills": {
+   "digits": [
+    1,
+    5
+   ]
+  },
+  "engine": {
+   "ok": true,
+   "lines_in": 5,
+   "lines_want": 5,
+   "method": "llm",
+   "problems": "[]"
+  },
+  "accepted": 4,
+  "salvaged": [
+   5
+  ],
+  "via": {
+   "5": "gemini-flash-lite-latest"
+  }
+ },
  "tail": [
-  "[26 Dec 04:06:21] stale or low-score, skipped: Odisha: Migrant Worker Dies After Falling From Train; Villag",
-  "[26 Dec 04:06:21] stale or low-score, skipped: Search for missing boy continues across Telangana-Chhattisga",
-  "[26 Dec 04:06:21] stale or low-score, skipped: ‘Driver, not murderer’: Bengal road crash accused’s family o",
-  "[26 Dec 04:06:21] stale or low-score, skipped: Delhi Court Acquits Six in 2020 Northeast Delhi Riots Murder",
-  "[26 Dec 04:06:21] stale or low-score, skipped: Sahaja defeats Bhamidipaty in straight sets at Pune ITF tour",
-  "[26 Dec 04:06:21] stale or low-score, skipped: Jensi Kanabar eyes Asian Games gold after record-breaking ye",
-  "[26 Dec 04:06:21] stale or low-score, skipped: 17-year-old’s body with gun shot wound, broken spine, found ",
-  "[26 Dec 04:06:21] stale or low-score, skipped: After KIYG, tennis prodigy Jensi Kanabar eyes junior Grand S",
-  "[26 Dec 04:06:21] stale or low-score, skipped: Nagavali Bridge Remains Incomplete for 20 Years Despite Part",
-  "[26 Dec 04:06:21] stale or low-score, skipped: Dal Lake fire damages 7 houseboats, 17 huts in Srinagar; 50 ",
-  "[26 Dec 04:06:21] stale or low-score, skipped: Assam CMO Prioritises Reports of Darrang People Trapped in M",
-  "[26 Dec 04:06:21] stale or low-score, skipped: 'Justice cannot be replaced by bullets': BJP, TMC clash over",
-  "[26 Dec 04:06:21] stale or low-score, skipped: Sri Sathya Sai District: 2 Youths Killed, One Injured in Car",
-  "[26 Dec 04:06:21] stale or low-score, skipped: 42 Police Stations In Southern Tamil Nadu Declared Drug-Free",
-  "[26 Dec 04:06:21] stale or low-score, skipped: 17-year-old beaten, spine broken, shot dead in East Delhi on",
-  "[26 Dec 04:06:21] stale or low-score, skipped: Collegium System Has Total Opacity, Arbitrariness: Retiring ",
-  "[26 Dec 04:06:21] stale or low-score, skipped: Woman Dies during Abortion in Kurnool, Boyfriend Dies by Sui",
-  "[26 Dec 04:06:21] stale or low-score, skipped: Heavy Rush At Kondagattu Temple; Devotees Wait Up To Four Ho",
-  "[26 Dec 04:06:21] stale or low-score, skipped: From humble beginnings to India colours, Ashish Tani Purti p",
-  "[26 Dec 04:06:21] stale or low-score, skipped: Manipur swimmer Lanchenba  eyes Asian Games and Olympics aft",
-  "[26 Dec 04:06:21] stale or low-score, skipped: India coach Salvi praises Shafali Verma’s leadership ahead o",
-  "[26 Dec 04:06:21] stale or low-score, skipped: Poland looks to India for 155 mm ammunition as defence ties ",
-  "[26 Dec 04:06:21] stale or low-score, skipped: Fire Breaks Out Near Dal Lake in Srinagar, Several Huts Gutt",
-  "[26 Dec 04:06:21] stale or low-score, skipped: Indian-Origin Man Kills Wife, Sleeps Beside Body At US Home",
-  "[26 Dec 04:06:21] stale or low-score, skipped: Merry Christmas, except for criminals: Trump claims 126-year",
-  "[26 Dec 04:06:21] stale or low-score, skipped: Indian Men’s Hockey: Continental Glory, World Cup Woes in 20",
-  "[26 Dec 04:06:21] stale or low-score, skipped: Sunil Gavaskar bats for giving Shreyas Iyer a long rope afte",
-  "[26 Dec 04:06:21] stale or low-score, skipped: Pope Leo’s Christmas message highlights suffering in Gaza, S",
-  "[26 Dec 04:06:21] stale or low-score, skipped: 66 goals in 10 games - the most remarkable day in English fo",
-  "[26 Dec 04:06:21] stale or low-score, skipped: Two more tankers catch fire after hitting naval mines near S"
+  "[26 Dec 04:21:10] stale or low-score, skipped: Search for missing boy continues across Telangana-Chhattisga",
+  "[26 Dec 04:21:10] stale or low-score, skipped: ‘Driver, not murderer’: Bengal road crash accused’s family o",
+  "[26 Dec 04:21:10] stale or low-score, skipped: Sahaja defeats Bhamidipaty in straight sets at Pune ITF tour",
+  "[26 Dec 04:21:10] stale or low-score, skipped: Jensi Kanabar eyes Asian Games gold after record-breaking ye",
+  "[26 Dec 04:21:10] stale or low-score, skipped: 17-year-old’s body with gun shot wound, broken spine, found ",
+  "[26 Dec 04:21:10] stale or low-score, skipped: After KIYG, tennis prodigy Jensi Kanabar eyes junior Grand S",
+  "[26 Dec 04:21:10] stale or low-score, skipped: Nagavali Bridge Remains Incomplete for 20 Years Despite Part",
+  "[26 Dec 04:21:10] stale or low-score, skipped: Lok Sabha sets new record with 154 private members' bills in",
+  "[26 Dec 04:21:10] stale or low-score, skipped: Dal Lake fire damages 7 houseboats, 17 huts in Srinagar; 50 ",
+  "[26 Dec 04:21:10] stale or low-score, skipped: Assam CMO Prioritises Reports of Darrang People Trapped in M",
+  "[26 Dec 04:21:10] stale or low-score, skipped: Delhi Court Acquits Six in 2020 Northeast Delhi Riots Murder",
+  "[26 Dec 04:21:10] stale or low-score, skipped: 'Justice cannot be replaced by bullets': BJP, TMC clash over",
+  "[26 Dec 04:21:10] stale or low-score, skipped: Sri Sathya Sai District: 2 Youths Killed, One Injured in Car",
+  "[26 Dec 04:21:10] stale or low-score, skipped: 42 Police Stations In Southern Tamil Nadu Declared Drug-Free",
+  "[26 Dec 04:21:10] stale or low-score, skipped: 17-year-old beaten, spine broken, shot dead in East Delhi on",
+  "[26 Dec 04:21:10] stale or low-score, skipped: Collegium System Has Total Opacity, Arbitrariness: Retiring ",
+  "[26 Dec 04:21:10] stale or low-score, skipped: Woman Dies during Abortion in Kurnool, Boyfriend Dies by Sui",
+  "[26 Dec 04:21:10] stale or low-score, skipped: Heavy Rush At Kondagattu Temple; Devotees Wait Up To Four Ho",
+  "[26 Dec 04:21:10] stale or low-score, skipped: From humble beginnings to India colours, Ashish Tani Purti p",
+  "[26 Dec 04:21:10] stale or low-score, skipped: Manipur swimmer Lanchenba  eyes Asian Games and Olympics aft",
+  "[26 Dec 04:21:10] stale or low-score, skipped: India coach Salvi praises Shafali Verma’s leadership ahead o",
+  "[26 Dec 04:21:10] stale or low-score, skipped: Poland looks to India for 155 mm ammunition as defence ties ",
+  "[26 Dec 04:21:10] stale or low-score, skipped: Fire Breaks Out Near Dal Lake in Srinagar, Several Huts Gutt",
+  "[26 Dec 04:21:10] stale or low-score, skipped: Indian-Origin Man Kills Wife, Sleeps Beside Body At US Home",
+  "[26 Dec 04:21:10] stale or low-score, skipped: Merry Christmas, except for criminals: Trump claims 126-year",
+  "[26 Dec 04:21:10] stale or low-score, skipped: Indian Men’s Hockey: Continental Glory, World Cup Woes in 20",
+  "[26 Dec 04:21:10] stale or low-score, skipped: Sunil Gavaskar bats for giving Shreyas Iyer a long rope afte",
+  "[26 Dec 04:21:10] stale or low-score, skipped: Pope Leo’s Christmas message highlights suffering in Gaza, S",
+  "[26 Dec 04:21:10] stale or low-score, skipped: 66 goals in 10 games - the most remarkable day in English fo",
+  "[26 Dec 04:21:10] stale or low-score, skipped: Two more tankers catch fire after hitting naval mines near S"
  ]
 }
