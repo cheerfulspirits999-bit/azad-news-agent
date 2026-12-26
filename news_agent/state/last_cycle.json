@@ -1,56 +1,62 @@
 {
- "cycle": "20261226-1349",
- "at": "2026-12-26T13:55:07.079457+05:30",
+ "cycle": "20261226-1458",
+ "at": "2026-12-26T15:02:41.129882+05:30",
  "candidates": 170,
  "published_this_cycle": 0,
- "digest": "PUBLISHED auto-digest-2026-12-26-s1353",
+ "digest": "PUBLISHED auto-digest-2026-12-26-s1501",
  "ru": {
   "pre_ru_picks": 5,
-  "to_translate": 5,
+  "to_translate": 4,
   "kills": {
    "digits": [
-    3
+    5
    ]
   },
   "engine": {
    "ok": true,
-   "lines_in": 5,
-   "lines_want": 5,
-   "method": "llm",
+   "lines_in": 4,
+   "lines_want": 4,
+   "method": "retry",
    "problems": "[]"
   },
-  "accepted": 4
+  "accepted": 4,
+  "salvaged": [
+   5
+  ],
+  "via": {
+   "5": "nvidia/nemotron-3.5-lightning:free"
+  }
  },
  "tail": [
-  "[26 Dec 13:55:07] stale or low-score, skipped: The reasons behind Liverpool's curious running stats",
-  "[26 Dec 13:55:07] stale or low-score, skipped: From the UP playbook? West Bengal sees 8th police 'encounter",
-  "[26 Dec 13:55:07] stale or low-score, skipped: 'Coal mafia over workers' lives': Rahul slams BJP over Megha",
-  "[26 Dec 13:55:07] stale or low-score, skipped: 13 dead in fire at retirement home in southern Brazil",
-  "[26 Dec 13:55:07] stale or low-score, skipped: India in Tennis 2026: Davis Cup upset, Asiad heartbreak, Maa",
-  "[26 Dec 13:55:07] stale or low-score, skipped: $500 mn ‘Citadel’ Collapse",
-  "[26 Dec 13:55:07] stale or low-score, skipped: US man held for visa fraud flees cop van on way to court; ca",
-  "[26 Dec 13:55:07] stale or low-score, skipped: New Highway to Cut Hyderabad–Vijayawada Travel Time: BJP",
-  "[26 Dec 13:55:07] stale or low-score, skipped: Seven killed, one missing in road and avalanche accidents in",
-  "[26 Dec 13:55:07] stale or low-score, skipped: Searching for LG, Samsung service centres on Google? Hyderab",
-  "[26 Dec 13:55:07] stale or low-score, skipped: Canada warns citizens, OCI cardholders against participating",
-  "[26 Dec 13:55:07] stale or low-score, skipped: Virat Kohli should play as long as he wants, says former Ind",
-  "[26 Dec 13:55:07] stale or low-score, skipped: APSRTC Contract Staff To Get Accident Insurance Cover Of Up ",
-  "[26 Dec 13:55:07] stale or low-score, skipped: Indian-origin man charged with wife’s murder after she plann",
-  "[26 Dec 13:55:07] stale or low-score, skipped: Shah Renames Neemuch CRPF Centre After Lachit Borphukan; Not",
-  "[26 Dec 13:55:07] stale or low-score, skipped: Odisha: Migrant Worker Dies After Falling From Train; Villag",
-  "[26 Dec 13:55:07] stale or low-score, skipped: Search for missing boy continues across Telangana-Chhattisga",
-  "[26 Dec 13:55:07] stale or low-score, skipped: ‘Driver, not murderer’: Bengal road crash accused’s family o",
-  "[26 Dec 13:55:07] stale or low-score, skipped: Delhi Court Acquits Six in 2020 Northeast Delhi Riots Murder",
-  "[26 Dec 13:55:07] stale or low-score, skipped: Sri Sathya Sai District: 2 Youths Killed, One Injured in Car",
-  "[26 Dec 13:55:07] stale or low-score, skipped: 42 Police Stations In Southern Tamil Nadu Declared Drug-Free",
-  "[26 Dec 13:55:07] stale or low-score, skipped: 17-year-old beaten, spine broken, shot dead in East Delhi on",
-  "[26 Dec 13:55:07] stale or low-score, skipped: Massive Fire Breaks Out At Chemical Factory In Agra",
-  "[26 Dec 13:55:07] stale or low-score, skipped: Assam CMO Prioritises Reports of Darrang People Trapped in M",
-  "[26 Dec 13:55:07] stale or low-score, skipped: From humble beginnings to India colours, Ashish Tani Purti p",
-  "[26 Dec 13:55:07] stale or low-score, skipped: Manipur swimmer Lanchenba  eyes Asian Games and Olympics aft",
-  "[26 Dec 13:55:07] stale or low-score, skipped: From Andhra Pradesh to Hyderabad: Students Cross Borders for",
-  "[26 Dec 13:55:07] stale or low-score, skipped: Bike Stunts, Illegal Races and Horse Rides Create Traffic Me",
-  "[26 Dec 13:55:07] stale or low-score, skipped: Heavy Traffic Jam on Srisailam Ghat Road as Devotees Flock t",
-  "[26 Dec 13:55:07] stale or low-score, skipped: Australia reach 81-3 against New Zealand on rain-hit Boxing "
+  "[26 Dec 15:02:41] stale or low-score, skipped: Milestone a testament to Jamieson's 'character, resilience, ",
+  "[26 Dec 15:02:41] stale or low-score, skipped: Caught on CCTV: 2 gunmen fire at Haryana BJP leader playing ",
+  "[26 Dec 15:02:41] queued for editorial pass (no safe auto frame): Sabarimala: CPI(M) Steps Up Attack on UDF Govt Ahead of Mandala Puja",
+  "[26 Dec 15:02:41] stale or low-score, skipped: From the UP playbook? West Bengal sees 8th police 'encounter",
+  "[26 Dec 15:02:41] stale or low-score, skipped: 'Coal mafia over workers' lives': Rahul slams BJP over Megha",
+  "[26 Dec 15:02:41] stale or low-score, skipped: DR Congo’s capital Kinshasa floods leave at least 115 dead",
+  "[26 Dec 15:02:41] stale or low-score, skipped: $500 mn ‘Citadel’ Collapse",
+  "[26 Dec 15:02:41] stale or low-score, skipped: Who is Anil Agrawal? Meet key suspect in Mahadev betting cas",
+  "[26 Dec 15:02:41] stale or low-score, skipped: New Highway to Cut Hyderabad–Vijayawada Travel Time: BJP",
+  "[26 Dec 15:02:41] queued for editorial pass (no safe auto frame): Mahout Killed in Elephant Attack During Temple Festival in Keralam",
+  "[26 Dec 15:02:41] stale or low-score, skipped: 17-year-old found shot dead in Delhi, role of friends under ",
+  "[26 Dec 15:02:41] stale or low-score, skipped: Seven killed, one missing in road and avalanche accidents in",
+  "[26 Dec 15:02:41] stale or low-score, skipped: Searching for LG, Samsung service centres on Google? Hyderab",
+  "[26 Dec 15:02:41] stale or low-score, skipped: Canada warns citizens, OCI cardholders against participating",
+  "[26 Dec 15:02:41] stale or low-score, skipped: The reasons behind Liverpool's curious running stats",
+  "[26 Dec 15:02:41] stale or low-score, skipped: Virat Kohli should play as long as he wants, says former Ind",
+  "[26 Dec 15:02:41] stale or low-score, skipped: APSRTC Contract Staff To Get Accident Insurance Cover Of Up ",
+  "[26 Dec 15:02:41] stale or low-score, skipped: Indian-origin man charged with wife’s murder after she plann",
+  "[26 Dec 15:02:41] stale or low-score, skipped: Shah Renames Neemuch CRPF Centre After Lachit Borphukan; Not",
+  "[26 Dec 15:02:41] stale or low-score, skipped: Odisha: Migrant Worker Dies After Falling From Train; Villag",
+  "[26 Dec 15:02:41] stale or low-score, skipped: Search for missing boy continues across Telangana-Chhattisga",
+  "[26 Dec 15:02:41] stale or low-score, skipped: ‘Driver, not murderer’: Bengal road crash accused’s family o",
+  "[26 Dec 15:02:41] stale or low-score, skipped: Delhi Court Acquits Six in 2020 Northeast Delhi Riots Murder",
+  "[26 Dec 15:02:41] stale or low-score, skipped: Karnataka Food Safety Wing Inspects 220 Bakeries, Fines Rs 7",
+  "[26 Dec 15:02:41] stale or low-score, skipped: Assam CMO Prioritises Reports of Darrang People Trapped in M",
+  "[26 Dec 15:02:41] stale or low-score, skipped: From humble beginnings to India colours, Ashish Tani Purti p",
+  "[26 Dec 15:02:41] stale or low-score, skipped: Leopard sightings in Rangareddy brings shrinking habitat in ",
+  "[26 Dec 15:02:41] stale or low-score, skipped: 60 Medical Students’ Photos Morphed; Police Register Case in",
+  "[26 Dec 15:02:41] stale or low-score, skipped: From Andhra Pradesh to Hyderabad: Students Cross Borders for",
+  "[26 Dec 15:02:41] stale or low-score, skipped: Australia reach 81-3 against New Zealand on rain-hit Boxing "
  ]
 }
