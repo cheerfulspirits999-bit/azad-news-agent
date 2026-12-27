@@ -1,60 +1,52 @@
 {
- "cycle": "20261227-1548",
- "at": "2026-12-27T15:52:35.099296+05:30",
+ "cycle": "20261227-1656",
+ "at": "2026-12-27T16:58:32.210509+05:30",
  "candidates": 170,
  "published_this_cycle": 0,
- "digest": "PUBLISHED auto-digest-2026-12-27-s1551",
+ "digest": "PUBLISHED auto-digest-2026-12-27-s1657",
  "ru": {
   "pre_ru_picks": 5,
   "to_translate": 5,
-  "kills": {
-   "passthrough-refused": "all"
-  },
+  "kills": {},
   "engine": {
-   "ok": false,
+   "ok": true,
    "lines_in": 5,
    "lines_want": 5,
-   "method": "fallback",
-   "problems": "['Lines [1, 2, 3, 4, 5] copy 4+ consecutive English words verbatim into the Roman Urdu. Re-express those phrases in Urdu; keep only proper nouns/brands/technica"
+   "method": "llm",
+   "problems": "[]"
   },
-  "accepted": 4,
-  "salvaged": [
-   4
-  ],
-  "via": {
-   "4": "gemini-flash-lite-latest"
-  }
+  "accepted": 5
  },
  "tail": [
-  "[27 Dec 15:52:35] stale or low-score, skipped: KTR Questions Rahul’s Silence On SLBC Tunnel Tragedy",
-  "[27 Dec 15:52:35] stale or low-score, skipped: Hyderabad water crisis: Singur, Manjeera supplies dip; HMWSS",
-  "[27 Dec 15:52:35] stale or low-score, skipped: Massive avalanche hits Gurez village, two killed in Ladakh d",
-  "[27 Dec 15:52:35] queued for editorial pass (no safe auto frame): 'Reluctant spinner' Ravindra turning into New Zealand's unlikely weapo",
-  "[27 Dec 15:52:35] stale or low-score, skipped: Virat Kohli upset over fans’ behaviour during Kabini trip",
-  "[27 Dec 15:52:35] stale or low-score, skipped: Chohan to have surgery on facial fracture after team-mate co",
-  "[27 Dec 15:52:35] stale or low-score, skipped: Nepal: Chopper carrying construction equipment crashes after",
-  "[27 Dec 15:52:35] stale or low-score, skipped: 4 killed after helicopter carrying construction material cra",
-  "[27 Dec 15:52:35] stale or low-score, skipped: Nizamabad commissionerate crimes decline by 4 pc in 2026",
-  "[27 Dec 15:52:35] stale or low-score, skipped: Tilak Varma ranks Asia Cup final heroics No. 1 in blind-rank",
-  "[27 Dec 15:52:35] stale or low-score, skipped: 25 years of Vijayawada edition: Chronicling Vijayawada’s spo",
-  "[27 Dec 15:52:35] stale or low-score, skipped: Shafali Verma, Richa Ghosh power India to 1-0",
-  "[27 Dec 15:52:35] stale or low-score, skipped: 617 Telangana Students Identified in Drug Cases, 178 Linked ",
-  "[27 Dec 15:52:35] stale or low-score, skipped: Jagga Reddy Defends Rahul's Visit to Coal Mine Blast Victims",
-  "[27 Dec 15:52:35] stale or low-score, skipped: Miyapur police arrest consultancy manager for cheating job s",
-  "[27 Dec 15:52:35] stale or low-score, skipped: Three injured as two groups clash during procession in Mir C",
-  "[27 Dec 15:52:35] stale or low-score, skipped: Delhi man killed after group of 10-12 men chase him, repeate",
-  "[27 Dec 15:52:35] stale or low-score, skipped: 10 pilgrims killed in road accident in Karnataka on Bengalur",
-  "[27 Dec 15:52:35] stale or low-score, skipped: Two-Year-Old Boy Drowns After Falling into Water-Filled Drum",
-  "[27 Dec 15:52:35] stale or low-score, skipped: Aditya Roy Kapur’s dating rumours with Natasa grab eyeballs",
-  "[27 Dec 15:52:35] stale or low-score, skipped: Jasprit Bumrah hails Gujarat Premier League as platform for ",
-  "[27 Dec 15:52:35] stale or low-score, skipped: SUV catches fire inside tunnel in Himachal’s Mandi, occupant",
-  "[27 Dec 15:52:35] stale or low-score, skipped: Nine Tirupati devotees killed in crash on Bengaluru-Mysuru E",
-  "[27 Dec 15:52:35] stale or low-score, skipped: Delhi man objects to car-o-bar, SUV driver chases him, rams ",
-  "[27 Dec 15:52:35] stale or low-score, skipped: Four Odisha Tourists Killed As boulder Crushes Cab On Jammu-",
-  "[27 Dec 15:52:35] stale or low-score, skipped: Nine Dead, Several Missing as Avalanches Hit J&K, Ladakh",
-  "[27 Dec 15:52:35] stale or low-score, skipped: AP Neta Natter | Lokesh Gives Failure A Makeover, Calls It A",
-  "[27 Dec 15:52:35] stale or low-score, skipped: Cricketer Pangi Of ASR Earns Pradhan Mantri Bal Puraskar",
-  "[27 Dec 15:52:35] stale or low-score, skipped: 617 students identified in Telangana drug cases in 2026; 292",
-  "[27 Dec 15:52:35] stale or low-score, skipped: Indian-origin teen dies by suicide in NYC after relationship"
+  "[27 Dec 16:58:32] stale or low-score, skipped: Crimes in commissionerate rise 5pc in 2026, says Gaush Alam",
+  "[27 Dec 16:58:32] stale or low-score, skipped: News In Frames: Mumbai drinks, Dapurmal walks",
+  "[27 Dec 16:58:32] stale or low-score, skipped: Tilak Varma ranks Asia Cup final heroics No. 1 in blind-rank",
+  "[27 Dec 16:58:32] stale or low-score, skipped: 25 years of Vijayawada edition: Chronicling Vijayawada’s spo",
+  "[27 Dec 16:58:32] stale or low-score, skipped: Shafali Verma, Richa Ghosh power India to 1-0",
+  "[27 Dec 16:58:32] stale or low-score, skipped: Jagga Reddy Defends Rahul's Visit to Coal Mine Blast Victims",
+  "[27 Dec 16:58:32] stale or low-score, skipped: Miyapur police arrest consultancy manager for cheating job s",
+  "[27 Dec 16:58:32] stale or low-score, skipped: Scores injured as pro-Netanyahu protesters clash with Israel",
+  "[27 Dec 16:58:32] stale or low-score, skipped: Madrasa students injured as car hits them on national highwa",
+  "[27 Dec 16:58:32] stale or low-score, skipped: Three vehicles in Uma Bharti’s convoy collide in M.P.’s Rais",
+  "[27 Dec 16:58:32] stale or low-score, skipped: Three injured as two groups clash during procession in Mir C",
+  "[27 Dec 16:58:32] stale or low-score, skipped: Break-up, birthday cake and a severed head: How Coimbatore t",
+  "[27 Dec 16:58:32] stale or low-score, skipped: 20-year-old e-rickshaw driver stabbed to death in Delhi over",
+  "[27 Dec 16:58:32] stale or low-score, skipped: 10 pilgrims killed in road accident in Karnataka on Bengalur",
+  "[27 Dec 16:58:32] stale or low-score, skipped: Two-Year-Old Boy Drowns After Falling into Water-Filled Drum",
+  "[27 Dec 16:58:32] queued for editorial pass (no safe auto frame): 'Reluctant spinner' Ravindra turning into New Zealand's unlikely weapo",
+  "[27 Dec 16:58:32] stale or low-score, skipped: Virat Kohli upset over fans’ behaviour during Kabini trip",
+  "[27 Dec 16:58:32] stale or low-score, skipped: Chohan to have surgery on facial fracture after team-mate co",
+  "[27 Dec 16:58:32] stale or low-score, skipped: Aditya Roy Kapur’s dating rumours with Natasa grab eyeballs",
+  "[27 Dec 16:58:32] stale or low-score, skipped: Nizamabad commissionerate crimes decline by 4 pc in 2026",
+  "[27 Dec 16:58:32] stale or low-score, skipped: Jasprit Bumrah hails Gujarat Premier League as platform for ",
+  "[27 Dec 16:58:32] stale or low-score, skipped: SUV catches fire inside tunnel in Himachal’s Mandi, occupant",
+  "[27 Dec 16:58:32] stale or low-score, skipped: Nine Tirupati devotees killed in crash on Bengaluru-Mysuru E",
+  "[27 Dec 16:58:32] stale or low-score, skipped: Four Odisha Tourists Killed As boulder Crushes Cab On Jammu-",
+  "[27 Dec 16:58:32] stale or low-score, skipped: Nine Dead, Several Missing as Avalanches Hit J&K, Ladakh",
+  "[27 Dec 16:58:32] stale or low-score, skipped: AP Neta Natter | Lokesh Gives Failure A Makeover, Calls It A",
+  "[27 Dec 16:58:32] stale or low-score, skipped: Cricketer Pangi Of ASR Earns Pradhan Mantri Bal Puraskar",
+  "[27 Dec 16:58:32] stale or low-score, skipped: 617 students identified in Telangana drug cases in 2026; 292",
+  "[27 Dec 16:58:32] stale or low-score, skipped: 224 booked for drunk driving in Cyberabad over the weekend",
+  "[27 Dec 16:58:32] stale or low-score, skipped: Are women in Hyderabad safe? Data shows crime up 19 pc in 20"
  ]
 }
