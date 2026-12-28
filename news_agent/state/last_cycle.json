@@ -1,52 +1,62 @@
 {
- "cycle": "20261228-0621",
- "at": "2026-12-28T06:24:23.801171+05:30",
+ "cycle": "20261228-0634",
+ "at": "2026-12-28T06:37:10.698821+05:30",
  "candidates": 170,
  "published_this_cycle": 0,
- "digest": "starved: <3 publishable Urdu lines",
+ "digest": "PUBLISHED auto-digest-2026-12-28-s0635",
  "ru": {
-  "pre_ru_picks": 2,
-  "to_translate": 2,
-  "kills": {},
+  "pre_ru_picks": 4,
+  "to_translate": 4,
+  "kills": {
+   "digits": [
+    4
+   ]
+  },
   "engine": {
    "ok": true,
-   "lines_in": 2,
-   "lines_want": 2,
+   "lines_in": 4,
+   "lines_want": 4,
    "method": "llm",
    "problems": "[]"
   },
-  "accepted": 2
+  "accepted": 4,
+  "salvaged": [
+   4
+  ],
+  "via": {
+   "4": "gemini-flash-lite-latest"
+  }
  },
  "tail": [
-  "[28 Dec 06:24:23] stale or low-score, skipped: Simrik Air helicopter crashes in Nepal’s Dolakha, all 4 kill",
-  "[28 Dec 06:24:23] stale or low-score, skipped: India vs Sri Lanka Playing 11, 3rd T20 Match: Gurnoor Brar i",
-  "[28 Dec 06:24:23] stale or low-score, skipped: 'A rollercoaster ride' - Iyer on first year as full-time T20",
-  "[28 Dec 06:24:23] stale or low-score, skipped: Snowfall death toll rises to 12 in J&K, several missing",
-  "[28 Dec 06:24:23] stale or low-score, skipped: Pothole death: Collective seeks to draw public attention to ",
-  "[28 Dec 06:24:23] stale or low-score, skipped: Murder isn't justice: Rahul Gandhi targets Bengal govt over ",
-  "[28 Dec 06:24:23] stale or low-score, skipped: J&K snowfall death toll hits 12, world's only floating post ",
-  "[28 Dec 06:24:23] stale or low-score, skipped: Mirra Andreeva beats World No. 3 Sabalenka to claim Incheon ",
-  "[28 Dec 06:24:23] stale or low-score, skipped: Tilak Varma ranks Asia Cup final heroics No. 1 in blind-rank",
-  "[28 Dec 06:24:23] stale or low-score, skipped: Rashford ends two-year wait for Man Utd goal - but no corner",
-  "[28 Dec 06:24:23] stale or low-score, skipped: Bandi Sanjay Targets BRS, Congress Over Oocyte Scam; Asks Wh",
-  "[28 Dec 06:24:23] stale or low-score, skipped: PM Modi calls on States to tap into opportunities from recen",
-  "[28 Dec 06:24:23] stale or low-score, skipped: DC Edit | Bengal’s Encounter Killings Threaten India’s Rule ",
-  "[28 Dec 06:24:23] stale or low-score, skipped: 21 dead in Cameroon crowd crush before French rapper's show",
-  "[28 Dec 06:24:23] stale or low-score, skipped: Panic, yells, ambulances: Over 20 dead in stampede at Camero",
-  "[28 Dec 06:24:23] stale or low-score, skipped: Delhi RTI activist shot dead by 3 assailants while returning",
-  "[28 Dec 06:24:23] stale or low-score, skipped: Labourer killed after crane overturns at Delhi Metro constru",
-  "[28 Dec 06:24:23] stale or low-score, skipped: Four Killed as Car Rams into Sugarcane-laden Tractor in Bela",
-  "[28 Dec 06:24:23] stale or low-score, skipped: 10 pilgrims killed in road accident in Karnataka on Bengalur",
-  "[28 Dec 06:24:23] stale or low-score, skipped: ‘His phone went silent after 6 pm’: Assam family mourns mine",
-  "[28 Dec 06:24:23] queued for editorial pass (no safe auto frame): At least 549 people killed in 1,740 terrorism-related incidents in Pak",
-  "[28 Dec 06:24:23] stale or low-score, skipped: Nepal helicopter crash: Pilot, hydropower official among 4 d",
-  "[28 Dec 06:24:23] stale or low-score, skipped: 4 killed after helicopter carrying construction material cra",
-  "[28 Dec 06:24:23] stale or low-score, skipped: Crimes in commissionerate rise 5pc in 2026, says Gaush Alam",
-  "[28 Dec 06:24:23] stale or low-score, skipped: Nizamabad commissionerate crimes decline by 4 pc in 2026",
-  "[28 Dec 06:24:23] stale or low-score, skipped: Jasprit Bumrah hails Gujarat Premier League as platform for ",
-  "[28 Dec 06:24:23] stale or low-score, skipped: Search for Missing Boy Enters Ninth Day in Mulugu",
-  "[28 Dec 06:24:23] stale or low-score, skipped: Pune water cuts: PMC announces alternate-day supply from Dec",
-  "[28 Dec 06:24:23] stale or low-score, skipped: Two Killed, Three Missing in Fire at Japan’s Hokkaido",
-  "[28 Dec 06:24:23] stale or low-score, skipped: Scores injured as pro-Netanyahu protesters clash with Israel"
+  "[28 Dec 06:37:10] stale or low-score, skipped: India vs Sri Lanka Playing 11, 3rd T20 Match: Gurnoor Brar i",
+  "[28 Dec 06:37:10] stale or low-score, skipped: 'A rollercoaster ride' - Iyer on first year as full-time T20",
+  "[28 Dec 06:37:10] stale or low-score, skipped: Snowfall death toll rises to 12 in J&K, several missing",
+  "[28 Dec 06:37:10] stale or low-score, skipped: Pothole death: Collective seeks to draw public attention to ",
+  "[28 Dec 06:37:10] stale or low-score, skipped: Murder isn't justice: Rahul Gandhi targets Bengal govt over ",
+  "[28 Dec 06:37:10] stale or low-score, skipped: J&K snowfall death toll hits 12, world's only floating post ",
+  "[28 Dec 06:37:10] stale or low-score, skipped: Mirra Andreeva beats World No. 3 Sabalenka to claim Incheon ",
+  "[28 Dec 06:37:10] stale or low-score, skipped: Tilak Varma ranks Asia Cup final heroics No. 1 in blind-rank",
+  "[28 Dec 06:37:10] stale or low-score, skipped: 'VAR needs more cameras' - Frank unhappy but was Havertz goa",
+  "[28 Dec 06:37:10] stale or low-score, skipped: Rashford ends two-year wait for Man Utd goal - but no corner",
+  "[28 Dec 06:37:10] stale or low-score, skipped: Crime Against Women Rises by 6.7% in Karimnagar",
+  "[28 Dec 06:37:10] stale or low-score, skipped: Bandi Sanjay Targets BRS, Congress Over Oocyte Scam; Asks Wh",
+  "[28 Dec 06:37:10] stale or low-score, skipped: PM Modi calls on States to tap into opportunities from recen",
+  "[28 Dec 06:37:10] stale or low-score, skipped: DC Edit | Bengal’s Encounter Killings Threaten India’s Rule ",
+  "[28 Dec 06:37:10] stale or low-score, skipped: 21 dead in Cameroon crowd crush before French rapper's show",
+  "[28 Dec 06:37:10] stale or low-score, skipped: Panic, yells, ambulances: Over 20 dead in stampede at Camero",
+  "[28 Dec 06:37:10] stale or low-score, skipped: Labourer killed after crane overturns at Delhi Metro constru",
+  "[28 Dec 06:37:10] stale or low-score, skipped: Four Killed as Car Rams into Sugarcane-laden Tractor in Bela",
+  "[28 Dec 06:37:10] stale or low-score, skipped: 10 pilgrims killed in road accident in Karnataka on Bengalur",
+  "[28 Dec 06:37:10] stale or low-score, skipped: ‘His phone went silent after 6 pm’: Assam family mourns mine",
+  "[28 Dec 06:37:10] queued for editorial pass (no safe auto frame): At least 549 people killed in 1,740 terrorism-related incidents in Pak",
+  "[28 Dec 06:37:10] stale or low-score, skipped: Nepal helicopter crash: Pilot, hydropower official among 4 d",
+  "[28 Dec 06:37:10] stale or low-score, skipped: 4 killed after helicopter carrying construction material cra",
+  "[28 Dec 06:37:10] stale or low-score, skipped: Crimes in commissionerate rise 5pc in 2026, says Gaush Alam",
+  "[28 Dec 06:37:10] stale or low-score, skipped: Nizamabad commissionerate crimes decline by 4 pc in 2026",
+  "[28 Dec 06:37:10] stale or low-score, skipped: Jasprit Bumrah hails Gujarat Premier League as platform for ",
+  "[28 Dec 06:37:10] stale or low-score, skipped: Search for Missing Boy Enters Ninth Day in Mulugu",
+  "[28 Dec 06:37:10] stale or low-score, skipped: Pune water cuts: PMC announces alternate-day supply from Dec",
+  "[28 Dec 06:37:10] stale or low-score, skipped: Two Killed, Three Missing in Fire at Japan’s Hokkaido",
+  "[28 Dec 06:37:10] stale or low-score, skipped: Scores injured as pro-Netanyahu protesters clash with Israel"
  ]
 }
