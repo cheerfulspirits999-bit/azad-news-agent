@@ -1,54 +1,63 @@
 {
- "cycle": "20261231-2001",
- "at": "2026-12-31T20:04:30.461727+05:30",
+ "cycle": "20261231-2058",
+ "at": "2026-12-31T21:02:49.069414+05:30",
  "candidates": 170,
  "published_this_cycle": 0,
- "digest": "PUBLISHED auto-digest-2026-12-31-s2003",
+ "digest": "PUBLISHED auto-digest-2026-12-31-s2101",
  "ru": {
   "pre_ru_picks": 5,
   "to_translate": 5,
   "kills": {
-   "passthrough-refused": "all"
+   "digits": [
+    2,
+    3
+   ]
   },
   "engine": {
-   "ok": false,
+   "ok": true,
    "lines_in": 5,
    "lines_want": 5,
-   "method": "fallback",
-   "problems": "['Lines [1, 2, 3, 4, 5] copy 4+ consecutive English words verbatim into the Roman Urdu. Re-express those phrases in Urdu; keep only proper nouns/brands/technica"
+   "method": "llm",
+   "problems": "[]"
   },
-  "accepted": 5
+  "accepted": 4,
+  "salvaged": [
+   2
+  ],
+  "via": {
+   "2": "gemini-3-flash-preview"
+  }
  },
  "tail": [
-  "[31 Dec 20:04:30] stale or low-score, skipped: Gurugram couple killed in Himachal: What you must keep in mi",
-  "[31 Dec 20:04:30] stale or low-score, skipped: Praveen Kumar alleges police failure at Telangana Bhavan",
-  "[31 Dec 20:04:30] stale or low-score, skipped: 23 killed, 25 injured in bus crash in eastern Turkiye",
-  "[31 Dec 20:04:30] stale or low-score, skipped: Three civic bodies, one urban challenge: Hyderabad looks bey",
-  "[31 Dec 20:04:30] stale or low-score, skipped: Food Safety Inspections: Show-Cause Notices Issued to 11 Bak",
-  "[31 Dec 20:04:30] stale or low-score, skipped: England set to pick Liam Patterson-White for Cape Town decid",
-  "[31 Dec 20:04:30] stale or low-score, skipped: New Year 2027: Hyderabad pubs must arrange safe transport; R",
-  "[31 Dec 20:04:30] stale or low-score, skipped: 23-year-old held with 15 kg ganja; 3 others at large",
-  "[31 Dec 20:04:30] queued for editorial pass (no safe auto frame): ICICI Bank outage draws 800 complaints, bank denies cyberattack",
-  "[31 Dec 20:04:30] queued for editorial pass (no safe auto frame): Elephant Attack: Sabarimala Pilgrim Killed in Forest Trail, Two Hurt",
-  "[31 Dec 20:04:30] stale or low-score, skipped: Madurai Prison Clash Leaves Three Staff Injured, Warning Sho",
-  "[31 Dec 20:04:30] stale or low-score, skipped: Hyderabad Police tighten security for New Year",
-  "[31 Dec 20:04:30] stale or low-score, skipped: Hyderabad residents warned against malicious APK files disgu",
-  "[31 Dec 20:04:30] stale or low-score, skipped: Musetti defeats Djokovic in deciding-set tiebreak to win Riy",
-  "[31 Dec 20:04:30] stale or low-score, skipped: Arsenal beat Fulham to extend Premier League lead to six poi",
-  "[31 Dec 20:04:30] stale or low-score, skipped: Delhi Metro extends New Year's Eve services; last trains to ",
-  "[31 Dec 20:04:30] stale or low-score, skipped: Maguire penalty award at Arsenal was incorrect - panel",
-  "[31 Dec 20:04:30] stale or low-score, skipped: 23 Killed, 25 Injured as Tour Bus Plunges Into Ravine in Tur",
-  "[31 Dec 20:04:30] stale or low-score, skipped: JNU BTech student from Andhra found dead in hostel room, pol",
-  "[31 Dec 20:04:30] stale or low-score, skipped: 108 Ambulances Provide emergency Medical Services To 7.72 La",
-  "[31 Dec 20:04:30] stale or low-score, skipped: RTI Activist Murdered in Bengaluru, Police Suspect Family La",
-  "[31 Dec 20:04:30] stale or low-score, skipped: Bank of Maharashtra fraud probe widens as police freeze Rs 2",
-  "[31 Dec 20:04:30] stale or low-score, skipped: Sabarimala: 1,379 food safety checks, Rs 2.23 lakh fines imp",
-  "[31 Dec 20:04:30] stale or low-score, skipped: New Year's Eve traffic advisory: Delhi Police announces Conn",
-  "[31 Dec 20:04:30] stale or low-score, skipped: Bengal colliery rescue: Three pumps operate simultaneously, ",
-  "[31 Dec 20:04:30] stale or low-score, skipped: Traffic and infrastructure to be priorities in 2027 for CMC",
-  "[31 Dec 20:04:30] stale or low-score, skipped: Hyderabad Police Commissioner orders faster charge sheets in",
-  "[31 Dec 20:04:30] stale or low-score, skipped: Iran says seven tankers caught fire after hitting naval mine",
-  "[31 Dec 20:04:30] stale or low-score, skipped: Nathan Smith's landmark year capped with 'quickest spell I'v",
-  "[31 Dec 20:04:30] stale or low-score, skipped: Rose Parade postponed for first time: Here’s why New Year’s "
+  "[31 Dec 21:02:49] stale or low-score, skipped: CCTV captures CNG tank explosion at Gujarat fuel pump that k",
+  "[31 Dec 21:02:49] stale or low-score, skipped: Labourer Killed, Another Injured as Water Tank Debris Falls ",
+  "[31 Dec 21:02:49] stale or low-score, skipped: Gurugram couple killed in Himachal: What you must keep in mi",
+  "[31 Dec 21:02:49] stale or low-score, skipped: Praveen Kumar alleges police failure at Telangana Bhavan",
+  "[31 Dec 21:02:49] stale or low-score, skipped: 23 killed, 25 injured in bus crash in eastern Turkiye",
+  "[31 Dec 21:02:49] stale or low-score, skipped: Three civic bodies, one urban challenge: Hyderabad looks bey",
+  "[31 Dec 21:02:49] stale or low-score, skipped: Food Safety Inspections: Show-Cause Notices Issued to 11 Bak",
+  "[31 Dec 21:02:49] stale or low-score, skipped: Over 200 Case Sheets Stolen from Hanamkonda Maternity Hospit",
+  "[31 Dec 21:02:49] stale or low-score, skipped: England set to pick Liam Patterson-White for Cape Town decid",
+  "[31 Dec 21:02:49] queued for editorial pass (no safe auto frame): Akhilesh Yadav trained by Aurangzeb: Himanta Sarma's big attack on SP ",
+  "[31 Dec 21:02:49] stale or low-score, skipped: New Year 2027: Hyderabad pubs must arrange safe transport; R",
+  "[31 Dec 21:02:49] queued for editorial pass (no safe auto frame): Elephant Attack: Sabarimala Pilgrim Killed in Forest Trail, Two Hurt",
+  "[31 Dec 21:02:49] stale or low-score, skipped: Madurai Prison Clash Leaves Three Staff Injured, Warning Sho",
+  "[31 Dec 21:02:49] stale or low-score, skipped: Hyderabad Police tighten security for New Year",
+  "[31 Dec 21:02:49] stale or low-score, skipped: Hyderabad residents warned against malicious APK files disgu",
+  "[31 Dec 21:02:49] stale or low-score, skipped: Musetti defeats Djokovic in deciding-set tiebreak to win Riy",
+  "[31 Dec 21:02:49] stale or low-score, skipped: Arsenal beat Fulham to extend Premier League lead to six poi",
+  "[31 Dec 21:02:49] stale or low-score, skipped: Delhi railway network to get 200 more trains in next four ye",
+  "[31 Dec 21:02:49] stale or low-score, skipped: Maguire penalty award at Arsenal was incorrect - panel",
+  "[31 Dec 21:02:49] stale or low-score, skipped: 23 Killed, 25 Injured as Tour Bus Plunges Into Ravine in Tur",
+  "[31 Dec 21:02:49] stale or low-score, skipped: JNU BTech student from Andhra found dead in hostel room, pol",
+  "[31 Dec 21:02:49] stale or low-score, skipped: 108 Ambulances Provide emergency Medical Services To 7.72 La",
+  "[31 Dec 21:02:49] stale or low-score, skipped: RTI Activist Murdered in Bengaluru, Police Suspect Family La",
+  "[31 Dec 21:02:49] stale or low-score, skipped: Bank of Maharashtra fraud probe widens as police freeze Rs 2",
+  "[31 Dec 21:02:49] stale or low-score, skipped: Sabarimala: 1,379 food safety checks, Rs 2.23 lakh fines imp",
+  "[31 Dec 21:02:49] stale or low-score, skipped: New Year's Eve traffic advisory: Delhi Police announces Conn",
+  "[31 Dec 21:02:49] stale or low-score, skipped: Bengal colliery rescue: Three pumps operate simultaneously, ",
+  "[31 Dec 21:02:49] stale or low-score, skipped: Sir Kane Williamson: Former NZ captain set to receive knight",
+  "[31 Dec 21:02:49] stale or low-score, skipped: Gill, Rohit and Kohli make Aakash Chopra’s ODI XI of 2026",
+  "[31 Dec 21:02:49] stale or low-score, skipped: Rose Parade postponed for first time: Here’s why New Year’s "
  ]
 }
