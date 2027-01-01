@@ -1,64 +1,62 @@
 {
- "cycle": "20270101-0937",
- "at": "2027-01-01T09:45:17.124364+05:30",
+ "cycle": "20270101-1040",
+ "at": "2027-01-01T10:42:30.234667+05:30",
  "candidates": 170,
  "published_this_cycle": 0,
- "digest": "PUBLISHED auto-digest-2027-01-01-s0943",
+ "digest": "PUBLISHED auto-digest-2027-01-01-s1041",
  "ru": {
   "pre_ru_picks": 5,
   "to_translate": 5,
   "kills": {
-   "passthrough-refused": "all"
+   "digits": [
+    3
+   ]
   },
   "engine": {
-   "ok": false,
+   "ok": true,
    "lines_in": 5,
    "lines_want": 5,
-   "method": "fallback",
-   "problems": "['Lines [1, 2, 3, 4, 5] copy 4+ consecutive English words verbatim into the Roman Urdu. Re-express those phrases in Urdu; keep only proper nouns/brands/technica"
+   "method": "retry",
+   "problems": "[]"
   },
-  "accepted": 3,
+  "accepted": 5,
   "salvaged": [
-   2,
-   3,
-   4
+   3
   ],
   "via": {
-   "2": "primary",
-   "3": "primary",
-   "4": "primary"
+   "3": "primary"
   }
  },
  "tail": [
-  "[01 Jan 09:45:17] stale or low-score, skipped: Three civic bodies, one urban challenge: Hyderabad looks bey",
-  "[01 Jan 09:45:17] stale or low-score, skipped: China’s long road to safer coal mines | Explained",
-  "[01 Jan 09:45:17] stale or low-score, skipped: New Year, New Rules: From Cyber Frauds To Loans, 12 Rules Yo",
-  "[01 Jan 09:45:17] stale or low-score, skipped: Kashmir Cancels New Year Celebrations as Death Toll From Sno",
-  "[01 Jan 09:45:17] stale or low-score, skipped: Refusing to marry isn’t rape if promise wasn’t dishonest: Ch",
-  "[01 Jan 09:45:17] queued for editorial pass (no safe auto frame): Lokesh Extends Rs 30 Lakh Aid to Two Girls Injured in Rapthadu School ",
-  "[01 Jan 09:45:17] stale or low-score, skipped: Labourer Killed, Another Injured as Water Tank Debris Falls ",
-  "[01 Jan 09:45:17] queued for editorial pass (no safe auto frame): Elephant Attack: Sabarimala Pilgrim Killed in Forest Trail, Two Hurt",
-  "[01 Jan 09:45:17] stale or low-score, skipped: Sold iPhone, moved across states: Missing Himachal doctor fo",
-  "[01 Jan 09:45:17] queued for editorial pass (no safe auto frame): 2 Indian Sailors Missing After Oil Tanker Attacked In Strait Of Hormuz",
-  "[01 Jan 09:45:17] queued for editorial pass (no safe auto frame): Two Indian seafarers missing after projectile strikes oil tanker near ",
-  "[01 Jan 09:45:17] stale or low-score, skipped: Black football pioneer Stacey dies aged 82",
-  "[01 Jan 09:45:17] stale or low-score, skipped: Carnival spirit grips Kochi as city welcomes 2027",
-  "[01 Jan 09:45:17] stale or low-score, skipped: Exhibitors Give Final Touches To Numaish Stalls Ahead Of Jan",
-  "[01 Jan 09:45:17] stale or low-score, skipped: 23 Killed, 25 Injured as Tour Bus Plunges Into Ravine in Tur",
-  "[01 Jan 09:45:17] stale or low-score, skipped: Snowfall forces closure of 240 roads in Himachal; no trace o",
-  "[01 Jan 09:45:17] stale or low-score, skipped: No Trace Of Missing Tribal Boy After 13 Days Of Search",
-  "[01 Jan 09:45:17] stale or low-score, skipped: Watch: Achraf Hakimi’s unexpected football moment in Madinah",
-  "[01 Jan 09:45:17] stale or low-score, skipped: Can Manas Dhamne quench Indian tennis’ singles thirst?",
-  "[01 Jan 09:45:17] stale or low-score, skipped: Real Madrid agree to sign Gabriel, 16, on three-year deal",
-  "[01 Jan 09:45:17] stale or low-score, skipped: New Year's Eve traffic advisory: Delhi Police announces Conn",
-  "[01 Jan 09:45:17] stale or low-score, skipped: 'People's resistance' will defeat delimitation 'fraud': Rahu",
-  "[01 Jan 09:45:17] stale or low-score, skipped: Calling delimitation panel fraud insult to statute: BJP",
-  "[01 Jan 09:45:17] stale or low-score, skipped: AP To Review Safety Compliance at Bulk Drug Units From Janua",
-  "[01 Jan 09:45:17] stale or low-score, skipped: Amit Shah Sets 2029 Deadline for Drug-Free India",
-  "[01 Jan 09:45:17] stale or low-score, skipped: Rose Parade postponed for first time: Here’s why New Year’s ",
-  "[01 Jan 09:45:17] stale or low-score, skipped: Ajit Agarkar praises Vaibhav Suryavanshi’s courage, maturity",
-  "[01 Jan 09:45:17] stale or low-score, skipped: Shrivalli enters quarterfinals of Pune Open ITF tournament",
-  "[01 Jan 09:45:17] stale or low-score, skipped: Kolkata pitch curator promises sporting wicket, keeps eye on",
-  "[01 Jan 09:45:17] stale or low-score, skipped: Starc hints at ODI retirement after 2027 World Cup, to conti"
+  "[01 Jan 10:42:30] stale or low-score, skipped: China’s long road to safer coal mines | Explained",
+  "[01 Jan 10:42:30] stale or low-score, skipped: 85 high-value fugitives among 314 extradited from 43 nations",
+  "[01 Jan 10:42:30] stale or low-score, skipped: Naxal incidents reported from just 7 districts in 2026, down",
+  "[01 Jan 10:42:30] stale or low-score, skipped: Kashmir Cancels New Year Celebrations as Death Toll From Sno",
+  "[01 Jan 10:42:30] queued for editorial pass (no safe auto frame): Lokesh Extends Rs 30 Lakh Aid to Two Girls Injured in Rapthadu School ",
+  "[01 Jan 10:42:30] stale or low-score, skipped: Labourer Killed, Another Injured as Water Tank Debris Falls ",
+  "[01 Jan 10:42:30] queued for editorial pass (no safe auto frame): Elephant Attack: Sabarimala Pilgrim Killed in Forest Trail, Two Hurt",
+  "[01 Jan 10:42:30] queued for editorial pass (no safe auto frame): 'Situation really bad': 8 Army teams reach avalanche-hit Gurez; toll 3",
+  "[01 Jan 10:42:30] stale or low-score, skipped: France New Year Bonfire Blast Injures 20: Authorities",
+  "[01 Jan 10:42:30] stale or low-score, skipped: New Year, New Rules: From Cyber Frauds To Loans, 12 Rules Yo",
+  "[01 Jan 10:42:30] stale or low-score, skipped: Black football pioneer Stacey dies aged 82",
+  "[01 Jan 10:42:30] stale or low-score, skipped: Carnival spirit grips Kochi as city welcomes 2027",
+  "[01 Jan 10:42:30] stale or low-score, skipped: 23 Killed, 25 Injured as Tour Bus Plunges Into Ravine in Tur",
+  "[01 Jan 10:42:30] stale or low-score, skipped: Hyderabad Police Commissioner welcomes New Year 2027 with pe",
+  "[01 Jan 10:42:30] stale or low-score, skipped: Snowfall forces closure of 240 roads in Himachal; no trace o",
+  "[01 Jan 10:42:30] stale or low-score, skipped: No Trace Of Missing Tribal Boy After 13 Days Of Search",
+  "[01 Jan 10:42:30] stale or low-score, skipped: Watch: Achraf Hakimi’s unexpected football moment in Madinah",
+  "[01 Jan 10:42:30] stale or low-score, skipped: Can Manas Dhamne quench Indian tennis’ singles thirst?",
+  "[01 Jan 10:42:30] stale or low-score, skipped: Exhibitors Give Final Touches To Numaish Stalls Ahead Of Jan",
+  "[01 Jan 10:42:30] stale or low-score, skipped: New Year's Eve traffic advisory: Delhi Police announces Conn",
+  "[01 Jan 10:42:30] stale or low-score, skipped: Sold iPhone, moved across states: Missing Himachal doctor fo",
+  "[01 Jan 10:42:30] queued for editorial pass (no safe auto frame): 2 Indian Sailors Missing After Oil Tanker Attacked In Strait Of Hormuz",
+  "[01 Jan 10:42:30] queued for editorial pass (no safe auto frame): Two Indian seafarers missing after projectile strikes oil tanker near ",
+  "[01 Jan 10:42:30] stale or low-score, skipped: Sutton's predictions v singer-songwriter & Spurs fan Nippa",
+  "[01 Jan 10:42:30] stale or low-score, skipped: England set to pick Liam Patterson-White for Cape Town decid",
+  "[01 Jan 10:42:30] stale or low-score, skipped: Rose Parade postponed for first time: Here’s why New Year’s ",
+  "[01 Jan 10:42:30] stale or low-score, skipped: Ajit Agarkar praises Vaibhav Suryavanshi’s courage, maturity",
+  "[01 Jan 10:42:30] stale or low-score, skipped: Shrivalli enters quarterfinals of Pune Open ITF tournament",
+  "[01 Jan 10:42:30] stale or low-score, skipped: LA28 Olympics: India qualify for men's and women's cricket e",
+  "[01 Jan 10:42:30] stale or low-score, skipped: India Among 5 Teams To Qualify For Men's Cricket Event At 20"
  ]
 }
