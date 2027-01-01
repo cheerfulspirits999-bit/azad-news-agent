@@ -1,62 +1,54 @@
 {
- "cycle": "20270101-1446",
- "at": "2027-01-01T14:49:08.823501+05:30",
+ "cycle": "20270101-1543",
+ "at": "2027-01-01T15:46:02.912203+05:30",
  "candidates": 170,
  "published_this_cycle": 0,
- "digest": "PUBLISHED auto-digest-2027-01-01-s1447",
+ "digest": "PUBLISHED auto-digest-2027-01-01-s1544",
  "ru": {
   "pre_ru_picks": 5,
   "to_translate": 5,
   "kills": {
-   "english-echo": [
-    4
-   ]
+   "passthrough-refused": "all"
   },
   "engine": {
-   "ok": true,
+   "ok": false,
    "lines_in": 5,
    "lines_want": 5,
-   "method": "retry",
-   "problems": "[]"
+   "method": "fallback",
+   "problems": "['Lines [1, 2, 3, 4, 5] copy 4+ consecutive English words verbatim into the Roman Urdu. Re-express those phrases in Urdu; keep only proper nouns/brands/technica"
   },
-  "accepted": 5,
-  "salvaged": [
-   4
-  ],
-  "via": {
-   "4": "gemini-flash-lite-latest"
-  }
+  "accepted": 5
  },
  "tail": [
-  "[01 Jan 14:49:08] stale or low-score, skipped: Kamareddy: Intermediate Student Dies Under Suspicious Circum",
-  "[01 Jan 14:49:08] stale or low-score, skipped: Parkal–Kantathmakur Stalled Road Works Leave Commuters In Cl",
-  "[01 Jan 14:49:08] queued for editorial pass (no safe auto frame): J&K avalanche LIVE updates: Army airlifts 75 people from avalanche-hit",
-  "[01 Jan 14:49:08] stale or low-score, skipped: Will 2027 finally see a new name on the Rugby World Cup?",
-  "[01 Jan 14:49:08] stale or low-score, skipped: How Secret WhatsApp Tip-Offs Are Helping UP Police Crack Dow",
-  "[01 Jan 14:49:08] stale or low-score, skipped: Police bust drug-peddling networks at Osmania University, Ch",
-  "[01 Jan 14:49:08] stale or low-score, skipped: India, Australia, SA, Great Britain, USA secure direct quali",
-  "[01 Jan 14:49:08] stale or low-score, skipped: Agarkar gives a peek into how Gill became India’s ODI captai",
-  "[01 Jan 14:49:08] stale or low-score, skipped: Husband took money, driver was middleman: Bihar cop suspende",
-  "[01 Jan 14:49:08] stale or low-score, skipped: Woman, two children killed after being hit by train in UP’s ",
-  "[01 Jan 14:49:08] stale or low-score, skipped: Real Madrid reaches agreement with Manchester United to sign",
-  "[01 Jan 14:49:08] stale or low-score, skipped: Kashmir Cancels New Year Celebrations as Death Toll From Sno",
-  "[01 Jan 14:49:08] queued for editorial pass (no safe auto frame): Lokesh Extends Rs 30 Lakh Aid to Two Girls Injured in Rapthadu School ",
-  "[01 Jan 14:49:08] stale or low-score, skipped: Labourer Killed, Another Injured as Water Tank Debris Falls ",
-  "[01 Jan 14:49:08] stale or low-score, skipped: ICICI Bank restores digital banking services after hours-lon",
-  "[01 Jan 14:49:08] stale or low-score, skipped: New financial rules from Jan 1, 2027: Banking SMS alerts, fr",
-  "[01 Jan 14:49:08] stale or low-score, skipped: China’s long road to safer coal mines | Explained",
-  "[01 Jan 14:49:08] stale or low-score, skipped: Malkajgiri Police Commissioner Sumathi Welcomes New Year 202",
-  "[01 Jan 14:49:08] stale or low-score, skipped: Three IT corridor routes to get additional Telangana RTC bus",
-  "[01 Jan 14:49:08] stale or low-score, skipped: IMD forecasts haze in Hyderabad; warm nights likely to conti",
-  "[01 Jan 14:49:08] stale or low-score, skipped: Cyberabad Police nab 849 drunk drivers on New Year’s Eve",
-  "[01 Jan 14:49:08] stale or low-score, skipped: Hyderabad Police book 1,472 drunk-driving cases from New Yea",
-  "[01 Jan 14:49:08] stale or low-score, skipped: Qazi Touqeer stunned by Hyderabad concert turnout: Kitte log",
-  "[01 Jan 14:49:08] stale or low-score, skipped: Black football pioneer Stacey dies aged 82",
-  "[01 Jan 14:49:08] stale or low-score, skipped: Exhibitors Give Final Touches To Numaish Stalls Ahead Of Jan",
-  "[01 Jan 14:49:08] stale or low-score, skipped: France New Year Bonfire Blast Injures 20: Authorities",
-  "[01 Jan 14:49:08] stale or low-score, skipped: Real Madrid agree to sign Gabriel, 16, on three-year deal",
-  "[01 Jan 14:49:08] stale or low-score, skipped: Sutton's predictions v singer-songwriter & Spurs fan Nippa",
-  "[01 Jan 14:49:08] stale or low-score, skipped: England set to pick Liam Patterson-White for Cape Town decid",
-  "[01 Jan 14:49:08] stale or low-score, skipped: Rose Parade postponed for first time: Here’s why New Year’s "
+  "[01 Jan 15:46:02] stale or low-score, skipped: Decomposed Body of Unidentified Man Found Hanging from Tree ",
+  "[01 Jan 15:46:02] stale or low-score, skipped: Kamareddy: Intermediate Student Dies Under Suspicious Circum",
+  "[01 Jan 15:46:02] stale or low-score, skipped: Parkal–Kantathmakur Stalled Road Works Leave Commuters In Cl",
+  "[01 Jan 15:46:02] stale or low-score, skipped: England set to pick Liam Patterson-White for Cape Town decid",
+  "[01 Jan 15:46:02] stale or low-score, skipped: England face Ireland, France and Italy in World Cup warm-ups",
+  "[01 Jan 15:46:02] stale or low-score, skipped: Europe's overperformers - who will last the pace?",
+  "[01 Jan 15:46:02] stale or low-score, skipped: Is this really a 'weak ATP era'?",
+  "[01 Jan 15:46:02] stale or low-score, skipped: ‘To pull them away from IPL…’: Why Ben Stokes doesn’t mind P",
+  "[01 Jan 15:46:02] stale or low-score, skipped: Will 2027 finally see a new name on the Rugby World Cup?",
+  "[01 Jan 15:46:02] stale or low-score, skipped: How Secret WhatsApp Tip-Offs Are Helping UP Police Crack Dow",
+  "[01 Jan 15:46:02] stale or low-score, skipped: ‘Real King of 2026’: Piyush Goyal hails India’s trade deals ",
+  "[01 Jan 15:46:02] stale or low-score, skipped: EAGLE prepares PIT-NDPS action in Telangana",
+  "[01 Jan 15:46:02] stale or low-score, skipped: Police bust drug-peddling networks at Osmania University, Ch",
+  "[01 Jan 15:46:02] stale or low-score, skipped: India, Australia, SA, Great Britain, USA secure direct quali",
+  "[01 Jan 15:46:02] stale or low-score, skipped: Agarkar gives a peek into how Gill became India’s ODI captai",
+  "[01 Jan 15:46:02] stale or low-score, skipped: Woman, two children killed after being hit by train in UP’s ",
+  "[01 Jan 15:46:02] stale or low-score, skipped: Three women techies killed as speeding SUV overturns in Tiru",
+  "[01 Jan 15:46:02] stale or low-score, skipped: Real Madrid reaches agreement with Manchester United to sign",
+  "[01 Jan 15:46:02] stale or low-score, skipped: Kashmir Cancels New Year Celebrations as Death Toll From Sno",
+  "[01 Jan 15:46:02] queued for editorial pass (no safe auto frame): Lokesh Extends Rs 30 Lakh Aid to Two Girls Injured in Rapthadu School ",
+  "[01 Jan 15:46:02] stale or low-score, skipped: Labourer Killed, Another Injured as Water Tank Debris Falls ",
+  "[01 Jan 15:46:02] stale or low-score, skipped: Elon Musk says Optimus could play FIFA elite level football ",
+  "[01 Jan 15:46:02] stale or low-score, skipped: He is a great cricketer, but not a good human, says Shami's ",
+  "[01 Jan 15:46:02] stale or low-score, skipped: ICICI Bank restores digital banking services after hours-lon",
+  "[01 Jan 15:46:02] stale or low-score, skipped: New financial rules from Jan 1, 2027: Banking SMS alerts, fr",
+  "[01 Jan 15:46:02] stale or low-score, skipped: Long queues at Bhagyalakshmi Temple at Charminar on New Year",
+  "[01 Jan 15:46:02] stale or low-score, skipped: Hyderabad Kingsmen set to drop Jason Gillespie as head coach",
+  "[01 Jan 15:46:02] stale or low-score, skipped: Malkajgiri Police Commissioner Sumathi Welcomes New Year 202",
+  "[01 Jan 15:46:02] stale or low-score, skipped: Three IT corridor routes to get additional Telangana RTC bus",
+  "[01 Jan 15:46:02] stale or low-score, skipped: Exhibitors Give Final Touches To Numaish Stalls Ahead Of Jan"
  ]
 }
