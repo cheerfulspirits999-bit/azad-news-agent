@@ -1,62 +1,54 @@
 {
- "cycle": "20270103-0104",
- "at": "2027-01-03T01:06:41.929371+05:30",
+ "cycle": "20270103-0208",
+ "at": "2027-01-03T02:11:35.638577+05:30",
  "candidates": 170,
  "published_this_cycle": 0,
- "digest": "PUBLISHED auto-digest-2027-01-03-s0105",
+ "digest": "PUBLISHED auto-digest-2027-01-03-s0210",
  "ru": {
   "pre_ru_picks": 5,
   "to_translate": 5,
   "kills": {
-   "digits": [
-    2
-   ]
+   "passthrough-refused": "all"
   },
   "engine": {
-   "ok": true,
+   "ok": false,
    "lines_in": 5,
    "lines_want": 5,
-   "method": "llm",
-   "problems": "[]"
+   "method": "fallback",
+   "problems": "['Lines [1, 2, 3, 4, 5] copy 4+ consecutive English words verbatim into the Roman Urdu. Re-express those phrases in Urdu; keep only proper nouns/brands/technica"
   },
-  "accepted": 5,
-  "salvaged": [
-   2
-  ],
-  "via": {
-   "2": "primary"
-  }
+  "accepted": 5
  },
  "tail": [
-  "[03 Jan 01:06:41] queued for editorial pass (no safe auto frame): Army-led multi-agency rescue operations intensify in avalanche-hit Gur",
-  "[03 Jan 01:06:41] stale or low-score, skipped: 'Sanatan in danger': Akhilesh alleges 239 seers, priests kil",
-  "[03 Jan 01:06:41] stale or low-score, skipped: Woman Rescued Alive After a Week Under Snow in Gurez",
-  "[03 Jan 01:06:41] stale or low-score, skipped: Ishan Kishan to open, Shreyas Iyer at No. 4 for India in 1st",
-  "[03 Jan 01:06:41] stale or low-score, skipped: Mancherial: Gas Leak at Srirampur RK-7 Underground Mine Trig",
-  "[03 Jan 01:06:41] stale or low-score, skipped: Hyderabad faces drinking water crisis as Manjeera supplies r",
-  "[03 Jan 01:06:41] stale or low-score, skipped: Vijay Hazare Trophy: Malewar, Shorey power Vidarbha past Chh",
-  "[03 Jan 01:06:41] stale or low-score, skipped: Luke Williams begins Mumbai Indians coaching stint with reva",
-  "[03 Jan 01:06:41] stale or low-score, skipped: Ishan Kishan to partner Rohit Sharma as India begin Zimbabwe",
-  "[03 Jan 01:06:41] stale or low-score, skipped: India takes on Zimbabwe in first ODI as both sides assess 20",
-  "[03 Jan 01:06:41] stale or low-score, skipped: Motorists call for enforcement of heavy vehicle ban on NH-48",
-  "[03 Jan 01:06:41] stale or low-score, skipped: Bank of Maharashtra fraud: Police uncover Chinese links as w",
-  "[03 Jan 01:06:41] stale or low-score, skipped: 18-month-old boy falls into washing machine in Aligarh, dies",
-  "[03 Jan 01:06:41] stale or low-score, skipped: New Year Tragedy: Couple found dead at Male Mahadeshwara Hil",
-  "[03 Jan 01:06:41] stale or low-score, skipped: ‘Doomsday’: Kashmir Avalanche Survivors Recount Devastation",
-  "[03 Jan 01:06:41] stale or low-score, skipped: Fresh snowfall triggers alert in Kashmir as death toll mount",
-  "[03 Jan 01:06:41] stale or low-score, skipped: Tomato Prices Crash to Rs 4 to 5 a Kg, Farmers Face Heavy Lo",
-  "[03 Jan 01:06:41] stale or low-score, skipped: Starc, Renshaw poised for Australia comebacks in crucial Syd",
-  "[03 Jan 01:06:41] stale or low-score, skipped: Emma Raducanu returns after seven months with win as Great B",
-  "[03 Jan 01:06:41] stale or low-score, skipped: Mojtaba Khamenei | The cleric who inherited a revolution",
-  "[03 Jan 01:06:41] stale or low-score, skipped: Trump claims Iran’s Supreme Leader Mojtaba Khamenei is dead,",
-  "[03 Jan 01:06:41] stale or low-score, skipped: 'I had to abide by it' - Iyer on team's decision to drop him",
-  "[03 Jan 01:06:41] stale or low-score, skipped: Operation Smile-XIII Launched in Future City to Rescue Missi",
-  "[03 Jan 01:06:41] stale or low-score, skipped: Indian Super League: I have pushed myself as much as possibl",
-  "[03 Jan 01:06:41] stale or low-score, skipped: 9 killed after gunfire in Hasina's home district; Awami Leag",
-  "[03 Jan 01:06:41] stale or low-score, skipped: Bus Carrying 45 Gujarat Devotees Meets With Accident Near Sr",
-  "[03 Jan 01:06:41] stale or low-score, skipped: Krishna District Ayyappa Devotee Dies at Pamba During Sabari",
-  "[03 Jan 01:06:41] stale or low-score, skipped: Head has no ambition to be Australia's next Test captain",
-  "[03 Jan 01:06:41] stale or low-score, skipped: Kashmir avalanche tragedy: Police revise G G Sheikh village ",
-  "[03 Jan 01:06:41] stale or low-score, skipped: Pathirana named in Sri Lanka's T20I squad for the first time"
+  "[03 Jan 02:11:35] stale or low-score, skipped: 'Sanatan in danger': Akhilesh alleges 239 seers, priests kil",
+  "[03 Jan 02:11:35] stale or low-score, skipped: Ishan Kishan to open, Shreyas Iyer at No. 4 for India in 1st",
+  "[03 Jan 02:11:35] stale or low-score, skipped: Hyderabad faces drinking water crisis as Manjeera supplies r",
+  "[03 Jan 02:11:35] stale or low-score, skipped: Bengaluru Woman Had Doubts About Husband's 'Behaviour'. It U",
+  "[03 Jan 02:11:35] stale or low-score, skipped: Mancherial: Gas Leak at Srirampur RK-7 Underground Mine Trig",
+  "[03 Jan 02:11:35] stale or low-score, skipped: Vijay Hazare Trophy: Malewar, Shorey power Vidarbha past Chh",
+  "[03 Jan 02:11:35] stale or low-score, skipped: Luke Williams begins Mumbai Indians coaching stint with reva",
+  "[03 Jan 02:11:35] stale or low-score, skipped: Ishan Kishan to partner Rohit Sharma as India begin Zimbabwe",
+  "[03 Jan 02:11:35] stale or low-score, skipped: India takes on Zimbabwe in first ODI as both sides assess 20",
+  "[03 Jan 02:11:35] stale or low-score, skipped: Motorists call for enforcement of heavy vehicle ban on NH-48",
+  "[03 Jan 02:11:35] stale or low-score, skipped: Bank of Maharashtra fraud: Police uncover Chinese links as w",
+  "[03 Jan 02:11:35] stale or low-score, skipped: Three-year-old raped, killed on university campus in Meerut",
+  "[03 Jan 02:11:35] stale or low-score, skipped: 18-month-old boy falls into washing machine in Aligarh, dies",
+  "[03 Jan 02:11:35] stale or low-score, skipped: New Year Tragedy: Couple found dead at Male Mahadeshwara Hil",
+  "[03 Jan 02:11:35] stale or low-score, skipped: Woman Rescued Alive After a Week Under Snow in Gurez",
+  "[03 Jan 02:11:35] stale or low-score, skipped: ‘Doomsday’: Kashmir Avalanche Survivors Recount Devastation",
+  "[03 Jan 02:11:35] stale or low-score, skipped: Fresh snowfall triggers alert in Kashmir as death toll mount",
+  "[03 Jan 02:11:35] stale or low-score, skipped: Tomato Prices Crash to Rs 4 to 5 a Kg, Farmers Face Heavy Lo",
+  "[03 Jan 02:11:35] stale or low-score, skipped: Emma Raducanu returns after seven months with win as Great B",
+  "[03 Jan 02:11:35] stale or low-score, skipped: Woman Dies On Birthday As Lorry Hits Bike Near Sriperumbudur",
+  "[03 Jan 02:11:35] stale or low-score, skipped: Mojtaba Khamenei | The cleric who inherited a revolution",
+  "[03 Jan 02:11:35] stale or low-score, skipped: 'I had to abide by it' - Iyer on team's decision to drop him",
+  "[03 Jan 02:11:35] stale or low-score, skipped: 9 killed after gunfire in Hasina's home district; Awami Leag",
+  "[03 Jan 02:11:35] stale or low-score, skipped: Starc, Renshaw poised for Australia comebacks in crucial Syd",
+  "[03 Jan 02:11:35] stale or low-score, skipped: Bus Carrying 45 Gujarat Devotees Meets With Accident Near Sr",
+  "[03 Jan 02:11:35] stale or low-score, skipped: Krishna District Ayyappa Devotee Dies at Pamba During Sabari",
+  "[03 Jan 02:11:35] stale or low-score, skipped: Head has no ambition to be Australia's next Test captain",
+  "[03 Jan 02:11:35] stale or low-score, skipped: Kashmir avalanche tragedy: Police revise G G Sheikh village ",
+  "[03 Jan 02:11:35] stale or low-score, skipped: Pathirana named in Sri Lanka's T20I squad for the first time",
+  "[03 Jan 02:11:35] stale or low-score, skipped: AI helps unmask CRPF officer’s son accused of cheating marty"
  ]
 }
